@@ -1,0 +1,83 @@
+{
+ "key": "2026-11-29",
+ "kind": "research",
+ "created": "2026-11-28T23:50:19",
+ "request": {
+  "kind": "research",
+  "mode": "student"
+ },
+ "research": {
+  "topic": "Breaks and Rest – How Structured Breaks Power Your Study/Work Day",
+  "verified": [
+   "Taking short breaks during work, such as a 5‑minute break after about 25 minutes of focused activity, may help maintain attention and reduce mind‑wandering."
+  ],
+  "sources": [
+   {
+    "title": "Assessing the efficacy of the Pomodoro technique in enhancing anatomy lesson retention during study sessions: a scoping review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41107936/"
+   }
+  ],
+  "level": "partial",
+  "hook": "How to Crush Your Day in 8 Hours + 5 Smart Breaks – The exact schedule that lets you study 30% longer without burning out.",
+  "tip": "Set a “Focus‑Break Clock”: work 90 min, then take a 15‑min break (5 min movement, 5 min hydration, 5 min eye‑rest); repeat four times and finish with a longer 30‑min reset break.",
+  "dropped": [
+   "The brain’s optimal focus window is about 90 minutes and performance drops roughly 20% after 20 minu (unsupported)",
+   "A 2‑minute brisk walk or stretch boosts norepinephrine, enhancing memory consolidation (unsupported)",
+   "A 10‑20‑minute power nap after a learning block restores alertness and supports hippocampal‑dependen (number not in cited evidence)",
+   "7‑9 hours of uninterrupted sleep consolidates 70‑80% of daytime learning (unsupported)",
+   "Turning off screens for at least 5 minutes reduces eye strain and cortisol spikes, improving subsequ (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-11-28T23:51:28",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-11-28T23:51:18",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"Studying until the water freezes + reward💎 #study #studyvlog #studywithme\",\"formula\":\"Pattern-int"
+  },
+  {
+   "at": "2026-11-28T23:51:21",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Breaks and Rest – How Structured Breaks Power Your Study/Work Day **ANGLE (why it is under‑used)** Most studen"
+  },
+  {
+   "at": "2026-11-28T23:51:23",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Breaks and Rest – How Structured Breaks Power Your Study/Work Day\",\"search_terms\":[\"ultradian rhythm focus stu"
+  },
+  {
+   "at": "2026-11-28T23:51:28",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"uncertain\",\"cites\":[4],\"fix\":\"Taking s"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

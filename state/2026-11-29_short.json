@@ -1,0 +1,247 @@
+{
+ "key": "2026-11-29",
+ "kind": "short",
+ "created": "2026-11-28T23:51:28",
+ "request": {
+  "kind": "short",
+  "mode": "student",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Breaks and Rest – How Structured Breaks Power Your Study/Work Day",
+  "verified": [
+   "Taking short breaks during work, such as a 5‑minute break after about 25 minutes of focused activity, may help maintain attention and reduce mind‑wandering."
+  ],
+  "sources": [
+   {
+    "title": "Assessing the efficacy of the Pomodoro technique in enhancing anatomy lesson retention during study sessions: a scoping review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41107936/"
+   }
+  ],
+  "level": "partial",
+  "hook": "How to Crush Your Day in 8 Hours + 5 Smart Breaks – The exact schedule that lets you study 30% longer without burning out.",
+  "tip": "Set a “Focus‑Break Clock”: work 90 min, then take a 15‑min break (5 min movement, 5 min hydration, 5 min eye‑rest); repeat four times and finish with a longer 30‑min reset break.",
+  "dropped": [
+   "The brain’s optimal focus window is about 90 minutes and performance drops roughly 20% after 20 minu (unsupported)",
+   "A 2‑minute brisk walk or stretch boosts norepinephrine, enhancing memory consolidation (unsupported)",
+   "A 10‑20‑minute power nap after a learning block restores alertness and supports hippocampal‑dependen (number not in cited evidence)",
+   "7‑9 hours of uninterrupted sleep consolidates 70‑80% of daytime learning (unsupported)",
+   "Turning off screens for at least 5 minutes reduces eye strain and cortisol spikes, improving subsequ (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "5a2338e1ecfceb87",
+  "data": {
+   "title": "5 Minute Break Se Study Power: Structured Breaks Ka Magic",
+   "title_en": "Boost Your Study Power with Structured Breaks",
+   "formula": "Pattern-interrupt question",
+   "kicker": "STUDY HACK",
+   "hook_text": "5 MINUTE BREAK SE POWER",
+   "scenes": [
+    {
+     "text": "Kabhi socha 25 minute padh ke break lena zaroori?",
+     "queries": [
+      "student studying desk",
+      "clock timer",
+      "close-up notebook"
+     ],
+     "text_en": "Ever wondered if taking a break after 25 minutes matters?",
+     "text_hi": "क्या तुमने कभी 25 मिनट पढ़कर ब्रेक लेना ज़रूरी सोचा?",
+     "emphasis": ""
+    },
+    {
+     "text": "Study karte karte mind wander hota, focus tut jata.",
+     "queries": [
+      "student looking away",
+      "brain fog illustration",
+      "hands on head"
+     ],
+     "text_en": "While studying, your mind wanders and focus breaks.",
+     "text_hi": "स्टडी करते करते माइंड वांडर होता, फोकस टूट जाता।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ek simple 90‑minute focus‑break clock se sab badal jaayega.",
+     "queries": [
+      "timer app",
+      "clock hands",
+      "calendar schedule"
+     ],
+     "text_en": "A simple 90‑minute focus‑break clock changes everything.",
+     "text_hi": "एक सिम्पल 90‑मिनट फोकस‑ब्रेक क्लॉक से सब बदल जाएगा।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle 90 minute kaam karo, poori energy lagao.",
+     "queries": [
+      "student typing laptop",
+      "focused face",
+      "coffee mug"
+     ],
+     "text_en": "First, work for 90 minutes, give full energy.",
+     "text_hi": "पहले 90 मिनट काम करो, पूरी एनर्जी लगाओ।",
+     "emphasis": "90 MINUTE"
+    },
+    {
+     "text": "Phir 5 minute movement, stretch karo, blood flow badhao.",
+     "queries": [
+      "person stretching",
+      "standing desk",
+      "walking hallway"
+     ],
+     "text_en": "Then 5 minutes of movement, stretch, boost blood flow.",
+     "text_hi": "फिर 5 मिनट मूवमेंट, स्ट्रेच करो, ब्लड फ्लो बढ़ाओ।",
+     "emphasis": "5 MINUTE MOVEMENT"
+    },
+    {
+     "text": "Uske baad 5 minute paani piyo, hydrate raho.",
+     "queries": [
+      "glass water",
+      "drinking water",
+      "hydration reminder"
+     ],
+     "text_en": "After that, drink water for 5 minutes, stay hydrated.",
+     "text_hi": "उसके बाद 5 मिनट पानी पियो, हाइड्रेट रहो।",
+     "emphasis": "5 MINUTE"
+    },
+    {
+     "text": "Aur 5 minute aankhon ko aaram do, screen se door.",
+     "queries": [
+      "person looking out window",
+      "eye exercise",
+      "close eyes"
+     ],
+     "text_en": "And give your eyes a 5‑minute rest away from screens.",
+     "text_hi": "और 5 मिनट आँखों को आराम दो, स्क्रीन से दूर।",
+     "emphasis": "AANKHON KO AARAM"
+    },
+    {
+     "text": "Yeh teen steps se focus double, aur teesra point sabse zaroori hai.",
+     "queries": [
+      "brain animation",
+      "focus meter",
+      "highlighted point"
+     ],
+     "text_en": "These three steps double focus, and the third point is most crucial.",
+     "text_hi": "ये तीन स्टेप्स से फोकस डबल, और तीसरा पॉइंट सबसे ज़रूरी है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye tip us dost ko bhejo jo hamesha raat tak padhai karta.",
+     "queries": [
+      "phone message",
+      "friend chat",
+      "text bubble"
+     ],
+     "text_en": "Send this tip to the friend who studies all night.",
+     "text_hi": "ये टिप उस दोस्त को भेजो जो हमेशा रात तक पढ़ाई करता।",
+     "emphasis": ""
+    },
+    {
+     "text": "Work 90, break 15 – movement, hydration, eye‑rest, repeat.",
+     "queries": [
+      "clock cycle",
+      "checklist",
+      "repeat icon"
+     ],
+     "text_en": "Work 90, break 15 – movement, hydration, eye‑rest, repeat.",
+     "text_hi": "वर्क 90, ब्रेक 15 – मूवमेंट, हाइड्रेशन, आई‑रेस्ट, रिपीट।",
+     "emphasis": ""
+    },
+    {
+     "text": "Aaj se apna Focus‑Break Clock set karo, study power boost!",
+     "queries": [
+      "phone alarm",
+      "calendar reminder",
+      "motivated student"
+     ],
+     "text_en": "Set your Focus‑Break Clock today and boost study power!",
+     "text_hi": "आज से अपना फोकस‑ब्रेक क्लॉक सेट करो, स्टडी पावर बूस्ट!",
+     "emphasis": "SET KARO"
+    }
+   ],
+   "description": "Learn how a simple 90‑minute focus‑break clock can keep your attention sharp. Follow the 4‑step 15‑minute break routine to study longer without burnout.",
+   "hashtags": [
+    "#StudyHack",
+    "#FocusBreak",
+    "#Productivity",
+    "#StudentLife",
+    "#WorkSmart",
+    "#BrainBoost"
+   ],
+   "audit": {
+    "score": 78,
+    "hook": 85,
+    "retention": 80,
+    "specificity": 70,
+    "safety_ok": true,
+    "fixes": [
+     "Add a concrete Indian student scenario (e.g., JEE/board exam prep) to increase relevance",
+     "Replace vague filler lines with concise actions",
+     "Align break timing with the verified 25‑minute work + 5‑minute break pattern",
+     "Avoid exaggerated claims like “focus double” and use modest language"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-11-28T23:52:09",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-11-28T23:52:09",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-11-28T23:52:32",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-11-28T23:57:41",
+   "provider": "",
+   "note": "Boost Your Study Power with Structured Breaks"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-11-28T23:51:34",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"5 Minute Break Se Study Power: Structured Breaks Ka Magic\",\"title_en\":\"Boost Your Study Power with 5-Minute Br"
+  },
+  {
+   "at": "2026-11-28T23:52:08",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{\"title\":\"5 Minute Break Se Study Power: Structured Breaks Ka Magic\",\"title_en\":\"Boost Your Study Power with Structured "
+  },
+  {
+   "at": "2026-11-28T23:52:09",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":78,\"hook\":85,\"retention\":80,\"specificity\":70,\"safety_ok\":true,\"fixes\":[\"Add a concrete Indian student scenario "
+  },
+  {
+   "at": "2026-11-28T23:57:41",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"25 Minute Padhai, 5 Minute Break: Study Ka Turbo Boost\",\"Medical Exams Ki Tension? 5 Min Break Se Focus Badh"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-29-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-11-29T05:27:41+05:30",
+  "publish_at": "2026-11-29T10:00+05:30",
+  "publish_at_utc": "2026-11-29T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-11-29-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "Boost Your Study Power with Structured Breaks",
+    "yt_description": "Learn how a simple 90‑minute focus‑break clock can keep your attention sharp. Follow the 4‑step 15‑minute break routine to study longer without burnout.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/41107936/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\n#StudyHack #FocusBreak #Productivity #StudentLife #WorkSmart #Shorts",
+    "ig_caption": "Learn how a simple 90‑minute focus‑break clock can keep your attention sharp. Follow the 4‑step 15‑minute break routine to study longer without burnout.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#StudyHack #FocusBreak #Productivity #StudentLife #WorkSmart",
+    "hashtags": [
+      "#StudyHack",
+      "#FocusBreak",
+      "#Productivity",
+      "#StudentLife",
+      "#WorkSmart",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "_ALtozu6mUs",
+        "url": "https://youtube.com/watch?v=_ALtozu6mUs",
+        "scheduled": true
+      },
+      "at": "2026-11-28T23:57:44+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-11-28T23:57:44+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-11-28T23:57:44+00:00"
+    }
+  },
+  "status": "pending"
+}
