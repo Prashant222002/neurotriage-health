@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-30-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-11-30T06:35:15+05:30",
+  "publish_at": "2026-11-30T10:00+05:30",
+  "publish_at_utc": "2026-11-30T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-11-30-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "Chronic Stress Impact: Memory, Immunity and a Reset",
+    "yt_description": "Discover how chronic stress affects cortisol levels, memory, and brain structures like the hippocampus and amygdala.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/38067154/ | https://pubmed.ncbi.nlm.nih.gov/41155288/ | https://pubmed.ncbi.nlm.nih.gov/26076834/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#StressRelief #BrainHealth #Cortisol #MentalWellness #ScienceFacts #Shorts",
+    "ig_caption": "Discover how chronic stress affects cortisol levels, memory, and brain structures like the hippocampus and amygdala.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#StressRelief #BrainHealth #Cortisol #MentalWellness #ScienceFacts",
+    "hashtags": [
+      "#StressRelief",
+      "#BrainHealth",
+      "#Cortisol",
+      "#MentalWellness",
+      "#ScienceFacts",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "dBegdMgHqOg",
+        "url": "https://youtube.com/watch?v=dBegdMgHqOg",
+        "scheduled": true
+      },
+      "at": "2026-11-30T01:05:18+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-11-30T01:05:18+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-11-30T01:05:18+00:00"
+    }
+  },
+  "status": "pending"
+}

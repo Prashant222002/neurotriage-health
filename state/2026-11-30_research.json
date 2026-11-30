@@ -1,0 +1,92 @@
+{
+ "key": "2026-11-30",
+ "kind": "research",
+ "created": "2026-11-30T00:33:05",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Chronic Stress and Its Impact on the Body",
+  "verified": [
+   "Chronic stress can lead to prolonged elevation of cortisol, which may affect memory and immune function.",
+   "Prolonged stress shrinks the hippocampus and enlarges the amygdala",
+   "Chronic stress keeps cortisol levels elevated for weeks, impairing memory and immunity"
+  ],
+  "sources": [
+   {
+    "title": "The Role of Cortisol in Chronic Stress, Neurodegenerative Diseases, and Psychological Disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38067154/"
+   },
+   {
+    "title": "Chronic Stress and Autoimmunity: The Role of HPA Axis and Cortisol Dysregulation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41155288/"
+   },
+   {
+    "title": "Stress Effects on Neuronal Structure: Hippocampus, Amygdala, and Prefrontal Cortex.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26076834/"
+   }
+  ],
+  "level": "verified",
+  "hook": "What if I told you that doing nothing for a few minutes every day can stop your heart from racing during exams?",
+  "tip": "The 5‑Minute Reset: 30 s stretch & slow breath, 60 s grounding (name three things you see, hear, feel), 30 s write one recent win",
+  "dropped": [
+   "Cognitive‑behavioral therapy reduces perceived stress by about 30% in adults (unsupported)",
+   "SSRIs and low‑dose anxiolytics normalize neurotransmitters in 60‑70% when combined with therapy (unsupported)",
+   "Adding a 5‑minute micro‑break to CBT improves stress scores an extra 10‑15% (unsupported)",
+   "Treating chronic stress within six months cuts hypertension and depression risk by ~25% over five ye (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-11-30T00:33:26",
+   "provider": "groq",
+   "note": "verified"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-11-30T00:33:15",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-11-30T00:33:18",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Chronic Stress and Its Impact on the Body **ANGLE (why it is under‑used)** Most short‑form videos either warn "
+  },
+  {
+   "at": "2026-11-30T00:33:20",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Chronic Stress and Its Impact on the Body\",\"search_terms\":[\"chronic stress cortisol\",\"stress hippocampus amygd"
+  },
+  {
+   "at": "2026-11-30T00:33:26",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[0,1],\"fix\":\"Chronic stress can lead to prolonged elevation of cortisol"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

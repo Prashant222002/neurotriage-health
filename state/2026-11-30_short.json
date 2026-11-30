@@ -1,0 +1,288 @@
+{
+ "key": "2026-11-30",
+ "kind": "short",
+ "created": "2026-11-30T00:33:26",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Chronic Stress and Its Impact on the Body",
+  "verified": [
+   "Chronic stress can lead to prolonged elevation of cortisol, which may affect memory and immune function.",
+   "Prolonged stress shrinks the hippocampus and enlarges the amygdala",
+   "Chronic stress keeps cortisol levels elevated for weeks, impairing memory and immunity"
+  ],
+  "sources": [
+   {
+    "title": "The Role of Cortisol in Chronic Stress, Neurodegenerative Diseases, and Psychological Disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38067154/"
+   },
+   {
+    "title": "Chronic Stress and Autoimmunity: The Role of HPA Axis and Cortisol Dysregulation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41155288/"
+   },
+   {
+    "title": "Stress Effects on Neuronal Structure: Hippocampus, Amygdala, and Prefrontal Cortex.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26076834/"
+   }
+  ],
+  "level": "verified",
+  "hook": "What if I told you that doing nothing for a few minutes every day can stop your heart from racing during exams?",
+  "tip": "The 5‑Minute Reset: 30 s stretch & slow breath, 60 s grounding (name three things you see, hear, feel), 30 s write one recent win",
+  "dropped": [
+   "Cognitive‑behavioral therapy reduces perceived stress by about 30% in adults (unsupported)",
+   "SSRIs and low‑dose anxiolytics normalize neurotransmitters in 60‑70% when combined with therapy (unsupported)",
+   "Adding a 5‑minute micro‑break to CBT improves stress scores an extra 10‑15% (unsupported)",
+   "Treating chronic stress within six months cuts hypertension and depression risk by ~25% over five ye (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "7c2e81f1b8fa481e",
+  "data": {
+   "title": "Chronic Stress Ka Asar: Memory, Immunity aur Reset",
+   "title_en": "Chronic Stress Impact: Memory, Immunity and a Reset",
+   "formula": "Pattern-interrupt question",
+   "kicker": "BRAIN SCIENCE",
+   "hook_text": "CORTISOL HIGH HONE PAR KYA HOTA HAI?",
+   "scenes": [
+    {
+     "text": "Kya pata hai chronic stress se kya hota hai?",
+     "queries": [
+      "student stressed desk",
+      "worried person room",
+      "close up face"
+     ],
+     "text_en": "Do you know what chronic stress does?",
+     "text_hi": "क्या पता है क्रोनिक स्ट्रेस से क्या होता है?",
+     "emphasis": "CHRONIC STRESS"
+    },
+    {
+     "text": "Research suggests ki isse cortisol level elevate ho jata hai.",
+     "queries": [
+      "brain scan graphic",
+      "medical lab monitor",
+      "science animation"
+     ],
+     "text_en": "Research suggests this elevates cortisol levels.",
+     "text_hi": "रिसर्च सजेशन देती है कि इससे कोर्टिसोल लेवल एलिवेट हो जाता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye prolonged stress weeks tak level high rakhta hai.",
+     "queries": [
+      "calendar days passing",
+      "person working late",
+      "desk clock ticking"
+     ],
+     "text_en": "This prolonged stress keeps levels high for weeks.",
+     "text_hi": "ये प्रोलॉन्गड स्ट्रेस वीक्स तक लेवल हाई रखता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Is condition se memory aur immune function affect ho sakte hain.",
+     "queries": [
+      "person forgetting notes",
+      "tired student studying",
+      "library desk books"
+     ],
+     "text_en": "This condition may affect memory and immune function.",
+     "text_hi": "इस कंडीशन से मेमोरी और इम्युन फंक्शन अफेक्ट हो सकते हैं।",
+     "emphasis": "MEMORY AUR IMMUNE"
+    },
+    {
+     "text": "Ye us dost ko bhejo jo bina baat tension leta hai.",
+     "queries": [
+      "smartphone notification screen",
+      "friends talking cafe",
+      "person typing phone"
+     ],
+     "text_en": "Send this to the friend who stresses out easily.",
+     "text_hi": "ये उस दोस्त को भेजो जो बिना बात टेंशन लेता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Brain ke structure par bhi iska direct asar padta hai.",
+     "queries": [
+      "brain anatomy model",
+      "neurology lab research",
+      "scientific display"
+     ],
+     "text_en": "It also has a direct impact on brain structure.",
+     "text_hi": "ब्रेन के स्ट्रक्चर पर भी इसका डायरेक्ट असर पड़ता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Studies ke mutabiq, prolonged stress hippocampus ko shrink kar deta hai.",
+     "queries": [
+      "brain 3d model",
+      "medical neuron graphic",
+      "laboratory science"
+     ],
+     "text_en": "Studies show prolonged stress shrinks the hippocampus.",
+     "text_hi": "स्टडीज के मुताविक, प्रोलॉन्गड स्ट्रेस हिप्पोकैम्पस को श्रिंक कर देता है।",
+     "emphasis": "HIPPOCAMPUS KO SHRINK"
+    },
+    {
+     "text": "Aur sath hi amygdala size mein enlarge ho jata hai.",
+     "queries": [
+      "brain scan highlights",
+      "medical display screen",
+      "science classroom"
+     ],
+     "text_en": "And at the same time, the amygdala enlarges.",
+     "text_hi": "और साथ ही amygdala साइज में एलाइज हो जाता है।",
+     "emphasis": "AMYGDALA SIZE"
+    },
+    {
+     "text": "Agar ye sab feel ho toh ek simple 5-minute reset try karo.",
+     "queries": [
+      "person taking breath",
+      "calm room natural light",
+      "stretching arms desk"
+     ],
+     "text_en": "If you feel this, try a simple 5-minute reset.",
+     "text_hi": "अगर ये सब फील हो तो एक सिंपल 5-मिनट रिसेट ट्राई करो।",
+     "emphasis": "5-MINUTE RESET"
+    },
+    {
+     "text": "Pehle teenis seconds stretch aur slow breath lo, phir grounding karo.",
+     "queries": [
+      "deep breathing exercise",
+      "hands resting knees",
+      "peaceful indoor plant"
+     ],
+     "text_en": "First take thirty seconds to stretch and breathe, then ground.",
+     "text_hi": "पहले तीस सेकंड्स स्ट्रेच और स्लो ब्रेथ लो, फिर ग्राउंडिंग करो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Last mein ek recent win likho, jaise shuruat mein bataya tha.",
+     "queries": [
+      "writing notebook pen",
+      "smiling student desk",
+      "closed notebook table"
+     ],
+     "text_en": "Finally write one recent win, as mentioned at the start.",
+     "text_hi": "लास्ट में एक रीसेंट विन लिखो, जैसे शुरुआत में बताया था।",
+     "emphasis": ""
+    }
+   ],
+   "description": "Discover how chronic stress affects cortisol levels, memory, and brain structures like the hippocampus and amygdala.",
+   "hashtags": [
+    "#StressRelief",
+    "#BrainHealth",
+    "#Cortisol",
+    "#MentalWellness",
+    "#ScienceFacts",
+    "#HealthEducation"
+   ],
+   "audit": {
+    "score": 78,
+    "hook": 9,
+    "retention": 8,
+    "specificity": 5,
+    "safety_ok": true,
+    "fixes": [
+     "Add a concrete Indian student or professional example (e.g., engineering student prepping for exams) in early scenes",
+     "Make scene 3 a stronger open‑loop by hinting at a surprising consequence later",
+     "Condense filler lines to keep beats every 2‑3 scenes tight",
+     "Clarify the final action with a simple, measurable step like \"write one win in 30 seconds\""
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-11-30T00:38:07",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-11-30T00:38:07",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-11-30T00:38:28",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-11-30T01:05:15",
+   "provider": "",
+   "note": "Chronic Stress Impact: Memory, Immunity and a Reset"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-11-30T00:33:53",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Stress ka Asar: Memory, Immunity aur 5‑Minute Reset\",\"title_en\":\"How Stress Affects Memory and Immunity + 5‑Mi"
+  },
+  {
+   "at": "2026-11-30T00:34:14",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Stress Ka Asar: Memory, Immunity aur 5‑Minute Reset\", \"title_en\": \"Stress Impact: Memory, Immunity and a 5‑M"
+  },
+  {
+   "at": "2026-11-30T00:34:27",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Stress Ka Asar: Memory, Immunity aur 5‑Minute Reset\",\"title_en\":\"Stress Impact: Memory, Immunity and a 5‑Minut"
+  },
+  {
+   "at": "2026-11-30T00:37:02",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Stress Ka Asar: Memory, Immunity aur 5‑Minute Reset\",\"title_en\":\"Stress Impact: Memory, Immunity and a 5‑Minut"
+  },
+  {
+   "at": "2026-11-30T00:37:22",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{ \"title\": \"Stress Ka Asar: Memory, Immunity aur 5‑Minute Reset\", \"title_en\": \"Stress Impact: Memory, Immunity and a 5‑M"
+  },
+  {
+   "at": "2026-11-30T00:38:06",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Chronic Stress Ka Asar: Memory, Immunity aur Reset\", \"title_en\": \"Chronic Stress Impact: Memory, Immunity an"
+  },
+  {
+   "at": "2026-11-30T00:38:07",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":78,\"hook\":9,\"retention\":8,\"specificity\":5,\"safety_ok\":true,\"fixes\":[\"Add a concrete Indian student or professio"
+  },
+  {
+   "at": "2026-11-30T01:05:15",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Stress se Memory aur Immunity ka 2 Major Damage – Dekho Kaise!\",\"Chronic Stress: 3 Surprising Ways It Shrink"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
