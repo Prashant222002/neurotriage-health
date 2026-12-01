@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-01",
+ "kind": "research",
+ "created": "2026-12-01T03:37:36",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Online therapy vs. in‑person therapy – safety first: red‑flags to watch for & when to switch to urgent face‑to‑face care",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: Your Zoom therapist might *miss* a mental‑health emergency, and you could be paying for it.",
+  "tip": "Before your first online session, write an Emergency Checklist with a trusted contact, nearest hospital number, and personal warning signs, and share it with your therapist.",
+  "dropped": [
+   "Online CBT yields outcomes comparable to in‑person CBT for mild‑moderate anxiety and depression (APA (unsupported)",
+   "Virtual therapeutic alliance can be strong, yet non‑verbal cues like tremors or pallor are harder to (unsupported)",
+   "Platforms such as BetterHelp and Talkspace must collect emergency contacts and have crisis‑response  (unsupported)",
+   "12% of tele‑therapy users reported worsening suicidal thoughts that went unreported due to limited r (unsupported)",
+   "More than 4 hours of daily video calls are linked to higher stress scores in medical students (India (unsupported)",
+   "WHO 2023 guidelines state active suicidal intent, psychosis, severe withdrawal, or unsafe home envir (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-01T03:37:57",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-01T03:37:48",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-01T03:37:51",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Online therapy vs. in‑person therapy – safety first: red‑flags to watch for & when to switch to urgent face‑to"
+  },
+  {
+   "at": "2026-12-01T03:37:54",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Online therapy vs. in‑person therapy – safety first: red‑flags to watch for & when to switch to urgent face‑to"
+  },
+  {
+   "at": "2026-12-01T03:37:57",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\""
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

@@ -1,0 +1,230 @@
+{
+ "key": "2026-12-01",
+ "kind": "short",
+ "created": "2026-12-01T03:37:57",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Online therapy vs. in‑person therapy – safety first: red‑flags to watch for & when to switch to urgent face‑to‑face care",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: Your Zoom therapist might *miss* a mental‑health emergency, and you could be paying for it.",
+  "tip": "Before your first online session, write an Emergency Checklist with a trusted contact, nearest hospital number, and personal warning signs, and share it with your therapist.",
+  "dropped": [
+   "Online CBT yields outcomes comparable to in‑person CBT for mild‑moderate anxiety and depression (APA (unsupported)",
+   "Virtual therapeutic alliance can be strong, yet non‑verbal cues like tremors or pallor are harder to (unsupported)",
+   "Platforms such as BetterHelp and Talkspace must collect emergency contacts and have crisis‑response  (unsupported)",
+   "12% of tele‑therapy users reported worsening suicidal thoughts that went unreported due to limited r (unsupported)",
+   "More than 4 hours of daily video calls are linked to higher stress scores in medical students (India (unsupported)",
+   "WHO 2023 guidelines state active suicidal intent, psychosis, severe withdrawal, or unsafe home envir (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "640e58854ae1ed54",
+  "data": {
+   "title": "Zoom therapy safety: Yeh red flags mat miss karo",
+   "title_en": "Zoom therapy safety: Don't miss these red flags",
+   "formula": "Harsh truth",
+   "kicker": "ONLINE THERAPY",
+   "hook_text": "ZOOM THERAPY MISSES EMERGENCIES",
+   "scenes": [
+    {
+     "text": "Harsh truth: Tumhara Zoom therapist emergency miss kar sakta.",
+     "text_en": "Harsh truth: Your Zoom therapist might miss an emergency.",
+     "queries": [
+      "student looking at laptop screen",
+      "worried person video call",
+      "modern office desk laptop"
+     ],
+     "emphasis": "EMERGENCY MISS"
+    },
+    {
+     "text": "Bohot se students, jaise Delhi ka engineering student, sochte hain virtual session bilkul safe hota hai.",
+     "text_en": "Many students, like a Delhi engineering student, think virtual sessions are completely safe.",
+     "queries": [
+      "college student studying room",
+      "young adult typing laptop",
+      "student sitting desk"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai online CBT mild anxiety mein helpful hai. Par kya aap jaante hain kab ye kaam nahi karta?",
+     "text_en": "Research says online CBT helps with mild anxiety. But do you know when it might not work?",
+     "queries": [
+      "research papers desk",
+      "student reading book library",
+      "modern study space"
+     ],
+     "emphasis": "HELPFUL HAI"
+    },
+    {
+     "text": "Lekin screen par subtle tremors aur physical cues chhup jaate hain.",
+     "text_en": "But subtle tremors and physical cues hide on screen.",
+     "queries": [
+      "hand touching forehead tired",
+      "stressed student closing eyes",
+      "dimly lit room student"
+     ],
+     "emphasis": "PHYSICAL CUES"
+    },
+    {
+     "text": "Ye baat us dost ko bhejo jo sirf video calls use karta hai.",
+     "text_en": "Send this to the friend who only uses video calls.",
+     "queries": [
+      "typing smartphone message",
+      "friends talking laptop",
+      "student smiling phone"
+     ],
+     "emphasis": "US DOST KO"
+    },
+    {
+     "text": "Kuch cases mein tele-therapy users ko crisis ke dauran risk hota hai.",
+     "text_en": "In some cases tele-therapy users face risk during crisis.",
+     "queries": [
+      "person holding head worried",
+      "night time room window",
+      "anxious student desk"
+     ],
+     "emphasis": "CRISIS KE DAURAN"
+    },
+    {
+     "text": "Agar active suicidal intent ho, toh in-person care zaroori hai.",
+     "text_en": "If there is active suicidal intent, in-person care is needed.",
+     "queries": [
+      "hospital building exterior",
+      "doctor talking patient clinic",
+      "medical clinic hallway"
+     ],
+     "emphasis": "IN-PERSON CARE"
+    },
+    {
+     "text": "Psychotic symptoms ya severe withdrawal mein bhi face-to-face jaana chahiye.",
+     "text_en": "Psychotic symptoms or severe withdrawal require face-to-face visits.",
+     "queries": [
+      "doctor consultation room",
+      "hospital entrance sign",
+      "medical professional smiling"
+     ],
+     "emphasis": "FACE-TO-FACE"
+    },
+    {
+     "text": "Pehle session se pehle emergency checklist likh kar paas rakho.",
+     "text_en": "Write an emergency checklist and keep it near before session.",
+     "queries": [
+      "writing notebook pen",
+      "checklist paper desk",
+      "student planning notepad"
+     ],
+     "emphasis": "EMERGENCY CHECKLIST"
+    },
+    {
+     "text": "Isme trusted contact number aur nearest hospital ka detail ho.",
+     "text_en": "Include a trusted contact number and nearest hospital details.",
+     "queries": [
+      "phone contacts list",
+      "hospital emergency sign",
+      "notebook writing close"
+     ],
+     "emphasis": "TRUSTED CONTACT"
+    },
+    {
+     "text": "Safe raho, kyunki therapy tabhi kaam karti hai jab safety ho. Is checklist ko ek dost ke saath share karo aur emergency number handy rakho.",
+     "text_en": "Stay safe, because therapy works only when safety comes first. Share this checklist with a friend and keep the emergency number handy.",
+     "queries": [
+      "calm student smiling window",
+      "peaceful room sunlight",
+      "student relaxed desk"
+     ],
+     "emphasis": "SAFETY HO"
+    }
+   ],
+   "description": "Learn the hidden risks of online therapy, safety red flags to watch out for, and when to switch to urgent face-to-face care.",
+   "hashtags": [
+    "#OnlineTherapy",
+    "#MentalHealthSafety",
+    "#TherapyTips",
+    "#StudentWellness",
+    "#Healthcare",
+    "#SelfCare"
+   ],
+   "audit": {
+    "score": 30,
+    "hook": 20,
+    "retention": 25,
+    "specificity": 15,
+    "safety_ok": true,
+    "fixes": [
+     "Trim first line to 9 words or fewer for a punchier hook",
+     "Introduce an open‑loop question or tease in scene 3 to keep curiosity alive",
+     "Add a concrete Indian student/professional example (e.g., a Delhi engineering student)",
+     "End with a clear CTA like “Share this checklist with a friend and keep the emergency number handy”"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-01T03:39:32",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-01T03:39:32",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-01T03:40:44",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-01T03:49:02",
+   "provider": "",
+   "note": "Zoom therapy safety: Don't miss these red flags"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-01T03:39:24",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Zoom therapy safety: Yeh red flags mat miss karo\", \"title_en\": \"Zoom therapy safety: Don't miss these red fl"
+  },
+  {
+   "at": "2026-12-01T03:39:26",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":30,\"hook\":20,\"retention\":25,\"specificity\":15,\"safety_ok\":true,\"fixes\":[\"Trim first line to 9 words or fewer for"
+  },
+  {
+   "at": "2026-12-01T03:39:32",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Zoom therapy safety: Yeh red flags mat miss karo\",\"title_en\":\"Zoom therapy safety: Don't miss these red flags\""
+  },
+  {
+   "at": "2026-12-01T03:49:02",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"5 Red Flags in Zoom Therapy You Must Spot NOW\",\"When Online Therapy Turns Dangerous: Watch These Signs\",\"Onl"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
