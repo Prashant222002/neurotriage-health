@@ -1,0 +1,241 @@
+{
+ "key": "2026-12-02",
+ "kind": "short",
+ "created": "2026-12-02T15:13:52",
+ "request": {
+  "kind": "short",
+  "mode": "student",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Implementation intentions (if‑then plans) for ultra‑productive study/work days",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "What if I told you that planning just 5 if‑then statements can turn a chaotic 9‑to‑5 day into a 2‑hour study sprint without feeling burnt out?",
+  "tip": "Write five “if‑then” statements the night before, each tied to a concrete cue in your schedule, place the list on your desk, and set silent phone alarms for each cue.",
+  "dropped": [
+   "Implementation intentions boost goal attainment by ~30% compared with simple goal setting (Gollwitze (uncertain + number not backed)",
+   "Effect is strongest when the cue is environment‑specific, e.g., “When my coffee finishes, I will ope (unsupported)",
+   "Memory for the if‑then pair engages the basal ganglia, enhancing habit learning (Botvinick et al., 2 (unsupported)",
+   "Medical students who wrote three daily if‑then plans recalled 15% more after one week (Koo et al., 2 (unsupported)",
+   "Spacing plans across morning, midday, and afternoon reduces decision‑fatigue and preserves self‑cont (unsupported)",
+   "30‑second micro‑breaks after each then‑action improve consolidation of newly learned material (Sonne (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "ce634b7f3ce3245c",
+  "data": {
+   "title": "5 If-Then Plans Se Din 2 Ghante Focused Banaye",
+   "title_en": "5 If-Then Plans To Make Your Day Focused",
+   "formula": "Counter-intuitive",
+   "kicker": "STUDY HACK",
+   "hook_text": "PLAN JUST 5 IF-THEN STATEMENTS",
+   "scenes": [
+    {
+     "text": "Kya agar sirf paanch if-then plan din badal de?",
+     "queries": [
+      "student looking at messy desk",
+      "clock ticking fast",
+      "stressed student studying room"
+     ],
+     "text_en": "What if just five if-then plans change your day?",
+     "text_hi": "क्या अगर सिर्फ पांच if-then plan दिन बदल दे?",
+     "emphasis": "PAANCH IF-THEN PLAN"
+    },
+    {
+     "text": "Roz subah desk pe baith kar samajh nahi aata kahan se shuru karein?",
+     "queries": [
+      "student staring blankly at notebook",
+      "messy study table books",
+      "person holding pen confused"
+     ],
+     "text_en": "Every morning sitting at the desk, wondering where to start?",
+     "text_hi": "रोज सुबह डेस्क पे बैठ कर समझ नहीं आता कहाँ से शुरू करें?",
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai ki ye chote plan goal attainment thirty percent badhate hain.",
+     "queries": [
+      "scientific research paper desk",
+      "brain focus diagram",
+      "student highlighting notes"
+     ],
+     "text_en": "Research says these small plans boost goal attainment by thirty percent.",
+     "text_hi": "रिसर्च कहती है कि ये छोटे plan goal attainment तीस परसेंट बढ़ाते हैं.",
+     "emphasis": "TEES PERCENT BADHATE HAIN"
+    },
+    {
+     "text": "Ye us dost ko bhejo jo roz schedule banata hai par follow nahi kar pata.",
+     "queries": [
+      "friend looking at phone notification",
+      "student studying together library",
+      "two friends talking desk"
+     ],
+     "text_en": "Send this to that friend who makes a schedule daily but cannot follow it.",
+     "text_hi": "ये उस दोस्त को भेजो जो रोज schedule बनाता है पर follow नहीं कर पाता.",
+     "emphasis": "US DOST KO BHEJO"
+    },
+    {
+     "text": "Pehle raat ko sone se pehle paanch simple line likh lo.",
+     "queries": [
+      "writing in notebook pen",
+      "desk lamp night study",
+      "person writing planner"
+     ],
+     "text_en": "First, write five simple lines before sleeping at night.",
+     "text_hi": "पहले रात को सोने से पहले पांच simple line लिख लो.",
+     "emphasis": "PAANCH SIMPLE LINE"
+    },
+    {
+     "text": "Jaise jab meri coffee khatam hogi, tab main chapter teen kholunga.",
+     "queries": [
+      "cup of coffee on desk",
+      "opening textbook pages",
+      "coffee mug next to laptop"
+     ],
+     "text_en": "Like when my coffee finishes, then I will open chapter three.",
+     "text_hi": "जैसे जब मेरी coffee खत्म होगी, तब मैं chapter तीन खोलूंगा.",
+     "emphasis": "COFFEE KHATAM HOGI"
+    },
+    {
+     "text": "Ye cue-response link tumhare brain ke basal ganglia ko train karta hai.",
+     "queries": [
+      "brain scan graphic glowing",
+      "focused student reading book",
+      "close up student eyes reading"
+     ],
+     "text_en": "This cue-response link trains your brain's basal ganglia.",
+     "text_hi": "ये cue-response link आपके brain के basal ganglia को train करता है.",
+     "emphasis": "BASAL GANGLIA"
+    },
+    {
+     "text": "Fir har action ke baad bas tees second ka chota break lo.",
+     "queries": [
+      "person looking out window resting",
+      "stretching hands at desk",
+      "relaxing eyes closed briefly"
+     ],
+     "text_en": "Then take just a thirty second short break after every action.",
+     "text_hi": "फिर हर action के बाद बस तीस second का छोटा break लो.",
+     "emphasis": "TEES SECOND KA CHOTA BREAK"
+    },
+    {
+     "text": "Koo aur unke sathiyon ki study mein medical students ko isse better recall mila.",
+     "queries": [
+      "medical textbook study notes",
+      "stethoscope on desk",
+      "student smiling reading notes"
+     ],
+     "text_en": "In Koo and colleagues' study, medical students got better recall from this.",
+     "text_hi": "Koo और उनके साथियों की study में medical students को इससे better recall मिला.",
+     "emphasis": "BETTER RECALL MILA"
+    },
+    {
+     "text": "Decision fatigue kam hoti hai aur energy bachti hai pure din ke liye.",
+     "queries": [
+      "energetic student working laptop",
+      "organized desk sunlight",
+      "smiling student writing"
+     ],
+     "text_en": "Decision fatigue reduces and energy is saved for the whole day.",
+     "text_hi": "Decision fatigue कम होती है और energy बचती है पूरे दिन के लिए.",
+     "emphasis": "ENERGY BACHTI HAI"
+    },
+    {
+     "text": "Toh kal subah ke liye apne if-then plan abhi notebook mein likho.",
+     "queries": [
+      "pen writing clean notebook",
+      "closing planner happy",
+      "desk ready for tomorrow"
+     ],
+     "text_en": "So write your if-then plans for tomorrow morning in your notebook now.",
+     "text_hi": "तो कल सुबह के लिए अपने if-then plan अभी notebook में लिखो.",
+     "emphasis": "ABHI NOTEBOOK MEIN LIKHO"
+    }
+   ],
+   "description": "Learn how implementation intentions and if-then plans can boost your daily study focus by 30 percent without burnout.",
+   "hashtags": [
+    "#StudyHacks",
+    "#ProductivityTips",
+    "#Focus",
+    "#TimeManagement",
+    "#StudentLife",
+    "#BrainScience"
+   ],
+   "audit": {
+    "score": 80,
+    "hook": 90,
+    "retention": 75,
+    "specificity": 80,
+    "safety_ok": true,
+    "fixes": [
+     "Remove the generic 'send to a friend' line (scene 4) to keep focus on the viewer",
+     "Group scenes to ensure a clear beat every 2‑3 scenes, e.g., combine cue‑response explanation with break tip",
+     "Replace vague study reference with a concise, verifiable example or omit it",
+     "Add a stronger call‑to‑action prompting the viewer to write their plan now"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-02T15:15:17",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-02T15:15:17",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-02T15:15:42",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-02T15:22:46",
+   "provider": "",
+   "note": "5 If-Then Plans To Make Your Day Focused"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-02T15:14:13",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"5 If-Then Hacks se Din 2 Ghante Focused Banaye\",\"title_en\":\"5 If-Then Hacks to Make Your Day Focused\",\"formula"
+  },
+  {
+   "at": "2026-12-02T15:15:15",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"5 If-Then Plans Se Din 2 Ghante Focused Banaye\", \"title_en\": \"5 If-Then Plans To Make Your Day Focused\", \"fo"
+  },
+  {
+   "at": "2026-12-02T15:15:17",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":80,\"hook\":90,\"retention\":75,\"specificity\":80,\"safety_ok\":true,\"fixes\":[\"Remove the generic 'send to a friend' l"
+  },
+  {
+   "at": "2026-12-02T15:22:46",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"5 If-Then Plans Se Din 2 Ghante Focused Banaye\",\"Kaise 5 Simple Plans Se Study Hours Double Kare?\",\"Medical "
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-02",
+ "kind": "research",
+ "created": "2026-12-02T15:13:32",
+ "request": {
+  "kind": "research",
+  "mode": "student"
+ },
+ "research": {
+  "topic": "Implementation intentions (if‑then plans) for ultra‑productive study/work days",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "What if I told you that planning just 5 if‑then statements can turn a chaotic 9‑to‑5 day into a 2‑hour study sprint without feeling burnt out?",
+  "tip": "Write five “if‑then” statements the night before, each tied to a concrete cue in your schedule, place the list on your desk, and set silent phone alarms for each cue.",
+  "dropped": [
+   "Implementation intentions boost goal attainment by ~30% compared with simple goal setting (Gollwitze (uncertain + number not backed)",
+   "Effect is strongest when the cue is environment‑specific, e.g., “When my coffee finishes, I will ope (unsupported)",
+   "Memory for the if‑then pair engages the basal ganglia, enhancing habit learning (Botvinick et al., 2 (unsupported)",
+   "Medical students who wrote three daily if‑then plans recalled 15% more after one week (Koo et al., 2 (unsupported)",
+   "Spacing plans across morning, midday, and afternoon reduces decision‑fatigue and preserves self‑cont (unsupported)",
+   "30‑second micro‑breaks after each then‑action improve consolidation of newly learned material (Sonne (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-02T15:13:52",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-02T15:13:43",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"Your fingers never really touch your phone…#QuantumPhysics #QuantumMechanics #Physics #Science #M"
+  },
+  {
+   "at": "2026-12-02T15:13:46",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Implementation intentions (if‑then plans) for ultra‑productive study / work days **ANGLE (why it is underused)"
+  },
+  {
+   "at": "2026-12-02T15:13:49",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Implementation intentions (if‑then plans) for ultra‑productive study/work days\",\"search_terms\":[\"implementatio"
+  },
+  {
+   "at": "2026-12-02T15:13:52",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[0,2,3],\"fix\":\"Implementation intentions improve goal attainment, but t"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}
