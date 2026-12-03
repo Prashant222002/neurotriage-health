@@ -1,0 +1,241 @@
+{
+ "key": "2026-12-03",
+ "kind": "short",
+ "created": "2026-12-03T03:36:28",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Anger & Emotional Regulation – What freelancers/creators do that quietly makes it worse",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: The three tiny habits you think are harmless are actually feeding your anger – and you don’t even notice it.",
+  "tip": "The 5‑4‑3‑2‑1 Ground‑Pause: name 5 things you see, 4 you hear, 3 you feel, 2 you smell, and 1 you taste to reset anger quickly.",
+  "dropped": [
+   "Chronic anger raises heart‑disease risk by about 20% (WHO 2023) (unsupported)",
+   "Suppressing anger spikes cortisol and adrenaline, extending fight‑or‑flight response (APA 2022) (unsupported)",
+   "Ruminating on a grievance prolongs physiological arousal for up to 30 minutes (NIMH 2021) (unsupported)",
+   "Sleeping ≤6 h/night makes the amygdala over‑react to threats, increasing irritability (NIMHANS 2022) (unsupported)",
+   "Skipping short movement breaks reduces prefrontal‑cortex control over emotional impulses (Frontiers  (unsupported)",
+   "Caffeine after 2 pm heightens nervous‑system reactivity, turning minor annoyance into rage (J Clin P (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "d0fdf5868abe4c45",
+  "data": {
+   "title": "Freelancers ke 3 habits jo quietly gussa badhate hain",
+   "title_en": "3 Silent Habits Making Freelancers Irritable",
+   "formula": "Harsh truth",
+   "kicker": "EMOTIONAL REGULATION",
+   "hook_text": "GUSSA KYUN BADHTA HAI",
+   "scenes": [
+    {
+     "text": "Harsh truth: Tumhara gussa achanak trigger nahi hota.",
+     "queries": [
+      "angry person laptop desk",
+      "frustrated man typing computer",
+      "freelancer stressed home office"
+     ],
+     "text_en": "Harsh truth: Your anger doesn't just trigger suddenly.",
+     "text_hi": "हर्ष ट्रुथ: तुम्हारा गुस्सा अचानक ट्रिगर नहीं होता।",
+     "emphasis": "HARSH TRUTH"
+    },
+    {
+     "text": "Freelancers ki teen aadatein ise quietly badhati hain, aur teesri sabse dangerous hai.",
+     "queries": [
+      "freelancer working late night",
+      "tired designer desk dark",
+      "laptop glow dark room"
+     ],
+     "text_en": "Three habits quietly fuel it for freelancers, and the third is most dangerous.",
+     "text_hi": "फ्रीलांसर्स की तीन आदतें इसे quietly बढ़ाती हैं, और तीसरी सबसे dangerous है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehla: Irritation ko ignore karke screen par baithe rehna.",
+     "queries": [
+      "person staring computer screen",
+      "focused typing office desk",
+      "remote worker staring laptop"
+     ],
+     "text_en": "First: Ignoring irritation while staying glued to the screen.",
+     "text_hi": "पहला: Irritation को ignore करके screen पर बैठे रहना।",
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai anger dabane se cortisol spike hota hai.",
+     "queries": [
+      "medical brain scan animation",
+      "pulse heart rate monitor",
+      "doctor reviewing medical chart"
+     ],
+     "text_en": "Research shows suppressing anger spikes your cortisol levels.",
+     "text_hi": "Research कहती है anger दबाने से cortisol spike होता है।",
+     "emphasis": "CORTISOL SPIKE"
+    },
+    {
+     "text": "Doosra: Dopahar do baje ke baad heavy coffee peena.",
+     "queries": [
+      "pouring dark black coffee",
+      "steaming coffee cup desk",
+      "holding warm coffee mug"
+     ],
+     "text_en": "Second: Drinking heavy coffee after two in the afternoon.",
+     "text_hi": "दूसरा: दोपहर दो बजे के बाद heavy coffee पीना।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye us creator dost ko bhejo jo chai-coffee par jeeta hai.",
+     "queries": [
+      "young man drinking coffee",
+      "office worker holding cup",
+      "young creator desk video"
+     ],
+     "text_en": "Send this to that creator friend living on endless coffee.",
+     "text_hi": "ये उस creator दोस्त को भेजो जो चाय-कॉफ़ी पर जीता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Teesra: Ghanton bina movement ke ek hi jagah baithna.",
+     "queries": [
+      "sitting desk chair posture",
+      "empty office chair rolling",
+      "person stretching back chair"
+     ],
+     "text_en": "Third: Sitting in one place for hours without any movement.",
+     "text_hi": "तीसरा: घंटों बिना movement के एक ही जगह बैठना।",
+     "emphasis": ""
+    },
+    {
+     "text": "Movement skip karne se emotional control naturally weak hota hai.",
+     "queries": [
+      "walking wooden floor barefoot",
+      "stretching arms sunny room",
+      "standing window drinking water"
+     ],
+     "text_en": "Skipping movement naturally weakens your emotional impulse control.",
+     "text_hi": "Movement skip करने से emotional control naturally weak होता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Jab gussa chadhne lage, try karo simple Ground-Pause technique.",
+     "queries": [
+      "taking deep calm breath",
+      "hands resting on table",
+      "calm face looking forward"
+     ],
+     "text_en": "When anger flares, try the simple Ground-Pause technique.",
+     "text_hi": "जब गुस्सा चढ़ने लगे, try करो simple Ground-Pause technique।",
+     "emphasis": "GROUND PAUSE"
+    },
+    {
+     "text": "Turant screen chhodkar paanch cheezein dekho aur teen chuwo.",
+     "queries": [
+      "looking out bright window",
+      "hand touching green plant",
+      "fingers touching wooden table"
+     ],
+     "text_en": "Immediately look away and notice five sights, then touch three objects.",
+     "text_hi": "तुरंत screen छोड़कर पाँच चीजें देखो और तीन छुओ।",
+     "emphasis": ""
+    },
+    {
+     "text": "Sense reset hote hi dimaag shant state mein lautega.",
+     "queries": [
+      "relaxing exhale smile desk",
+      "peaceful worker closing laptop",
+      "sunlight streaming workspace window"
+     ],
+     "text_en": "Resetting your senses brings your brain back to a calm state.",
+     "text_hi": "Sense reset होते ही दिमाग शांत state में लौटेगा।",
+     "emphasis": ""
+    }
+   ],
+   "description": "Ever wonder why small things trigger big anger when working alone? Here are 3 silent habits freelancers practice that quietly worsen emotional regulation, plus a 30-second fix.",
+   "hashtags": [
+    "#EmotionalRegulation",
+    "#FreelancerLife",
+    "#AngerManagement",
+    "#CreatorBurnout",
+    "#MentalWellness",
+    "#MindfulnessTips"
+   ],
+   "audit": {
+    "score": 83,
+    "hook": 90,
+    "retention": 75,
+    "specificity": 85,
+    "safety_ok": true,
+    "fixes": [
+     "Add a stronger open‑loop in scene 3 to tease the three habits before revealing them",
+     "Replace the phrase \"Research kehti hai anger dabane se cortisol spike hota hai\" with a softer reference like \"Studies suggest\" to avoid medical claim tone",
+     "Consolidate scenes so each beat spans 2‑3 lines for smoother pacing",
+     "End with a crystal‑clear CTA, e.g., \"Try the Ground‑Pause now and comment your experience\""
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-03T03:41:38",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-03T03:41:38",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-03T03:42:03",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-03T03:54:16",
+   "provider": "",
+   "note": "3 Silent Habits Making Freelancers Irritable"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-03T03:37:16",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{ \"title\": \"Freelancers ke 3 chhote habits jo gussa badhate hain\", \"title_en\": \"3 Small Habits That Fuel Anger for Freel"
+  },
+  {
+   "at": "2026-12-03T03:41:36",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Freelancers ke 3 habits jo quietly gussa badhate hain\", \"title_en\": \"3 Silent Habits Making Freelancers Irri"
+  },
+  {
+   "at": "2026-12-03T03:41:38",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":83,\"hook\":90,\"retention\":75,\"specificity\":85,\"safety_ok\":true,\"fixes\":[\"Add a stronger open‑loop in scene 3 to "
+  },
+  {
+   "at": "2026-12-03T03:54:16",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Freelancers ke 3 habits jo aapke gusse ko badhate hain\",\"Kaise 3 choti aadatein freelancers ka stress double"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

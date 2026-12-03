@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-03",
+ "kind": "research",
+ "created": "2026-12-03T03:36:08",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Anger & Emotional Regulation – What freelancers/creators do that quietly makes it worse",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: The three tiny habits you think are harmless are actually feeding your anger – and you don’t even notice it.",
+  "tip": "The 5‑4‑3‑2‑1 Ground‑Pause: name 5 things you see, 4 you hear, 3 you feel, 2 you smell, and 1 you taste to reset anger quickly.",
+  "dropped": [
+   "Chronic anger raises heart‑disease risk by about 20% (WHO 2023) (unsupported)",
+   "Suppressing anger spikes cortisol and adrenaline, extending fight‑or‑flight response (APA 2022) (unsupported)",
+   "Ruminating on a grievance prolongs physiological arousal for up to 30 minutes (NIMH 2021) (unsupported)",
+   "Sleeping ≤6 h/night makes the amygdala over‑react to threats, increasing irritability (NIMHANS 2022) (unsupported)",
+   "Skipping short movement breaks reduces prefrontal‑cortex control over emotional impulses (Frontiers  (unsupported)",
+   "Caffeine after 2 pm heightens nervous‑system reactivity, turning minor annoyance into rage (J Clin P (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-03T03:36:28",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-03T03:36:19",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-03T03:36:22",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Anger & Emotional Regulation – What freelancers/creators do that *quietly* makes it worse **ANGLE (why it is u"
+  },
+  {
+   "at": "2026-12-03T03:36:24",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Anger & Emotional Regulation – What freelancers/creators do that quietly makes it worse\",\"search_terms\":[\"ange"
+  },
+  {
+   "at": "2026-12-03T03:36:28",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\""
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

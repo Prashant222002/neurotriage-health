@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-03-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-03T09:24:16+05:30",
+  "publish_at": "2026-12-03T09:49+05:30",
+  "publish_at_utc": "2026-12-03T04:19+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-03-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "3 Silent Habits Making Freelancers Irritable",
+    "yt_description": "Ever wonder why small things trigger big anger when working alone? Here are 3 silent habits freelancers practice that quietly worsen emotional regulation, plus a 30-second fix.\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#EmotionalRegulation #FreelancerLife #AngerManagement #CreatorBurnout #MentalWellness #Shorts",
+    "ig_caption": "Ever wonder why small things trigger big anger when working alone? Here are 3 silent habits freelancers practice that quietly worsen emotional regulation, plus a 30-second fix.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#EmotionalRegulation #FreelancerLife #AngerManagement #CreatorBurnout #MentalWellness",
+    "hashtags": [
+      "#EmotionalRegulation",
+      "#FreelancerLife",
+      "#AngerManagement",
+      "#CreatorBurnout",
+      "#MentalWellness",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "RXs9zOJ84YU",
+        "url": "https://youtube.com/watch?v=RXs9zOJ84YU",
+        "scheduled": true
+      },
+      "at": "2026-12-03T03:54:18+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-03T03:54:18+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-03T03:54:18+00:00"
+    }
+  },
+  "status": "pending"
+}
