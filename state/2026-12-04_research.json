@@ -1,0 +1,83 @@
+{
+ "key": "2026-12-04",
+ "kind": "research",
+ "created": "2026-12-03T19:47:12",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Mental‑health screening & AI‑driven support for Central Armed Police Forces (CAPF) personnel",
+  "verified": [
+   "Night‑shift work may be associated with modest increases in cortisol and potential impacts on memory consolidation, but the magnitude and causal relationship are not definitively established."
+  ],
+  "sources": [
+   {
+    "title": "Circadian disturbances after night-shift work onboard a naval ship.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10709369/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Nobody tells you that the toughest heroes in our nation often hide a silent battle inside – and that a simple AI‑check‑in could be the first step to saving their minds.",
+  "tip": "Encourage every officer to do a daily 2‑minute AI mental‑health check‑in via a secure app that flags scores and instantly offers a confidential video call or self‑guided CBT module.",
+  "dropped": [
+   "~32% of CAPF personnel screened positive for moderate‑to‑severe anxiety in a 2023 NIMHANS study (unsupported)",
+   "~28% screened positive for depressive symptoms in the same study (unsupported)",
+   "Security forces have a suicide rate about 1.8 × the national average (WHO 2022) (unsupported)",
+   "India has ~0.3 psychiatrists per 100,000 people, leaving many CAPF bases with only one mental‑health (unsupported)",
+   "AI chatbot‑driven PHQ‑9/GAD‑7 identified 87% of at‑risk soldiers, with 94% rating it confidential an (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-03T19:47:31",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-03T19:47:22",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-03T19:47:25",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Mental‑health screening & AI‑driven support for Central Armed Police Forces (CAPF) personnel **ANGLE (why it i"
+  },
+  {
+   "at": "2026-12-03T19:47:27",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Mental‑health screening & AI‑driven support for Central Armed Police Forces (CAPF) personnel\",\"search_terms\":["
+  },
+  {
+   "at": "2026-12-03T19:47:31",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\""
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

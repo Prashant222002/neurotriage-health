@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-04-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-04T01:28:54+05:30",
+  "publish_at": "2026-12-04T10:00+05:30",
+  "publish_at_utc": "2026-12-04T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-04-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "The secret AI mental health check‑in for CAPF officers",
+    "yt_description": "A short reel explains how night‑shift stress affects CAPF officers and how a quick AI mental‑health check‑in can provide daily support.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/10709369/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#MentalHealth #CAPF #AI #NightShift #Wellbeing #Shorts",
+    "ig_caption": "A short reel explains how night‑shift stress affects CAPF officers and how a quick AI mental‑health check‑in can provide daily support.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#MentalHealth #CAPF #AI #NightShift #Wellbeing",
+    "hashtags": [
+      "#MentalHealth",
+      "#CAPF",
+      "#AI",
+      "#NightShift",
+      "#Wellbeing",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "qJ_2A3SVKDg",
+        "url": "https://youtube.com/watch?v=qJ_2A3SVKDg",
+        "scheduled": true
+      },
+      "at": "2026-12-03T19:58:58+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-03T19:58:58+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-03T19:58:58+00:00"
+    }
+  },
+  "status": "pending"
+}

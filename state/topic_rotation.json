@@ -76,6 +76,10 @@
   {
    "t": "pay commission",
    "ts": 1795049096.474703
+  },
+  {
+   "t": "central armed police forces",
+   "ts": 1796327938.517272
   }
  ],
  "last_kind": "",
@@ -241,9 +245,12 @@
   ],
   "Anger and emotional regulation": [
    "COMMON MISTAKES: 3 things people do that quietly make it worse"
+  ],
+  "central armed police forces": [
+   "Discuss the importance of mental health screening and support for police personnel and how AI tools can aid them"
   ]
  },
  "reserved": {},
- "slot": 29,
+ "slot": 30,
  "migrated_v3": true
 }

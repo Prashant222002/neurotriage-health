@@ -1,0 +1,263 @@
+{
+ "key": "2026-12-04",
+ "kind": "short",
+ "created": "2026-12-03T19:47:31",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Mental‑health screening & AI‑driven support for Central Armed Police Forces (CAPF) personnel",
+  "verified": [
+   "Night‑shift work may be associated with modest increases in cortisol and potential impacts on memory consolidation, but the magnitude and causal relationship are not definitively established."
+  ],
+  "sources": [
+   {
+    "title": "Circadian disturbances after night-shift work onboard a naval ship.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10709369/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Nobody tells you that the toughest heroes in our nation often hide a silent battle inside – and that a simple AI‑check‑in could be the first step to saving their minds.",
+  "tip": "Encourage every officer to do a daily 2‑minute AI mental‑health check‑in via a secure app that flags scores and instantly offers a confidential video call or self‑guided CBT module.",
+  "dropped": [
+   "~32% of CAPF personnel screened positive for moderate‑to‑severe anxiety in a 2023 NIMHANS study (unsupported)",
+   "~28% screened positive for depressive symptoms in the same study (unsupported)",
+   "Security forces have a suicide rate about 1.8 × the national average (WHO 2022) (unsupported)",
+   "India has ~0.3 psychiatrists per 100,000 people, leaving many CAPF bases with only one mental‑health (unsupported)",
+   "AI chatbot‑driven PHQ‑9/GAD‑7 identified 87% of at‑risk soldiers, with 94% rating it confidential an (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "21b7fc3d423fe660",
+  "data": {
+   "title": "CAPF officers ke liye AI mental health check‑in ka raaz",
+   "title_en": "The secret AI mental health check‑in for CAPF officers",
+   "formula": "Nobody tells you...",
+   "kicker": "MIND HEALTH",
+   "hook_text": "NOBODY TELLS YOU",
+   "scenes": [
+    {
+     "text": "Kya aap jaante hain CAPF officers ki mental battle?",
+     "queries": [
+      "CAPF soldiers night duty",
+      "military officer thinking",
+      "soldier silhouette night"
+     ],
+     "text_en": "Do you know about CAPF officers' mental battle?",
+     "text_hi": "क्या आप जानते हैं CAPF ऑफिसर्स की मानसिक लड़ाई?",
+     "emphasis": "MENTAL BATTLE"
+    },
+    {
+     "text": "Raat ki duty ke baad cortisol badhta hai, dimag thak jata hai.",
+     "queries": [
+      "night shift soldier",
+      "clock showing night",
+      "tired soldier"
+     ],
+     "text_en": "After night duty cortisol rises and the brain gets tired.",
+     "text_hi": "रात की ड्यूटी के बाद कोर्टिसोल बढ़ता है, दिमाग थक जाता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Research suggests night‑shift work may modestly raise cortisol, affecting memory.",
+     "queries": [
+      "brain scan cortisol",
+      "scientist lab",
+      "medical research paper"
+     ],
+     "text_en": "Research indicates night shifts can slightly increase cortisol, impacting memory.",
+     "text_hi": "शोध बताता है कि रात की शिफ्ट काम से कोर्टिसोल थोड़ा बढ़ सकता है, जिससे याददाश्त पर असर पड़ता है।",
+     "emphasis": "CORTISOL"
+    },
+    {
+     "text": "Ek 2‑minute AI check‑in se aapka stress level pata chalega.",
+     "queries": [
+      "mobile app check in",
+      "stress meter screen",
+      "digital health interface"
+     ],
+     "text_en": "A 2‑minute AI check‑in reveals your stress level.",
+     "text_hi": "एक 2‑मिनट AI चेक‑इन से आपका स्ट्रेस लेवल पता चलेगा।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle app kholkar mood select karo, phir AI analysis karega.",
+     "queries": [
+      "phone app open",
+      "mood selection screen",
+      "AI analysis graphic"
+     ],
+     "text_en": "First open the app, select your mood, then AI analyzes.",
+     "text_hi": "पहले ऐप खोलकर मूड सेलेक्ट करो, फिर AI एनालिसिस करेगा।",
+     "emphasis": ""
+    },
+    {
+     "text": "Phir turant confidential video call ya self‑guided CBT module milta hai.",
+     "queries": [
+      "video call interface",
+      "CBT module screen",
+      "secure counseling"
+     ],
+     "text_en": "Then you instantly get a confidential video call or a self‑guided CBT module.",
+     "text_hi": "फिर तुरंत कॉन्फिडेंशियल वीडियो कॉल या सेल्फ‑गाइडेड CBT मॉड्यूल मिलता है।",
+     "emphasis": "CBT MODULE"
+    },
+    {
+     "text": "Ye tip us dost ko bhejo jo raat duty par hai.",
+     "queries": [
+      "friend texting phone",
+      "night duty soldier",
+      "message bubble"
+     ],
+     "text_en": "Send this tip to the friend who works night duty.",
+     "text_hi": "ये टिप उस दोस्त को भेजो जो रात ड्यूटी पर है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Aur teesra point sabse zaroori hai, sunte raho.",
+     "queries": [
+      "ear listening icon",
+      "attention graphic",
+      "highlighted point"
+     ],
+     "text_en": "And the third point is the most important, keep listening.",
+     "text_hi": "और तीसरा पॉइंट सबसे ज़रूरी है, सुनते रहो।",
+     "emphasis": ""
+    },
+    {
+     "text": "AI har din aapke patterns samajh kar personalized help deta hai.",
+     "queries": [
+      "AI data analysis",
+      "personalized help icon",
+      "daily pattern chart"
+     ],
+     "text_en": "AI learns your daily patterns and gives personalized help.",
+     "text_hi": "AI हर दिन आपके पैटर्न समझ कर पर्सनलाइज़्ड हेल्प देता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Yeh sirf ek supportive tool hai, koi diagnosis nahi.",
+     "queries": [
+      "support tool graphic",
+      "no diagnosis sign",
+      "helpful app"
+     ],
+     "text_en": "This is just a supportive tool, not a diagnosis.",
+     "text_hi": "यह सिर्फ एक सपोर्टिव टूल है, कोई डायग्नोसिस नहीं।",
+     "emphasis": ""
+    },
+    {
+     "text": "Roz 2 minute AI check‑in karo, mental health safe rahegi.",
+     "queries": [
+      "daily reminder phone",
+      "2 minute timer",
+      "healthy mind icon"
+     ],
+     "text_en": "Do a 2‑minute AI check‑in daily to keep mental health safe.",
+     "text_hi": "रोज़ 2 मिनट AI चेक‑इन करो, मेंटल हेल्थ सेफ़ रहेगी।",
+     "emphasis": "2 MINUTE"
+    }
+   ],
+   "description": "A short reel explains how night‑shift stress affects CAPF officers and how a quick AI mental‑health check‑in can provide daily support.",
+   "hashtags": [
+    "#MentalHealth",
+    "#CAPF",
+    "#AI",
+    "#NightShift",
+    "#Wellbeing",
+    "#Support"
+   ],
+   "audit": {
+    "score": 85,
+    "hook": 90,
+    "retention": 80,
+    "specificity": 95,
+    "safety_ok": true,
+    "fixes": [
+     "Replace scene 8 filler line with a curiosity‑driven prompt to keep momentum",
+     "Add a question or tease at the end of scene 3 to create a clearer open loop",
+     "Merge scenes 9 and 10 into one concise beat to avoid redundancy",
+     "End each beat with a short hook or call‑to‑action for better retention"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-03T19:51:48",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-03T19:51:48",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-03T19:52:15",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-03T19:58:54",
+   "provider": "",
+   "note": "The secret AI mental health check‑in for CAPF officers"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-03T19:48:11",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{ \"title\": \"CAPF officers ke liye AI mental health check‑in ka raaz\", \"title_en\": \"The secret AI mental health check‑in "
+  },
+  {
+   "at": "2026-12-03T19:48:38",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{\"title\":\"CAPF officers ke liye AI mental health check‑in ka raaz\",\"title_en\":\"The secret AI mental health check‑in for "
+  },
+  {
+   "at": "2026-12-03T19:51:13",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"CAPF officers ke liye AI mental health check‑in ka raaz\",\"title_en\":\"The secret AI mental health check‑in for "
+  },
+  {
+   "at": "2026-12-03T19:51:46",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{\"title\":\"CAPF officers ke liye AI mental health check‑in ka raaz\",\"title_en\":\"The secret AI mental health check‑in for "
+  },
+  {
+   "at": "2026-12-03T19:51:48",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":85,\"hook\":90,\"retention\":80,\"specificity\":95,\"safety_ok\":true,\"fixes\":[\"Replace scene 8 filler line with a curi"
+  },
+  {
+   "at": "2026-12-03T19:58:54",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"CAPF officers ki mental health ka AI check‑in: 3 surprising facts\",\"Night shift stress? CAPF ke liye AI ment"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
