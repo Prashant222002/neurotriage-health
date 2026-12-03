@@ -35,10 +35,12 @@
       "at": "2026-12-02T15:22:48+00:00"
     },
     "instagram": {
-      "status": "pending",
-      "attempts": 0,
-      "result": {},
-      "at": "2026-12-02T15:22:48+00:00"
+      "status": "failed",
+      "attempts": 1,
+      "result": {
+        "error": "container: {'error': {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ABt3fsKKEKF71kSrc18F6Sa'}}"
+      },
+      "at": "2026-12-03T15:38:56+00:00"
     },
     "facebook": {
       "status": "skipped",
