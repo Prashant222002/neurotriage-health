@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-05",
+ "kind": "research",
+ "created": "2026-12-05T01:07:46",
+ "request": {
+  "kind": "research",
+  "mode": "student"
+ },
+ "research": {
+  "topic": "Social‑media comparison – Topper vs Myth",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: 90 % of students think top‑scorers never check Instagram. They do – but they do it differently.",
+  "tip": "Apply the 30‑15 Rule: 30 min focused study/work, then 15 min intentional social‑media use, using a timer or screen‑time app.",
+  "dropped": [
+   "Social‑comparison bias from Instagram temporarily lowers self‑esteem (APA 2020). (unsupported)",
+   "Average mindless scrolling costs ~45 min per day and predicts a 0.3 SD drop in GPA (U‑Michigan 2021) (unsupported)",
+   "78 % of high‑achieving undergraduates use timed‑blocks for social media (Harvard 2022). (unsupported)",
+   "Active engagement on social media boosts motivation, while passive scrolling raises stress (WHO 2022 (unsupported)",
+   "A 2‑week social‑media break improves concentration scores by 12 % in medical students (NIMH 2021). (unsupported)",
+   "Scheduling social‑media checks after work shifts reduces burnout by 25 % (APA 2023). (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-05T01:08:07",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-05T01:07:58",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"Studying until the water freezes + reward💎 #study #studyvlog #studywithme\",\"formula\":\"Nobody tell"
+  },
+  {
+   "at": "2026-12-05T01:08:01",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Social‑media comparison – Topper vs Myth **ANGLE (why it is under‑used)** Most creators warn “stop scrolling” "
+  },
+  {
+   "at": "2026-12-05T01:08:03",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"topic\":\"Social‑media comparison – Topper vs Myth\",\"search_terms\":[\"social media study time GPA\",\"timed blocks social m"
+  },
+  {
+   "at": "2026-12-05T01:08:07",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"unsupported\",\"cites\":[0],\"fix\":\"\"},{\"i"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

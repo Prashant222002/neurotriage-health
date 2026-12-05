@@ -1,0 +1,104 @@
+{
+ "key": "2026-12-05",
+ "kind": "short",
+ "created": "2026-12-05T01:08:07",
+ "request": {
+  "kind": "short",
+  "mode": "student",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Social‑media comparison – Topper vs Myth",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Harsh truth: 90 % of students think top‑scorers never check Instagram. They do – but they do it differently.",
+  "tip": "Apply the 30‑15 Rule: 30 min focused study/work, then 15 min intentional social‑media use, using a timer or screen‑time app.",
+  "dropped": [
+   "Social‑comparison bias from Instagram temporarily lowers self‑esteem (APA 2020). (unsupported)",
+   "Average mindless scrolling costs ~45 min per day and predicts a 0.3 SD drop in GPA (U‑Michigan 2021) (unsupported)",
+   "78 % of high‑achieving undergraduates use timed‑blocks for social media (Harvard 2022). (unsupported)",
+   "Active engagement on social media boosts motivation, while passive scrolling raises stress (WHO 2022 (unsupported)",
+   "A 2‑week social‑media break improves concentration scores by 12 % in medical students (NIMH 2021). (unsupported)",
+   "Scheduling social‑media checks after work shifts reduces burnout by 25 % (APA 2023). (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {},
+ "handoff": [
+  {
+   "at": "2026-12-05T01:08:34",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{ \"title\": \"Topper Instagram ka secret: 30-15 Rule se study boost\", \"title_en\": \"Topper Instagram secret: 30-15 Rule boo"
+  },
+  {
+   "at": "2026-12-05T01:08:41",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Topper Instagram ka secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule boosts "
+  },
+  {
+   "at": "2026-12-05T01:08:48",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Topper Instagram ka secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule boosts "
+  },
+  {
+   "at": "2026-12-05T01:11:09",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Topper Instagram ka secret: 30-15 Rule se study boost\", \"title_en\": \"Topper Instagram secret: 30-15 Rule boo"
+  },
+  {
+   "at": "2026-12-05T01:11:22",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{ \"title\": \"Topper Instagram secret: 30-15 Rule se study boost\", \"title_en\": \"Topper Instagram secret: 30-15 Rule for st"
+  },
+  {
+   "at": "2026-12-05T01:11:29",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T01:13:51",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T01:14:18",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{ \"title\": \"Topper Instagram secret: 30-15 Rule se study boost\", \"title_en\": \"Topper Instagram secret: 30-15 Rule for st"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "script"
+}
