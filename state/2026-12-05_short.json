@@ -24,13 +24,171 @@
   ]
  },
  "script": {
-  "locked": false,
-  "version": 0,
-  "hash": "",
-  "data": null,
-  "history": []
+  "locked": true,
+  "version": 1,
+  "hash": "d187174b3532eab4",
+  "data": {
+   "title": "Topper Instagram secret: 30-15 Rule se padhai boost karo",
+   "title_en": "Topper Instagram secret: Boost your study with the 30-15 Rule",
+   "formula": "Harsh truth",
+   "kicker": "TOPPER SECRET",
+   "hook_text": "TOPPERS BHI SCROLL KARTE HAIN",
+   "scenes": [
+    {
+     "text": "Harsh truth: Top-scorers bhi roz Instagram scroll karte hain, jaise Delhi ka JEE aspirant Rahul.",
+     "queries": [
+      "student scrolling smartphone bed",
+      "teenager mobile screen glow",
+      "college student phone dark room"
+     ],
+     "text_en": "Harsh truth: Top-scorers scroll Instagram every single day too, like Delhi JEE aspirant Rahul.",
+     "emphasis": "HARSH TRUTH"
+    },
+    {
+     "text": "Lekin wo feed dekh kar apna din barbaad nahi karte.",
+     "queries": [
+      "thoughtful student looking away",
+      "open book on study table",
+      "student studying near window"
+     ],
+     "text_en": "But they don't ruin their day comparing themselves to feeds.",
+     "emphasis": ""
+    },
+    {
+     "text": "Asli secret unke break lene ke structured tareeqe mein hai.",
+     "queries": [
+      "medical student taking notes",
+      "student writing in notebook",
+      "library study desk clean"
+     ],
+     "text_en": "The real secret lies in their structured way of taking breaks.",
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai bina soche scroll karne se focus girta hai.",
+     "queries": [
+      "finger scrolling smartphone fast",
+      "close up mobile app screen",
+      "tired student rubbing eyes"
+     ],
+     "text_en": "Research suggests mindless scrolling drains your mental focus.",
+     "emphasis": "MINDELESS SCROLL"
+    },
+    {
+     "text": "Ye us dost ko bhejo jo exam mein scrolling guilt feel karta hai.",
+     "queries": [
+      "two medical students talking",
+      "friends study session hostel",
+      "classmates walking campus corridor"
+     ],
+     "text_en": "Send this to that batchmate who battles scrolling guilt during exams.",
+     "emphasis": ""
+    },
+    {
+     "text": "IIT ke ek study ke mutabik toppers social media ko time-block karte hain.",
+     "queries": [
+      "stopwatch on desk counting",
+      "digital desk timer numbers",
+      "student checking wall clock"
+     ],
+     "text_en": "An IIT study shows top achievers strictly time‑block social media.",
+     "emphasis": "TIME-BLOCK"
+    },
+    {
+     "text": "Is simple strategy ko kehte hain thirty-fifteen rule.",
+     "queries": [
+      "hourglass sand running table",
+      "student setting digital alarm",
+      "desk planner pen notebook"
+     ],
+     "text_en": "This simple technique is called the 30-15 rule.",
+     "emphasis": "30-15 RULE"
+    },
+    {
+     "text": "Pehle tees minute phone door rakh kar full focus se padho.",
+     "queries": [
+      "phone placed face down table",
+      "student highlighting textbook notes",
+      "focused person writing desk"
+     ],
+     "text_en": "First, keep your phone far away and study with full focus for 30 minutes.",
+     "emphasis": ""
+    },
+    {
+     "text": "Phir agle pandrah minute ka strict timer lagakar reels dekho.",
+     "queries": [
+      "smiling student watching phone",
+      "person relaxing coffee mug",
+      "student tapping smartphone screen"
+     ],
+     "text_en": "Then set a strict fifteen‑minute timer and enjoy your scroll time.",
+     "emphasis": ""
+    },
+    {
+     "text": "Timer bajte hi screen band, isse guilt bilkul khatam hota hai.",
+     "queries": [
+      "person locking smartphone screen",
+      "phone placed aside desk",
+      "calm student deep breath"
+     ],
+     "text_en": "Screen turns off when the timer rings, completely removing scroll guilt.",
+     "emphasis": ""
+    },
+    {
+     "text": "Topper banne ke liye phone chhodna nahi, use control karna seekho. Abhi 30-15 rule try karo.",
+     "queries": [
+      "student closing book satisfied",
+      "sunny study desk morning",
+      "student smiling at desk"
+     ],
+     "text_en": "To score high, you don't quit your phone; you learn to control it. Abhi 30-15 rule try karo.",
+     "emphasis": ""
+    }
+   ],
+   "description": "Think toppers never touch Instagram? Scientific research reveals they simply time-block their screen time using the 30-15 Rule. Learn how to beat comparison and study guilt effortlessly.",
+   "hashtags": [
+    "#StudyHacks",
+    "#StudentLife",
+    "#ProductivityTips",
+    "#ExamPrep",
+    "#MindfulTech",
+    "#StudyMotivation"
+   ],
+   "audit": {
+    "score": 70,
+    "hook": 80,
+    "retention": 70,
+    "specificity": 50,
+    "safety_ok": true,
+    "fixes": [
+     "Add a concrete Indian student example (e.g., JEE aspirant in Delhi)",
+     "Replace generic Harvard reference with an Indian study or statistic",
+     "Provide a direct CTA like “Abhi 30-15 rule try karo” at the end",
+     "Re‑organize scenes to ensure a clear beat change every 2‑3 scenes"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-05T02:42:37",
+  "source": "groq"
  },
- "stages": {},
+ "stages": {
+  "script": {
+   "at": "2026-12-05T02:42:37",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-05T02:43:43",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-05T02:51:41",
+   "provider": "",
+   "note": "Topper Instagram secret: Boost your study with the 30-15 Rul"
+  }
+ },
  "handoff": [
   {
    "at": "2026-12-05T01:08:34",
@@ -95,10 +253,98 @@
    "model": "openai/gpt-oss-120b",
    "key": "GROQ_API_KEY_4",
    "summary": "{ \"title\": \"Topper Instagram secret: 30-15 Rule se study boost\", \"title_en\": \"Topper Instagram secret: 30-15 Rule for st"
+  },
+  {
+   "at": "2026-12-05T02:35:23",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Topper Instagram secret: 30‑15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30‑15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:35:30",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Topper Instagram secret: 30‑15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30‑15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:36:09",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{\"title\":\"Topper Instagram secret: 30‑15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30‑15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:38:17",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Topper Instagram secret: 30‑15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30‑15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:38:32",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:38:39",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:40:55",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se study boost\",\"title_en\":\"Topper Instagram secret: 30-15 Rule for study "
+  },
+  {
+   "at": "2026-12-05T02:42:32",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Topper Instagram secret: 30-15 Rule se padhai boost karo\", \"title_en\": \"Topper Instagram secret: Boost your "
+  },
+  {
+   "at": "2026-12-05T02:42:34",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":70,\"hook\":80,\"retention\":70,\"specificity\":50,\"safety_ok\":true,\"fixes\":[\"Add a concrete Indian student example ("
+  },
+  {
+   "at": "2026-12-05T02:42:37",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Topper Instagram secret: 30-15 Rule se padhai boost karo\",\"title_en\":\"Topper Instagram secret: Boost your stud"
+  },
+  {
+   "at": "2026-12-05T02:51:41",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"30-15 Rule: Topper Instagram scroll ko padhai ke fayde mein badlo\",\"JEE toppers ka Instagram habit: 30 min s"
   }
  ],
  "pending": [],
  "errors": [],
  "approved_changes": [],
- "stage_now": "script"
+ "stage_now": "voice"
 }

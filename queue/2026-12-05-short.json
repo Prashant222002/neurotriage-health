@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-05-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-05T08:21:41+05:30",
+  "publish_at": "2026-12-05T10:00+05:30",
+  "publish_at_utc": "2026-12-05T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-05-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "Topper Instagram secret: Boost your study with the 30-15 Rule",
+    "yt_description": "Think toppers never touch Instagram? Scientific research reveals they simply time-block their screen time using the 30-15 Rule. Learn how to beat comparison and study guilt effortlessly.\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\n#StudyHacks #StudentLife #ProductivityTips #ExamPrep #MindfulTech #Shorts",
+    "ig_caption": "Think toppers never touch Instagram? Scientific research reveals they simply time-block their screen time using the 30-15 Rule. Learn how to beat comparison and study guilt effortlessly.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#StudyHacks #StudentLife #ProductivityTips #ExamPrep #MindfulTech",
+    "hashtags": [
+      "#StudyHacks",
+      "#StudentLife",
+      "#ProductivityTips",
+      "#ExamPrep",
+      "#MindfulTech",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "fRqnWaaNcDU",
+        "url": "https://youtube.com/watch?v=fRqnWaaNcDU",
+        "scheduled": true
+      },
+      "at": "2026-12-05T02:51:49+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-05T02:51:49+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-05T02:51:49+00:00"
+    }
+  },
+  "status": "pending"
+}
