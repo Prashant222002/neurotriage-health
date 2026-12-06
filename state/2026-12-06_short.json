@@ -30,13 +30,179 @@
   ]
  },
  "script": {
-  "locked": false,
-  "version": 0,
-  "hash": "",
-  "data": null,
-  "history": []
+  "locked": true,
+  "version": 1,
+  "hash": "2dd858001da53a0f",
+  "data": {
+   "title": "Feeling Numb? Ye Dissociation Ho Sakta Hai",
+   "title_en": "Feeling Numb? It Could Be Dissociation",
+   "formula": "12. Pattern-interrupt question",
+   "kicker": "BRAIN SCIENCE",
+   "hook_text": "Life mute pe chal rahi?",
+   "scenes": [
+    {
+     "text": "Kabhi laga hai jaise life mute pe chal rahi hai?",
+     "queries": [
+      "young adult staring window",
+      "person looking outside train",
+      "quiet morning tea"
+     ],
+     "text_en": "Ever felt like your life is playing on mute?",
+     "text_hi": "कभी लगा है जैसे life mute पे चल रही है?",
+     "emphasis": ""
+    },
+    {
+     "text": "Sab numb lagta hai, aur teesri baat sabse zaroori hai.",
+     "queries": [
+      "person sitting desk quiet",
+      "hands holding warm mug",
+      "blurred city traffic"
+     ],
+     "text_en": "Everything feels numb, and point three is most crucial.",
+     "text_hi": "सब numb लगता है, और तीसरी बात सबसे ज़रूरी है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai ise dissociation bolte hain. Engineering student Rohan bhi isse guzarta hai.",
+     "queries": [
+      "medical textbook opening",
+      "doctor consulting patient",
+      "brain model desk"
+     ],
+     "text_en": "Research suggests this state is called dissociation. Engineering student Rohan also experiences it.",
+     "text_hi": "Research कहती है इसे dissociation बोलते हैं। Engineering student Rohan भी इससे गुजरता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehla type hai depersonalisation, jisme khud se detachment lagti hai.",
+     "queries": [
+      "person looking mirror reflection",
+      "shadow silhouette wall",
+      "calm person bathroom mirror"
+     ],
+     "text_en": "First is depersonalisation, where you feel detached from yourself.",
+     "text_hi": "पहला type है depersonalisation, जिसमें खुद से detachment लगती है।",
+     "emphasis": "DEPERSONALISATION"
+    },
+    {
+     "text": "Dusra type hai derealisation, jahan aas-paas ki duniya unreal lagti hai.",
+     "queries": [
+      "walking busy street blur",
+      "looking at city lights",
+      "stepping on wet pavement"
+     ],
+     "text_en": "Second is derealisation, where the surrounding world feels totally unreal.",
+     "text_hi": "दूसरा type है derealisation, जहाँ आस-पास की दुनिया unreal लगती है।",
+     "emphasis": "DEREALISATION"
+    },
+    {
+     "text": "Ye video us dost ko bhejo jo aksar zone out hota hai.",
+     "queries": [
+      "two friends talking bench",
+      "sharing phone screen hostel",
+      "college campus courtyard"
+     ],
+     "text_en": "Send this to that friend who often zones out completely.",
+     "text_hi": "ये video उस दोस्त को भेजो जो अक्सर zone out होता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye koi bimari ka thappa nahi, dimaag ka safety signal hai.",
+     "queries": [
+      "glowing human brain animation",
+      "calm breathing exercise",
+      "soft morning sunlight room"
+     ],
+     "text_en": "It is not a label, often just your brain signal.",
+     "text_hi": "ये कोई बीमारी का ठप्पा नहीं, दिमाग का safety signal है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Iska safe ilaj therapy aur doctor ki guidance se hota hai.",
+     "queries": [
+      "therapy session discussion",
+      "counselor listening warmly",
+      "doctor writing notes"
+     ],
+     "text_en": "Evidence-based help includes safe therapy and expert doctor guidance.",
+     "text_hi": "इसका safe इलाज therapy और doctor की guidance से होता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Jab numb feel ho, turant 5-4-3-2-1 grounding rule use karo.",
+     "queries": [
+      "touching green plant leaf",
+      "taking deep breath park",
+      "feet on green grass"
+     ],
+     "text_en": "When feeling numb, try the 5-4-3-2-1 grounding exercise right away.",
+     "text_hi": "जब numb feel हो, तुरंत 5-4-3-2-1 grounding rule use करो।",
+     "emphasis": "5-4-3-2-1 GROUNDING"
+    },
+    {
+     "text": "5 cheezein dekho, 4 chhuo, 3 suno, 2 soongho, 1 taste karo.",
+     "queries": [
+      "touching smooth stone desk",
+      "drinking glass water",
+      "looking at wall art"
+     ],
+     "text_en": "Name 5 seen, 4 touched, 3 heard, 2 smelled, 1 tasted.",
+     "text_hi": "5 चीज़ें देखो, 4 छुओ, 3 सुनो, 2 सूंघो, 1 taste करो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Dimaag wapas present mein aayega, mute button hatt jayega. Abhi 5-4-3-2-1 grounding try karo.",
+     "queries": [
+      "smiling person outdoors park",
+      "stepping into morning sun",
+      "calm face peaceful outdoor"
+     ],
+     "text_en": "Your mind returns to the present, turning off that mute button. Try the 5-4-3-2-1 grounding now.",
+     "text_hi": "दिमाग वापस present में आएगा, mute button हट जाएगा। अब 5-4-3-2-1 grounding आज़माओ।",
+     "emphasis": ""
+    }
+   ],
+   "description": "Ever felt detached from your body or felt like the world around you isn't real? Learn what dissociation really means, depersonalisation vs derealisation, and a simple 5-4-3-2-1 grounding tool to help re-anchor your mind.",
+   "hashtags": [
+    "#MentalHealthAwareness",
+    "#GroundingTechniques",
+    "#BrainScience",
+    "#MindfulnessTips",
+    "#PsychologyFacts",
+    "#EmotionalWellness"
+   ],
+   "audit": {
+    "score": 55,
+    "hook": 30,
+    "retention": 60,
+    "specificity": 40,
+    "safety_ok": true,
+    "fixes": [
+     "Reduce hook to ≤9 words (e.g., \"Life mute pe chal rahi?\"), add a specific Indian student/professional example (e.g., \"Engineering student Rohan\"), place the open‑loop curiosity earlier (by scene 2), clarify the final call‑to‑action with a single actionable step"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-06T01:53:02",
+  "source": "groq"
  },
- "stages": {},
+ "stages": {
+  "script": {
+   "at": "2026-12-06T01:53:02",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-06T01:54:03",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-06T02:01:32",
+   "provider": "",
+   "note": "Feeling Numb? It Could Be Dissociation"
+  }
+ },
  "handoff": [
   {
    "at": "2026-12-06T00:21:35",
@@ -109,10 +275,58 @@
    "model": "openai/gpt-oss-120b",
    "key": "GROQ_API_KEY_4",
    "summary": "{ \"title\": \"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\", \"title_en\": \"The Truth About Feeling Numb: Depe"
+  },
+  {
+   "at": "2026-12-06T01:51:39",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb: Deperson"
+  },
+  {
+   "at": "2026-12-06T01:51:46",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb: Deperson"
+  },
+  {
+   "at": "2026-12-06T01:52:55",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Feeling Numb? Ye Dissociation Ho Sakta Hai\", \"title_en\": \"Feeling Numb? It Could Be Dissociation\", \"formula\""
+  },
+  {
+   "at": "2026-12-06T01:52:56",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":55,\"hook\":30,\"retention\":60,\"specificity\":40,\"safety_ok\":true,\"fixes\":[\"Reduce hook to ≤9 words (e.g., \\\"Life m"
+  },
+  {
+   "at": "2026-12-06T01:53:02",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Feeling Numb? Ye Dissociation Ho Sakta Hai\",\"title_en\":\"Feeling Numb? It Could Be Dissociation\",\"formula\":\"12."
+  },
+  {
+   "at": "2026-12-06T02:01:32",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Feeling Numb? 3 Signs of Dissociation You Must Know\",\"Why Your Brain Feels Detached – 2 Types Explained\",\"Li"
   }
  ],
  "pending": [],
  "errors": [],
  "approved_changes": [],
- "stage_now": "script"
+ "stage_now": "voice"
 }
