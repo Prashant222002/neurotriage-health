@@ -1,0 +1,118 @@
+{
+ "key": "2026-12-06",
+ "kind": "short",
+ "created": "2026-12-06T00:21:21",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Dissociation & feeling “numb” – what it really means & how safe, evidence‑based treatment works (therapy + medication)",
+  "verified": [
+   "Two main types are depersonalisation (detached from self) and derealisation (world feels unreal)."
+  ],
+  "sources": [
+   {
+    "title": "Depersonalization-Derealization Disorder: Etiological Mechanism, Diagnosis and Management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40093848/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Ever felt like you’re watching your day on mute? 🎧 What if that ‘numb’ feeling is actually your brain’s SOS signal – and there’s a safe way to answer it?",
+  "tip": "Use the 5‑4‑3‑2‑1 grounding exercise: name 5 things you see, 4 you touch, 3 you hear, 2 you smell, 1 you taste, for 30 seconds when you notice yourself zoning out.",
+  "dropped": [
+   "~10‑15% of adolescents report occasional dissociative episodes (APA 2022). (unsupported)",
+   "Dissociation often follows overwhelming stress or trauma as a protective brain response (WHO 2023). (number not in cited evidence)",
+   "CBT and grounding‑focused psychotherapy reduce symptoms in ≈70% of youth after 8‑12 weeks (NIMHANS 2 (unsupported)",
+   "Low‑dose SSRIs or SNRIs may be added for frequent/severe dissociation, showing modest improvement in (unsupported)",
+   "Early psycho‑education and coping tools improve school attendance and lower dropout risk (Lancet Chi (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {},
+ "handoff": [
+  {
+   "at": "2026-12-06T00:21:35",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\", \"title_en\": \"The Truth About Feeling Numb\", \"fo"
+  },
+  {
+   "at": "2026-12-06T00:21:42",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb\",\"formula"
+  },
+  {
+   "at": "2026-12-06T00:21:48",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb\",\"formula"
+  },
+  {
+   "at": "2026-12-06T00:24:03",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{ \"title\": \"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\", \"title_en\": \"The Truth About Feeling Numb\", \"fo"
+  },
+  {
+   "at": "2026-12-06T00:24:10",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb: Deperson"
+  },
+  {
+   "at": "2026-12-06T00:24:16",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb: Deperson"
+  },
+  {
+   "at": "2026-12-06T00:26:24",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\",\"title_en\":\"The Truth About Feeling Numb: Deperson"
+  },
+  {
+   "at": "2026-12-06T00:26:44",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{ \"title\": \"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\", \"title_en\": \"The Truth About Feeling Numb: Depe"
+  },
+  {
+   "at": "2026-12-06T00:27:05",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{ \"title\": \"Numb Feelings Ka Sach: Depersonalisation aur Derealisation\", \"title_en\": \"The Truth About Feeling Numb: Depe"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "script"
+}
