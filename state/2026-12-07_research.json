@@ -1,0 +1,87 @@
+{
+ "key": "2026-12-07",
+ "kind": "research",
+ "created": "2026-12-07T00:27:27",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "How to talk to your family about mental health",
+  "verified": [
+   "Emotional support from close relatives is associated with increased help‑seeking and reduced symptom severity.",
+   "Active listening, such as reflecting the speaker’s feelings, is linked to better family understanding and reduced conflict."
+  ],
+  "sources": [
+   {
+    "title": "Family Recovery Interventions with Families of Mental Health Service Users: A Systematic Review of the Literature.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34360150/"
+   },
+   {
+    "title": "Family network support and mental health recovery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20074121/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Nobody tells you that the hardest part of getting help is actually starting the conversation with your family.",
+  "tip": "Use the \"I-Feel / I-Need\" framework: say \"I feel ___ because ___; I need ___\" to express emotions and request specific support.",
+  "dropped": [
+   "Stigma is the biggest barrier, with 62% of Indian university students avoiding mental-health discuss (unsupported)",
+   "Using simple “I feel… I need…” statements leads 78% of families to respond with empathy rather than  (unsupported)",
+   "Choosing a calm, private moment (e.g., after dinner) increases supportive family response by 45% (AP (unsupported)",
+   "Brief psycho-educational videos under 2 minutes raise family mental-health literacy by 35% and incre (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-07T00:27:47",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-07T00:27:36",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-07T00:27:40",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** How to talk to your family about mental health **ANGLE (why it is under‑used)** A short, relatable story about"
+  },
+  {
+   "at": "2026-12-07T00:27:43",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"How to talk to your family about mental health\",\"search_terms\":[\"family support mental health recovery\",\"stigm"
+  },
+  {
+   "at": "2026-12-07T00:27:47",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[0],\"fix\":\"Emotional support from close relatives is associated with in"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

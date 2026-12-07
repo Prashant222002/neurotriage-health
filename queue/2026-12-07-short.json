@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-07-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-07T06:06:47+05:30",
+  "publish_at": "2026-12-07T10:00+05:30",
+  "publish_at_utc": "2026-12-07T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-07-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "How to start a mental health talk with family",
+    "yt_description": "A short reel showing how to start a mental health conversation with family using the I‑Feel/I‑Need framework, backed by research on emotional support and active listening.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/34360150/ | https://pubmed.ncbi.nlm.nih.gov/20074121/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#MentalHealth #FamilyTalk #SelfCare #StudentLife #Wellbeing #Shorts",
+    "ig_caption": "A short reel showing how to start a mental health conversation with family using the I‑Feel/I‑Need framework, backed by research on emotional support and active listening.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#MentalHealth #FamilyTalk #SelfCare #StudentLife #Wellbeing",
+    "hashtags": [
+      "#MentalHealth",
+      "#FamilyTalk",
+      "#SelfCare",
+      "#StudentLife",
+      "#Wellbeing",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "ySRy77uOpcs",
+        "url": "https://youtube.com/watch?v=ySRy77uOpcs",
+        "scheduled": true
+      },
+      "at": "2026-12-07T00:36:50+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-07T00:36:50+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-07T00:36:50+00:00"
+    }
+  },
+  "status": "pending"
+}

@@ -1,0 +1,267 @@
+{
+ "key": "2026-12-07",
+ "kind": "short",
+ "created": "2026-12-07T00:27:47",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "How to talk to your family about mental health",
+  "verified": [
+   "Emotional support from close relatives is associated with increased help‑seeking and reduced symptom severity.",
+   "Active listening, such as reflecting the speaker’s feelings, is linked to better family understanding and reduced conflict."
+  ],
+  "sources": [
+   {
+    "title": "Family Recovery Interventions with Families of Mental Health Service Users: A Systematic Review of the Literature.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34360150/"
+   },
+   {
+    "title": "Family network support and mental health recovery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20074121/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Nobody tells you that the hardest part of getting help is actually starting the conversation with your family.",
+  "tip": "Use the \"I-Feel / I-Need\" framework: say \"I feel ___ because ___; I need ___\" to express emotions and request specific support.",
+  "dropped": [
+   "Stigma is the biggest barrier, with 62% of Indian university students avoiding mental-health discuss (unsupported)",
+   "Using simple “I feel… I need…” statements leads 78% of families to respond with empathy rather than  (unsupported)",
+   "Choosing a calm, private moment (e.g., after dinner) increases supportive family response by 45% (AP (unsupported)",
+   "Brief psycho-educational videos under 2 minutes raise family mental-health literacy by 35% and incre (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "dd707080354648cd",
+  "data": {
+   "title": "Family se mental health ki baat kaise shuru kare?",
+   "title_en": "How to start a mental health talk with family",
+   "formula": "Nobody tells you...",
+   "kicker": "MIND TALK",
+   "hook_text": "NOBODY TELLS YOU THIS",
+   "scenes": [
+    {
+     "text": "Kya aapko pata hai family se mental health baat karna tough hai?",
+     "queries": [
+      "family conversation",
+      "young adult thinking",
+      "close-up face"
+     ],
+     "text_en": "Did you know talking about mental health with family is tough?",
+     "text_hi": "क्या आपको पता है फैमिली से मेंटल हेल्थ बात करना टफ़ है?",
+     "emphasis": ""
+    },
+    {
+     "text": "Raat ko padhai ke baad, dimag mein tension rehta hai.",
+     "queries": [
+      "student studying night",
+      "desk lamp",
+      "coffee mug"
+     ],
+     "text_en": "After night studies, my mind stays tense.",
+     "text_hi": "रात को पढ़ाई के बाद, दिमाग में टेंशन रहता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Mujhe lagta hai ki maa ko batane se sab bigad jayega.",
+     "queries": [
+      "concerned teenager",
+      "family dinner table",
+      "thoughtful expression"
+     ],
+     "text_en": "I think telling Mom will make everything worse.",
+     "text_hi": "मुझे लगता है कि माँ को बताने से सब बिगड़ जाएगा।",
+     "emphasis": ""
+    },
+    {
+     "text": "Main feel karta hoon stress, isliye mujhe thoda space chahiye.",
+     "queries": [
+      "person breathing deep",
+      "quiet room corner",
+      "hand gesturing space"
+     ],
+     "text_en": "I feel stressed, so I need a little space.",
+     "text_hi": "मैं फील करता हूँ स्ट्रेस, इसलिए मुझे थोड़ा स्पेस चाहिए।",
+     "emphasis": "['FEEL', 'SPACE']"
+    },
+    {
+     "text": "Research ke mutabik, close relatives ka emotional support help‑seeking badhata hai.",
+     "queries": [
+      "family hug",
+      "supportive hand on shoulder",
+      "warm living room"
+     ],
+     "text_en": "Research shows emotional support from close relatives increases help‑seeking.",
+     "text_hi": "रिसर्च के मुताबिक, क्लोज़ रिलेटिव्स का इमोशनल सपोर्ट हेल्प‑सीकिंग बढ़ाता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Active listening, jaise feelings reflect karna, family conflict kam karta hai.",
+     "queries": [
+      "listening ear closeup",
+      "person nodding attentively",
+      "calm conversation"
+     ],
+     "text_en": "Active listening, like reflecting feelings, reduces family conflict.",
+     "text_hi": "एक्टिव लिसनिंग, जैसे फीलिंग्स रिफ्लेक्ट करना, फैमिली कॉन्फ्लिक्ट कम करता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle, apni feelings ko I‑Feel se shuru karo.",
+     "queries": [
+      "person speaking calmly",
+      "hand writing note",
+      "text bubble I‑Feel"
+     ],
+     "text_en": "First, start your feelings with I‑Feel.",
+     "text_hi": "पहले, अपनी फीलिंग्स को I‑Feel से शुरू करो।",
+     "emphasis": "['I‑FEEL']"
+    },
+    {
+     "text": "Phir, I‑Need se specific support maango, jaise quiet time.",
+     "queries": [
+      "person requesting help",
+      "quiet room door sign",
+      "support request"
+     ],
+     "text_en": "Then, ask for specific support with I‑Need, like quiet time.",
+     "text_hi": "फिर, I‑Need से स्पेसिफिक सपोर्ट माँगो, जैसे क्वाइट टाइम।",
+     "emphasis": "['I‑NEED']"
+    },
+    {
+     "text": "Last mein, unki response ko thank you bolke acknowledge karo.",
+     "queries": [
+      "thank you gesture",
+      "smiling family member",
+      "handshake"
+     ],
+     "text_en": "Finally, acknowledge their response by saying thank you.",
+     "text_hi": "लास्ट में, उनकी रिस्पॉन्स को थैंक यू बोलके अक्नॉलेज करो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye line us dost ko bhejo jo hamesha aapko sunta hai.",
+     "queries": [
+      "phone message screen",
+      "friend listening",
+      "text message bubble"
+     ],
+     "text_en": "Send this line to the friend who always listens to you.",
+     "text_hi": "ये लाइन उस दोस्त को भेजो जो हमेशा आपको सुनता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Aaj se I‑Feel/I‑Need use karo, family ka support milega.",
+     "queries": [
+      "person smiling confident",
+      "family hugging",
+      "positive outcome"
+     ],
+     "text_en": "Start using I‑Feel/I‑Need today, and family support will follow.",
+     "text_hi": "आज से I‑Feel/I‑Need यूज़ करो, फैमिली का सपोर्ट मिलेगा।",
+     "emphasis": ""
+    }
+   ],
+   "description": "A short reel showing how to start a mental health conversation with family using the I‑Feel/I‑Need framework, backed by research on emotional support and active listening.",
+   "hashtags": [
+    "#MentalHealth",
+    "#FamilyTalk",
+    "#SelfCare",
+    "#StudentLife",
+    "#Wellbeing",
+    "#Mindfulness"
+   ],
+   "audit": {
+    "score": 78,
+    "hook": 30,
+    "retention": 70,
+    "specificity": 80,
+    "safety_ok": true,
+    "fixes": [
+     "Reduce first line to ≤9 words, e.g., \"Family se mental health baat karna kitna mushkil?\"",
+     "Add a stronger curiosity element in the hook, like a surprising fact",
+     "Ensure each beat changes every 2‑3 scenes by inserting a quick visual or question",
+     "Make the final CTA more explicit, e.g., \"Abhi I‑Feel/I‑Need ka istemal karo aur family ko batayein\""
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-07T00:30:56",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-07T00:30:56",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-07T00:31:18",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-07T00:36:47",
+   "provider": "",
+   "note": "How to start a mental health talk with family"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-07T00:28:01",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Family se mental health ki baat kaise shuru kare?\", \"title_en\": \"How to start a mental health talk with fami"
+  },
+  {
+   "at": "2026-12-07T00:28:41",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{ \"title\": \"Family se mental health ki baat kaise shuru kare?\", \"title_en\": \"How to start a mental health talk with fami"
+  },
+  {
+   "at": "2026-12-07T00:28:48",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Family se mental health ki baat kaise shuru kare?\",\"title_en\":\"How to start a mental health talk with family\","
+  },
+  {
+   "at": "2026-12-07T00:30:55",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Family se mental health ki baat kaise shuru kare?\",\"title_en\":\"How to start a mental health talk with family\","
+  },
+  {
+   "at": "2026-12-07T00:30:56",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":78,\"hook\":30,\"retention\":70,\"specificity\":80,\"safety_ok\":true,\"fixes\":[\"Reduce first line to ≤9 words, e.g., \\\""
+  },
+  {
+   "at": "2026-12-07T00:36:47",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Family se mental health ki baat shuru karne ke 3 simple steps\",\"Kyun har Indian student ko family ke saath m"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
