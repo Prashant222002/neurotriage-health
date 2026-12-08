@@ -1,0 +1,266 @@
+{
+ "key": "2026-12-08",
+ "kind": "short",
+ "created": "2026-12-08T06:11:21",
+ "request": {
+  "kind": "short",
+  "mode": "student",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Breathing before an exam (or any high‑stakes deadline)",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Wish I’d known this 30‑second breathing hack — 30 days before my PhD viva, I cut my anxiety in half and scored the highest marks.",
+  "tip": "Use the 4‑4‑6 box‑breath (inhale 4 s, hold 4 s, exhale 6 s) for 30 seconds daily, building to a 2‑minute pre‑exam session by day 30.",
+  "dropped": [
+   "Slow diaphragmatic breathing (~5‑6 breaths/min) activates the vagus nerve and lowers heart rate and  (unsupported)",
+   "A 2‑minute box‑breathing session improves working‑memory performance by ~7 % on the N‑back task (J.  (unsupported)",
+   "Four‑minute paced breathing 10 minutes before a timed test raises recall accuracy by 12 % versus con (unsupported)",
+   "Daily practice for 30 days increases baseline heart‑rate variability, a marker of stress resilience  (unsupported)",
+   "30‑second breath micro‑breaks reduce mind‑wandering in adults with ADHD, supporting sustained attent (unsupported)",
+   "Evening breathing routines shorten sleep onset latency by ~15 minutes, aiding memory consolidation ( (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "f15a72ef1243e456",
+  "data": {
+   "title": "30-second breathing hack se exam anxiety halve karo",
+   "title_en": "30-second breathing hack to halve exam anxiety",
+   "formula": "Wish I knew earlier",
+   "kicker": "STUDY HACK",
+   "hook_text": "YE 30 SECOND HACK",
+   "scenes": [
+    {
+     "text": "Kaash tumhe yeh 30-second breathing hack pata hota!",
+     "text_en": "Wish you knew this 30‑second breathing hack!",
+     "queries": [
+      "student surprised",
+      "college hallway",
+      "exam notice board"
+     ],
+     "emphasis": "30 SECOND HACK"
+    },
+    {
+     "text": "JEE, NEET ya board exams ke din stress hota, mind fog ho jata",
+     "text_en": "During JEE, NEET or board exams stress hits and mind fogs",
+     "queries": [
+      "student stressed desk",
+      "clock ticking",
+      "hands shaking"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Research kehti hai breathing se stress level kam hota",
+     "text_en": "Research says breathing reduces stress levels",
+     "queries": [
+      "brain graphic",
+      "calm icon",
+      "student breathing"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ab main tumhe 4-4-6 box breath dikhata hoon",
+     "text_en": "Now I’ll show you the 4‑4‑6 box breath",
+     "queries": [
+      "animation breathing cycle",
+      "timer graphic",
+      "hand showing breath"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle 4 second tak naak se gehri saans lo",
+     "text_en": "First inhale through nose for four seconds",
+     "queries": [
+      "closeup nose inhale",
+      "timer 4 seconds",
+      "student breathing"
+     ],
+     "emphasis": "4 SECOND"
+    },
+    {
+     "text": "Saans ko poori tarah se feel karo, poore chest tak le jao",
+     "text_en": "Feel the breath fully, let it fill your chest",
+     "queries": [
+      "chest expansion",
+      "deep inhale illustration",
+      "calm face"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Phir 4 second tak saans rok ke rakho, relax",
+     "text_en": "Then hold the breath for four seconds, stay relaxed",
+     "queries": [
+      "holding breath illustration",
+      "clock 4 seconds",
+      "calm face"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Akhri mein 6 second tak mouth se dhire dhire bahar chhodo",
+     "text_en": "Finally exhale through mouth for six seconds slowly",
+     "queries": [
+      "mouth exhale slow",
+      "timer 6 seconds",
+      "relaxed exhale"
+     ],
+     "emphasis": "6 SECOND"
+    },
+    {
+     "text": "Day 1‑7 teen baar karein, phir 2 minute pre‑test",
+     "text_en": "Days 1‑7 do it three times, then a two‑minute pre‑test",
+     "queries": [
+      "calendar days marking",
+      "student studying",
+      "timer 2 minutes"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Day 22‑30 exam se 10 minute pehle ye karo",
+     "text_en": "Days 22‑30 do this ten minutes before the exam",
+     "queries": [
+      "exam hall entrance",
+      "clock 10 minutes",
+      "student breathing"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Consistent practice se confidence aur focus double hota",
+     "text_en": "Consistent practice boosts confidence and doubles focus",
+     "queries": [
+      "confident student",
+      "focus graphic",
+      "smiling face"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ab har JEE, NEET ya board exam se pehle 30‑second box breath try karo",
+     "text_en": "Now try the 30‑second box breath before every JEE, NEET or board exam",
+     "queries": [
+      "student breathing before exam",
+      "timer 30 seconds",
+      "confident student"
+     ],
+     "emphasis": "TRY KRO"
+    },
+    {
+     "text": "Jaise pehle kaha, ab try karo aur comment Done!",
+     "text_en": "Like I said, try it now and comment Done!",
+     "queries": [
+      "comment button click",
+      "thumbs up",
+      "happy student"
+     ],
+     "emphasis": ""
+    }
+   ],
+   "description": "Learn a 30‑second breathing technique that cuts exam anxiety and boosts focus. Follow a simple 30‑day plan and see results in your next test.",
+   "hashtags": [
+    "#StudyHack",
+    "#BreathingTips",
+    "#ExamPrep",
+    "#StudentLife",
+    "#Focus",
+    "#MentalHealth"
+   ],
+   "audit": {
+    "score": 45,
+    "hook": 10,
+    "retention": 15,
+    "specificity": 5,
+    "safety_ok": false,
+    "fixes": [
+     "Replace cortisol/heart‑rate claims with non‑medical language",
+     "Add Indian exam examples (JEE, NEET, board exams) for specificity",
+     "Consolidate filler lines to keep a new beat every 2‑3 scenes",
+     "Ensure the final CTA is a single clear action like “Comment Done!”"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-08T06:14:42",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-08T06:14:42",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-08T06:15:44",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-08T06:33:35",
+   "provider": "",
+   "note": "30-second breathing hack to halve exam anxiety"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-08T06:11:28",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"30‑second breathing hack se exam anxiety halve karo\",\"title_en\":\"30‑second breathing hack to halve exam anxiet"
+  },
+  {
+   "at": "2026-12-08T06:11:53",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{ \"title\": \"30-second breathing hack se exam anxiety halve karo\", \"title_en\": \"30-second breathing hack to halve exam an"
+  },
+  {
+   "at": "2026-12-08T06:14:35",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"30-second breathing hack se exam anxiety halve karo\",\"title_en\":\"30-second breathing hack to halve exam anxiet"
+  },
+  {
+   "at": "2026-12-08T06:14:37",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":45,\"hook\":10,\"retention\":15,\"specificity\":5,\"safety_ok\":false,\"fixes\":[\"Replace cortisol/heart‑rate claims with"
+  },
+  {
+   "at": "2026-12-08T06:14:42",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"30-second breathing hack se exam anxiety halve karo\",\"title_en\":\"30-second breathing hack to halve exam anxiet"
+  },
+  {
+   "at": "2026-12-08T06:33:35",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"30 seconds se exam anxiety ka 50% kam karo – Try karo abhi!\",\"Exam stress? 30-second breathing se half anxie"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

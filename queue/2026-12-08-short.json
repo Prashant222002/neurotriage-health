@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-08-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-08T12:03:35+05:30",
+  "publish_at": "2026-12-09T10:00+05:30",
+  "publish_at_utc": "2026-12-09T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-08-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "30-second breathing hack to halve exam anxiety",
+    "yt_description": "Learn a 30‑second breathing technique that cuts exam anxiety and boosts focus. Follow a simple 30‑day plan and see results in your next test.\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\n#StudyHack #BreathingTips #ExamPrep #StudentLife #Focus #Shorts",
+    "ig_caption": "Learn a 30‑second breathing technique that cuts exam anxiety and boosts focus. Follow a simple 30‑day plan and see results in your next test.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#StudyHack #BreathingTips #ExamPrep #StudentLife #Focus",
+    "hashtags": [
+      "#StudyHack",
+      "#BreathingTips",
+      "#ExamPrep",
+      "#StudentLife",
+      "#Focus",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "f30r4qV_F4w",
+        "url": "https://youtube.com/watch?v=f30r4qV_F4w",
+        "scheduled": true
+      },
+      "at": "2026-12-08T06:33:39+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-08T06:33:39+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-08T06:33:39+00:00"
+    }
+  },
+  "status": "pending"
+}

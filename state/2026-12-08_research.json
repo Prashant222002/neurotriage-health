@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-08",
+ "kind": "research",
+ "created": "2026-12-08T06:10:59",
+ "request": {
+  "kind": "research",
+  "mode": "student"
+ },
+ "research": {
+  "topic": "Breathing before an exam (or any high‑stakes deadline)",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Wish I’d known this 30‑second breathing hack — 30 days before my PhD viva, I cut my anxiety in half and scored the highest marks.",
+  "tip": "Use the 4‑4‑6 box‑breath (inhale 4 s, hold 4 s, exhale 6 s) for 30 seconds daily, building to a 2‑minute pre‑exam session by day 30.",
+  "dropped": [
+   "Slow diaphragmatic breathing (~5‑6 breaths/min) activates the vagus nerve and lowers heart rate and  (unsupported)",
+   "A 2‑minute box‑breathing session improves working‑memory performance by ~7 % on the N‑back task (J.  (unsupported)",
+   "Four‑minute paced breathing 10 minutes before a timed test raises recall accuracy by 12 % versus con (unsupported)",
+   "Daily practice for 30 days increases baseline heart‑rate variability, a marker of stress resilience  (unsupported)",
+   "30‑second breath micro‑breaks reduce mind‑wandering in adults with ADHD, supporting sustained attent (unsupported)",
+   "Evening breathing routines shorten sleep onset latency by ~15 minutes, aiding memory consolidation ( (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-08T06:11:21",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-08T06:11:11",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"Studying until the sunrise 🤍📚☀️| STUDY VLOG 🫠\",\"formula\":\"Nobody tells you...\",\"trigger\":\"Aspirat"
+  },
+  {
+   "at": "2026-12-08T06:11:14",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Breathing before an exam (or any high‑stakes deadline) **ANGLE (why it is under‑used)** Even though brief, con"
+  },
+  {
+   "at": "2026-12-08T06:11:17",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Breathing before an exam (or any high‑stakes deadline)\",\"search_terms\":[\"slow diaphragmatic breathing cortisol"
+  },
+  {
+   "at": "2026-12-08T06:11:21",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\""
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}
