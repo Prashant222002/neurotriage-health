@@ -36,11 +36,11 @@
     },
     "instagram": {
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "result": {
-        "error": "container: {'error': {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'As4Awlgc8kL6FLh_Xs2H8zE'}}"
+        "error": "container: {'error': {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'A-OEKb83_3rKUAqaNOUU58j'}}"
       },
-      "at": "2026-12-08T02:48:21+00:00"
+      "at": "2026-12-08T15:17:37+00:00"
     },
     "facebook": {
       "status": "skipped",
@@ -51,5 +51,5 @@
       "at": "2026-12-07T00:36:50+00:00"
     }
   },
-  "status": "pending"
+  "status": "complete"
 }
