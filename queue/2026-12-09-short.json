@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-09-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-09T09:40:54+05:30",
+  "publish_at": "2026-12-10T10:00+05:30",
+  "publish_at_utc": "2026-12-10T04:30+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-09-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "Adjustment Disorder: A Health‑Science Student's 5‑Minute Reset",
+    "yt_description": "A quick 45‑second reel showing how a health‑science student can recognize and manage Adjustment Disorder symptoms with a simple 3‑2‑1 Reset technique. Practical steps are demonstrated for everyday stress in med school.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/22686364/ | https://pubmed.ncbi.nlm.nih.gov/38344491/ | https://pubmed.ncbi.nlm.nih.gov/41468451/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#AdjustmentDisorder #MedStudentLife #MentalHealth #StudyTips #ResetRoutine #Shorts",
+    "ig_caption": "A quick 45‑second reel showing how a health‑science student can recognize and manage Adjustment Disorder symptoms with a simple 3‑2‑1 Reset technique. Practical steps are demonstrated for everyday stress in med school.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#AdjustmentDisorder #MedStudentLife #MentalHealth #StudyTips #ResetRoutine",
+    "hashtags": [
+      "#AdjustmentDisorder",
+      "#MedStudentLife",
+      "#MentalHealth",
+      "#StudyTips",
+      "#ResetRoutine",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "LF1D-pxkdnc",
+        "url": "https://youtube.com/watch?v=LF1D-pxkdnc",
+        "scheduled": true
+      },
+      "at": "2026-12-09T04:10:58+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-09T04:10:58+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-09T04:10:58+00:00"
+    }
+  },
+  "status": "pending"
+}

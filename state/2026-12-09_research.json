@@ -1,0 +1,91 @@
+{
+ "key": "2026-12-09",
+ "kind": "research",
+ "created": "2026-12-09T03:50:59",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Adjustment Disorder – a day in the life of a health‑science student",
+  "verified": [
+   "A proportion of college students, possibly around several percent, meet criteria for Adjustment Disorder during the first year of major life changes.",
+   "Typical triggers can include moving away for school, beginning clinical rotations, experiencing loss, or sudden changes in academic expectations.",
+   "Core symptoms often emerge within a few months of the stressor and may involve persistent sadness, anxiety, irritability, concentration problems, sleep disturbances, and reduced academic performance."
+  ],
+  "sources": [
+   {
+    "title": "Homesickness and adjustment in university students.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22686364/"
+   },
+   {
+    "title": "Prevalence of Adjustment Disorder and Its Predictors Among First- and Second-Year Medical Students in Madinah, Saudi Arabia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38344491/"
+   },
+   {
+    "title": "Adjustment disorder in help-seeking college students: prevalence, predictors, associations with academic adjustment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41468451/"
+   }
+  ],
+  "level": "partial",
+  "hook": "You think moving to a new city for med school is exciting… until 8 am hits and your brain feels stuck in ‘pause’ mode. Here’s what a 5‑minute reset looks like for someone battling an invisible hurdle called Adjustment Disorder.",
+  "tip": "The 3‑2‑1 Reset: 3 min grounding (name 3 things you see, hear, feel), 2 min write two small actions to ease the stressor, 1 min box breathing (4‑4‑4).",
+  "dropped": [
+   "Symptoms usually improve within 6 months once the individual adapts or receives support; longer pers (unsupported)",
+   "Brief cognitive‑behavioral strategies, problem‑solving therapy, and structured routine building have (unsupported)",
+   "Mild adjustment distress can lower working memory by up to 15% and increase exam‑day anxiety (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-09T03:51:25",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-09T03:51:12",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-09T03:51:16",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Adjustment Disorder (big life change) – “A Day in the Life” of a health‑science student **ANGLE (why it is und"
+  },
+  {
+   "at": "2026-12-09T03:51:19",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Adjustment Disorder – a day in the life of a health‑science student\",\"search_terms\":[\"adjustment disorder prev"
+  },
+  {
+   "at": "2026-12-09T03:51:25",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[2,3],\"fix\":\"A proportion of college students, possibly around several "
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

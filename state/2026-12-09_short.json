@@ -1,0 +1,262 @@
+{
+ "key": "2026-12-09",
+ "kind": "short",
+ "created": "2026-12-09T03:51:25",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Adjustment Disorder – a day in the life of a health‑science student",
+  "verified": [
+   "A proportion of college students, possibly around several percent, meet criteria for Adjustment Disorder during the first year of major life changes.",
+   "Typical triggers can include moving away for school, beginning clinical rotations, experiencing loss, or sudden changes in academic expectations.",
+   "Core symptoms often emerge within a few months of the stressor and may involve persistent sadness, anxiety, irritability, concentration problems, sleep disturbances, and reduced academic performance."
+  ],
+  "sources": [
+   {
+    "title": "Homesickness and adjustment in university students.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22686364/"
+   },
+   {
+    "title": "Prevalence of Adjustment Disorder and Its Predictors Among First- and Second-Year Medical Students in Madinah, Saudi Arabia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38344491/"
+   },
+   {
+    "title": "Adjustment disorder in help-seeking college students: prevalence, predictors, associations with academic adjustment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41468451/"
+   }
+  ],
+  "level": "partial",
+  "hook": "You think moving to a new city for med school is exciting… until 8 am hits and your brain feels stuck in ‘pause’ mode. Here’s what a 5‑minute reset looks like for someone battling an invisible hurdle called Adjustment Disorder.",
+  "tip": "The 3‑2‑1 Reset: 3 min grounding (name 3 things you see, hear, feel), 2 min write two small actions to ease the stressor, 1 min box breathing (4‑4‑4).",
+  "dropped": [
+   "Symptoms usually improve within 6 months once the individual adapts or receives support; longer pers (unsupported)",
+   "Brief cognitive‑behavioral strategies, problem‑solving therapy, and structured routine building have (unsupported)",
+   "Mild adjustment distress can lower working memory by up to 15% and increase exam‑day anxiety (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "967ba86067179a3a",
+  "data": {
+   "title": "Adjustment Disorder? Ek Med Student Ka 5‑Minute Reset",
+   "title_en": "Adjustment Disorder: A Health‑Science Student's 5‑Minute Reset",
+   "formula": "Nobody tells you...",
+   "kicker": "STUDENT MIND",
+   "hook_text": "NOBODY TELLS YOU THIS",
+   "scenes": [
+    {
+     "text": "Med school ka stress aapko kitna hota?",
+     "text_en": "How much stress does med school bring?",
+     "queries": [
+      "college campus morning",
+      "student looking confused",
+      "alarm clock closeup"
+     ],
+     "emphasis": "MED SCHOOL"
+    },
+    {
+     "text": "Kya aapne socha hai ki moving ya rotation aapko kyun affect karta?",
+     "text_en": "Have you ever wondered why moving or rotations affect you?",
+     "queries": [
+      "moving boxes hostel",
+      "clinical rotation sign",
+      "student packing suitcase"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Subah 8 baje alarm bajta, par dimaag pause button pe.",
+     "text_en": "At 8 am the alarm rings, but the mind is on pause.",
+     "queries": [
+      "alarm clock ringing",
+      "student yawning bed",
+      "morning sunlight window"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Classes ke beech, sudden assignment deadline aati, anxiety badh jaati.",
+     "text_en": "Between classes, a sudden assignment deadline appears, anxiety rises.",
+     "queries": [
+      "student receiving email",
+      "deadline calendar",
+      "anxious student desk"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Evening mein, notes padhte hue concentration bilkul khatam.",
+     "text_en": "In the evening, while reading notes, concentration completely drops.",
+     "queries": [
+      "student studying night",
+      "head down notebook",
+      "coffee steam desk"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Studies show adjustment disorder symptoms jaise sadness, irritability, aur sleep problems. Agar aapko ye feel ho, ek counselor se baat karna madadgar ho sakta hai.",
+     "text_en": "Studies show adjustment disorder symptoms like sadness, irritability, and sleep problems. If you notice these, talking to a counselor can help.",
+     "queries": [
+      "brain illustration",
+      "mental health infographic",
+      "student looking thoughtful"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ab 3‑2‑1 Reset try karo, shuru grounding se.",
+     "text_en": "Now try the 3‑2‑1 Reset, starting with grounding.",
+     "queries": [
+      "grounding exercise nature",
+      "student eyes closed outdoors",
+      "hands touching tree"
+     ],
+     "emphasis": "3-2-1 RESET"
+    },
+    {
+     "text": "Grounding ke liye, 3 cheezein dekho, suno, feel karo.",
+     "text_en": "For grounding, notice three things you see, hear, and feel.",
+     "queries": [
+      "student looking around outdoors",
+      "nature sounds",
+      "hands touching leaves"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Do minute mein 3 cheezein name karo, phir likho.",
+     "text_en": "In two minutes name three things, then write them down.",
+     "queries": [
+      "writing list notebook",
+      "student noting down",
+      "closeup pen paper"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Last minute, 1 minute box breathing se heart calm karo.",
+     "text_en": "Finally, one minute of box breathing calms the heart.",
+     "queries": [
+      "box breathing animation",
+      "student breathing exercise",
+      "timer countdown"
+     ],
+     "emphasis": "BOX BREATHING"
+    },
+    {
+     "text": "Yeh teen steps se stress kam hota, focus wapas aata.",
+     "text_en": "These three steps reduce stress and bring focus back.",
+     "queries": [
+      "student smiling relaxed",
+      "sunrise campus walk",
+      "group study happy"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ye tip apne roommate ko bhejo, dono milke reset karenge.",
+     "text_en": "Send this tip to your roommate; you’ll reset together.",
+     "queries": [
+      "two students chatting",
+      "roommate sharing tip",
+      "phone message screenshot"
+     ],
+     "emphasis": "ROOMMATE"
+    }
+   ],
+   "description": "A quick 45‑second reel showing how a health‑science student can recognize and manage Adjustment Disorder symptoms with a simple 3‑2‑1 Reset technique. Practical steps are demonstrated for everyday stress in med school.",
+   "hashtags": [
+    "#AdjustmentDisorder",
+    "#MedStudentLife",
+    "#MentalHealth",
+    "#StudyTips",
+    "#ResetRoutine",
+    "#StudentWellbeing"
+   ],
+   "audit": {
+    "score": 60,
+    "hook": 30,
+    "retention": 65,
+    "specificity": 85,
+    "safety_ok": true,
+    "fixes": [
+     "Trim first line to ≤9 words (e.g., \"Med school ka stress aapko kitna hota?\")",
+     "Introduce a stronger open‑loop question by scene 2 to boost curiosity",
+     "Split longer scenes into shorter beats for better pacing",
+     "Replace vague research phrasing with \"Studies show\" to stay safe"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-09T03:52:11",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-09T03:52:11",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-09T03:53:09",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-09T04:10:54",
+   "provider": "",
+   "note": "Adjustment Disorder: A Health‑Science Student's 5‑Minute Res"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-09T03:51:52",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Adjustment Disorder? Ek Med Student Ka 5‑Minute Reset\",\"title_en\":\"Adjustment Disorder: A Health‑Science Stude"
+  },
+  {
+   "at": "2026-12-09T03:52:05",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Adjustment Disorder? Ek Med Student Ka 5‑Minute Reset\",\"title_en\":\"Adjustment Disorder: A Health‑Science Stude"
+  },
+  {
+   "at": "2026-12-09T03:52:06",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":60,\"hook\":30,\"retention\":65,\"specificity\":85,\"safety_ok\":true,\"fixes\":[\"Trim first line to ≤9 words (e.g., \\\"Me"
+  },
+  {
+   "at": "2026-12-09T03:52:11",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Adjustment Disorder? Ek Med Student Ka 5‑Minute Reset\",\"title_en\":\"Adjustment Disorder: A Health‑Science Stude"
+  },
+  {
+   "at": "2026-12-09T04:10:54",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Adjustment Disorder? Ek Med Student Ka 5‑Minute Reset\",\"College Stress? 5‑Minute Reset for Med Students\",\"Ka"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
