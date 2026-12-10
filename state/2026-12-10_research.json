@@ -1,0 +1,79 @@
+{
+ "key": "2026-12-10",
+ "kind": "research",
+ "created": "2026-12-10T03:58:16",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Self‑assessment vs. diagnosis: why a score is not a label",
+  "verified": [
+   "Self‑report bias (e.g., fatigue, social desirability) may affect questionnaire scores.",
+   "Self‑report bias such as fatigue or social desirability can skew questionnaire scores"
+  ],
+  "sources": [],
+  "level": "partial",
+  "hook": "Nobody tells you that a 7‑question quiz can feel like a medical report – but it’s NOT one.",
+  "tip": "Take a validated self‑assessment once a month, log the score and context, and if it exceeds the cut‑off schedule a brief tele‑consultation with a clinician.",
+  "dropped": [
+   "Screening tools have validated cut‑offs but sensitivity and specificity are around 80 % (number not in cited evidence)",
+   "Students who act on a high‑risk screen and seek professional help show a 30‑40 % faster reduction in (unsupported)",
+   "Cultural stigma can lead to under‑reporting of symptoms, lowering scores in collectivist contexts (unsupported)",
+   "AI‑based chat‑bots provide psycho‑education but are not authorized to diagnose (unsupported)",
+   "A single screening snapshot is insufficient; re‑testing after 2‑4 weeks captures symptom changes (uncertain + number not backed)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-10T03:58:38",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-10T03:58:28",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-10T03:58:31",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Self‑assessment vs. diagnosis: why a score is not a label **ANGLE (why it is under‑used)** Many students treat"
+  },
+  {
+   "at": "2026-12-10T03:58:32",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Self‑assessment vs. diagnosis: why a score is not a label\",\"search_terms\":[\"GAD-7 sensitivity specificity\",\"on"
+  },
+  {
+   "at": "2026-12-10T03:58:38",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"supported\",\"cites\":[0,1],\"fix\":\"\"},{\"i\":1,\"verdict\":\"uncertain\",\"cites\":[],\"fix\":\"Self‑rep"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-10-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-10T09:39:29+05:30",
+  "publish_at": "2026-12-10T10:04+05:30",
+  "publish_at_utc": "2026-12-10T04:34+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-10-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "Why a Quiz Score Isn't a Medical Diagnosis",
+    "yt_description": "Ever panicked after taking an online mental health quiz? Understand how fatigue and self-report bias can alter scores, and why a self-assessment is never a clinical diagnosis.\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#MentalHealthAwareness #SelfAssessment #PsychologyTips #StudentHealth #MindWellness #Shorts",
+    "ig_caption": "Ever panicked after taking an online mental health quiz? Understand how fatigue and self-report bias can alter scores, and why a self-assessment is never a clinical diagnosis.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#MentalHealthAwareness #SelfAssessment #PsychologyTips #StudentHealth #MindWellness",
+    "hashtags": [
+      "#MentalHealthAwareness",
+      "#SelfAssessment",
+      "#PsychologyTips",
+      "#StudentHealth",
+      "#MindWellness",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "TdYDttQFNes",
+        "url": "https://youtube.com/watch?v=TdYDttQFNes",
+        "scheduled": true
+      },
+      "at": "2026-12-10T04:09:32+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-10T04:09:32+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-10T04:09:32+00:00"
+    }
+  },
+  "status": "pending"
+}

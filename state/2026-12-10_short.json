@@ -1,0 +1,283 @@
+{
+ "key": "2026-12-10",
+ "kind": "short",
+ "created": "2026-12-10T03:58:38",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Self‑assessment vs. diagnosis: why a score is not a label",
+  "verified": [
+   "Self‑report bias (e.g., fatigue, social desirability) may affect questionnaire scores.",
+   "Self‑report bias such as fatigue or social desirability can skew questionnaire scores"
+  ],
+  "sources": [],
+  "level": "partial",
+  "hook": "Nobody tells you that a 7‑question quiz can feel like a medical report – but it’s NOT one.",
+  "tip": "Take a validated self‑assessment once a month, log the score and context, and if it exceeds the cut‑off schedule a brief tele‑consultation with a clinician.",
+  "dropped": [
+   "Screening tools have validated cut‑offs but sensitivity and specificity are around 80 % (number not in cited evidence)",
+   "Students who act on a high‑risk screen and seek professional help show a 30‑40 % faster reduction in (unsupported)",
+   "Cultural stigma can lead to under‑reporting of symptoms, lowering scores in collectivist contexts (unsupported)",
+   "AI‑based chat‑bots provide psycho‑education but are not authorized to diagnose (unsupported)",
+   "A single screening snapshot is insufficient; re‑testing after 2‑4 weeks captures symptom changes (uncertain + number not backed)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "f863d0fd2b7c23c8",
+  "data": {
+   "title": "Quiz Score Label Nahi Hai: Asli Sach Jaano",
+   "title_en": "Why a Quiz Score Isn't a Medical Diagnosis",
+   "formula": "Nobody tells you...",
+   "kicker": "MENTAL HEALTH FACT",
+   "hook_text": "Kya quiz score aapki health ko galat dikhata?",
+   "scenes": [
+    {
+     "text": "Online quiz ka score kabhi medical diagnosis nahi hota.",
+     "queries": [
+      "laptop screen showing quiz",
+      "person typing on phone",
+      "student at study desk"
+     ],
+     "text_en": "An online quiz score is never a medical diagnosis.",
+     "text_hi": "ऑनलाइन quiz का score कभी भी medical diagnosis नहीं होता।",
+     "emphasis": "NOT A DIAGNOSIS"
+    },
+    {
+     "text": "Engineering student Rohan jaise log saat sawal ke quiz se khud ko label karte hain.",
+     "queries": [
+      "thoughtful student looking phone",
+      "hands holding smartphone",
+      "young man sitting bed"
+     ],
+     "text_en": "People like engineering student Rohan often label themselves after just a seven-question quiz.",
+     "text_hi": "इंजीनियरिंग छात्र रोहन जैसे लोग सात सवाल के क्विज़ से खुद को लेबल करते हैं।",
+     "emphasis": ""
+    },
+    {
+     "text": "Par score aur clinical checkup mein zameen aasmaan ka farq hai.",
+     "queries": [
+      "doctor stethoscope on desk",
+      "medical consultation room",
+      "doctor writing clinical notes"
+     ],
+     "text_en": "But a score and a clinical evaluation are completely different.",
+     "text_hi": "पर score और clinical checkup में ज़मीन आसमान का फ़र्क़ है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Research suggests fatigue ya thakan se answers badal sakte hain. (Ek chhota statistic: kai log thakan se galat jawab dete hain.)",
+     "queries": [
+      "tired student rubbing eyes",
+      "person yawning at desk",
+      "empty coffee cup desk"
+     ],
+     "text_en": "Research suggests fatigue can easily change your test answers.",
+     "text_hi": "Research suggests fatigue या रोज़ की थकान से answers बदल सकते हैं।",
+     "emphasis": "FATIGUE BIAS"
+    },
+    {
+     "text": "Ye us dost ko yaad dilaye jo har quiz se ghabrata hai.",
+     "queries": [
+      "two friends talking bench",
+      "person sending text message",
+      "smiling college students outdoors"
+     ],
+     "text_en": "Remind a friend who panics over online quizzes.",
+     "text_hi": "ये उस दोस्त को याद दिलाए जो हर quiz से घबराता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Social desirability bias bhi test score ko skew kar sakta hai.",
+     "queries": [
+      "person filling paper form",
+      "pen checking boxes survey",
+      "woman taking survey tablet"
+     ],
+     "text_en": "Social desirability bias can also skew your questionnaire score.",
+     "text_hi": "Social desirability bias भी test score को skew कर सकता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ek score sirf snapshot hai, poori mental health ki reality nahi.",
+     "queries": [
+      "camera taking photo desk",
+      "instant photo developing table",
+      "notebook with notes open"
+     ],
+     "text_en": "A score is just a snapshot, not your whole reality.",
+     "text_hi": "एक score सिर्फ snapshot है, पूरी mental health की reality नहीं।",
+     "emphasis": "JUST A SNAPSHOT"
+    },
+    {
+     "text": "Pehle, validated assessment mahine mein sirf ek baar lo.",
+     "queries": [
+      "calendar on wooden table",
+      "flipping wall calendar",
+      "marking date on planner"
+     ],
+     "text_en": "First, take a validated self-assessment only once a month.",
+     "text_hi": "सबसे पहले, validated assessment महीने में सिर्फ एक बार लो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Phir score ke sath us din ki thakan zaroor likho.",
+     "queries": [
+      "journaling in diary desk",
+      "writing in notebook pen",
+      "cup of tea notebook"
+     ],
+     "text_en": "Next, log your score along with your fatigue levels.",
+     "text_hi": "फिर score के साथ अपने उस दिन की थकान ज़रूर लिखो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Agar score high ho, turant certified clinician se milen.",
+     "queries": [
+      "friendly doctor nodding telehealth",
+      "woman on video call laptop",
+      "telemedicine doctor screen"
+     ],
+     "text_en": "If your score is high, see a certified clinician right away.",
+     "text_hi": "अगर स्कोर हाई हो, तुरंत certified clinician से मिलें।",
+     "emphasis": ""
+    },
+    {
+     "text": "Kyunki ek simple quiz score kabhi final report nahi hota.",
+     "queries": [
+      "person closing laptop smiling",
+      "walking in sunny park",
+      "peaceful morning sunrise window"
+     ],
+     "text_en": "Because a simple quiz score is never a medical report.",
+     "text_hi": "क्योंकि एक simple quiz score कभी final report नहीं होता।",
+     "emphasis": ""
+    }
+   ],
+   "description": "Ever panicked after taking an online mental health quiz? Understand how fatigue and self-report bias can alter scores, and why a self-assessment is never a clinical diagnosis.",
+   "hashtags": [
+    "#MentalHealthAwareness",
+    "#SelfAssessment",
+    "#PsychologyTips",
+    "#StudentHealth",
+    "#MindWellness",
+    "#HealthEducation"
+   ],
+   "audit": {
+    "score": 65,
+    "hook": 60,
+    "retention": 70,
+    "specificity": 40,
+    "safety_ok": true,
+    "fixes": [
+     "Rewrite the opening line to a curiosity‑driven hook under 9 words, e.g., \"Kya aapka quiz score aapki health ko galat dikhata hai?\"",
+     "Add a specific Indian student or professional example, such as \"Engineering student Rohan\" or \"IT professional Priya\" in one of the scenes",
+     "Consolidate the call‑to‑action to a single clear step, e.g., \"Agar score high ho, turant certified clinician se milen\"",
+     "Ensure each beat changes every 2‑3 scenes by adding a brief visual or rhetorical shift, like a quick statistic or a relatable anecdote"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-10T04:03:37",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-10T04:03:37",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-10T04:04:01",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-10T04:09:29",
+   "provider": "",
+   "note": "Why a Quiz Score Isn't a Medical Diagnosis"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-10T03:58:45",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Score ek label nahi: Self‑assessment ka sach\",\"title_en\":\"Score isn’t a label: the truth about self‑assessment"
+  },
+  {
+   "at": "2026-12-10T03:58:51",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Score ek label nahi: Self‑assessment ka sach\",\"title_en\":\"Score isn’t a label: the truth about self‑assessment"
+  },
+  {
+   "at": "2026-12-10T03:59:05",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Score ek label nahi: Self‑assessment ka sach\",\"title_en\":\"Score isn’t a label: the truth about self‑assessment"
+  },
+  {
+   "at": "2026-12-10T04:01:13",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Score ek label nahi: Self‑assessment ka sach\",\"title_en\":\"Score isn’t a label: the truth about self‑assessment"
+  },
+  {
+   "at": "2026-12-10T04:01:20",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Score ek label nahi: Self‑assessment ka sach\",\"title_en\":\"Score isn’t a label: the truth about self‑assessment"
+  },
+  {
+   "at": "2026-12-10T04:03:30",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Quiz Score Label Nahi Hai: Asli Sach Jaano\", \"title_en\": \"Why a Quiz Score Isn't a Medical Diagnosis\", \"form"
+  },
+  {
+   "at": "2026-12-10T04:03:32",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":65,\"hook\":60,\"retention\":70,\"specificity\":40,\"safety_ok\":true,\"fixes\":[\"Rewrite the opening line to a curiosity"
+  },
+  {
+   "at": "2026-12-10T04:03:37",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Quiz Score Label Nahi Hai: Asli Sach Jaano\",\"title_en\":\"Why a Quiz Score Isn't a Medical Diagnosis\",\"formula\":"
+  },
+  {
+   "at": "2026-12-10T04:09:29",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Quiz Score Nahi Hai Diagnosis: 3 Reasons You’re Misled\",\"Medical Students Beware: Score ≠ Diagnosis – Know W"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
