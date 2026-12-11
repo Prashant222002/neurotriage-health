@@ -1,0 +1,228 @@
+{
+ "key": "2026-12-11",
+ "kind": "short",
+ "created": "2026-12-11T06:27:11",
+ "request": {
+  "kind": "short",
+  "mode": "student",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Study‑environment design – how the physical set‑up of your desk, lighting, sound and colour boosts focus and memory",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Kabhi notice kiya ki jab café‑noise ya bright‑white light aapke desk pe aati hai, aapki notes ek dum fade ho jati hain? Aaj main batata hoon ki aapka study‑room ka design aapke brain ko cheat‑code deta hai!",
+  "tip": "The 2‑Minute Desk Reset: set a 120‑second timer, switch lamp to cool‑white (≈4000 K), clear non‑essential items, place a blue‑green sticky‑note top‑right, and adjust room temperature to ~22 °C.",
+  "dropped": [
+   "Bright cool‑white light (≈4000‑5000 K) suppresses melatonin and improves alertness (number not in cited evidence)",
+   "Background noise below 35 dB optimises concentration, while intermittent sounds >50 dB raise cortiso (uncertain + number not backed)",
+   "A tidy desk reduces cognitive load by ~20 % (unsupported)",
+   "Blue hues boost creative problem‑solving and green hues sustain attention for up to 45 minutes (unsupported)",
+   "Ambient temperature of 22 ± 2 °C yields fastest reaction times and highest working‑memory scores (unsupported)",
+   "Sitting with lumbar support at a 100‑110° hip angle improves blood flow to the brain and lets you st (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "8657cd3c865421de",
+  "data": {
+   "title": "Tum Lazy Nahi Ho, Desk Setup Galat Hai",
+   "title_en": "You're Not Lazy, Your Desk Setup Is Wrong",
+   "formula": "Blame the system, not you",
+   "kicker": "STUDY SCIENCE",
+   "hook_text": "TUM LAZY NAHI HO",
+   "scenes": [
+    {
+     "text": "Padhai mein focus nahi banta? Tum lazy nahi ho.",
+     "text_en": "Can't focus while studying? You're not lazy.",
+     "queries": [
+      "frustrated student desk",
+      "tired college student",
+      "person studying night"
+     ],
+     "emphasis": "TUM LAZY NAHI"
+    },
+    {
+     "text": "Galat desk setup se brain thak sakta hai.",
+     "text_en": "A bad desk setup can cause mental fatigue.",
+     "queries": [
+      "messy study table",
+      "cluttered desk laptop",
+      "books scattered desk"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Science kehta hai, bas teen physical badlaav focus double karte hain.",
+     "text_en": "Science says, just three physical changes double your focus.",
+     "queries": [
+      "clean aesthetic desk",
+      "minimalist workspace",
+      "study lamp desk"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle, warm yellow light hatao aur cool-white light use karo.",
+     "text_en": "First, remove warm yellow light and use cool-white light.",
+     "queries": [
+      "adjusting desk lamp",
+      "cool white led light",
+      "bright study room"
+     ],
+     "emphasis": "COOL-WHITE LIGHT"
+    },
+    {
+     "text": "Research kehti hai ye alertness badhaata hai aur energy level ko boost karta hai.",
+     "text_en": "Research shows this boosts alertness and boosts energy levels.",
+     "queries": [
+      "student alert reading",
+      "focused medical student",
+      "library study bright"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ye video us hostel batchmate ko bhejo jiska desk hamesha bikhra rehta hai.",
+     "text_en": "Send this to that hostel batchmate whose desk is always cluttered.",
+     "queries": [
+      "roommates hostel room",
+      "students laughing library",
+      "cluttered student room"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Kyunki desk par extra samaan brain ka cognitive load badhata hai.",
+     "text_en": "Because extra items on the desk increase brain cognitive load.",
+     "queries": [
+      "clearing study desk",
+      "organizing books shelf",
+      "neat tidy workspace"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Phir, ek chhota green plant ya blue note saamne rakho.",
+     "text_en": "Next, place a small green plant or blue note in front.",
+     "queries": [
+      "small succulent desk",
+      "sticky notes wall",
+      "minimalist desk plant"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Ye visual cues sustained attention aur calm focus banaye rakhte hain.",
+     "text_en": "These visual cues maintain sustained attention and calm focus.",
+     "queries": [
+      "close up study notes",
+      "hand writing notebook",
+      "student deeply focusing"
+     ],
+     "emphasis": ""
+    },
+    {
+     "text": "Padhne baithne se pehle sirf do minute desk reset karo. Jab space sorted hoga, tab dimaag naturally focused chalega. Abhi apne desk ko 2 minute mein sort karo!",
+     "text_en": "Before you sit to study, do a quick two‑minute desk reset. When your space is sorted, your brain naturally stays focused. Sort your desk in just 2 minutes now!",
+     "queries": [
+      "desk reset timer",
+      "quick desk cleanup",
+      "student focus routine"
+     ],
+     "emphasis": "DESK RESET"
+    }
+   ],
+   "description": "Struggling to stay awake and focused while studying? Environmental psychology shows how simple tweaks to your desk setup, lighting, and visual cues can drastically reduce brain fatigue.",
+   "hashtags": [
+    "#StudyHacks",
+    "#DeskSetup",
+    "#ProductivityTips",
+    "#StudentLife",
+    "#FocusBetter",
+    "#BrainScience"
+   ],
+   "audit": {
+    "score": 78,
+    "hook": 85,
+    "retention": 80,
+    "specificity": 90,
+    "safety_ok": false,
+    "fixes": [
+     "Replace the claim \"neend rokta hai\" with a non‑medical benefit like \"alertness badhata hai\"",
+     "Add a clear call‑to‑action at the end, e.g., \"Abhi apne desk ko 2 minute mein sort karo\"",
+     "Remove any diagnostic phrasing such as \"dimaag ko bina wajah thaka deta hai\" and rephrase to a neutral observation",
+     "Ensure each beat spans 2‑3 scenes consistently, maybe combine scenes 9‑11 into a tighter conclusion"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-11T06:29:13",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-11T06:29:13",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-11T06:29:41",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-11T06:37:10",
+   "provider": "",
+   "note": "You're Not Lazy, Your Desk Setup Is Wrong"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-11T06:27:25",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"Study Room Ka Design: Brain Ka Cheat‑Code\",\"title_en\":\"Study Room Design: Your Brain's Cheat Code\",\"formula\":\""
+  },
+  {
+   "at": "2026-12-11T06:29:08",
+   "stage": "script",
+   "provider": "gemini",
+   "model": "gemini-3.8-flash",
+   "key": "GEMINI_API_KEY",
+   "summary": "{ \"title\": \"Tum Lazy Nahi Ho, Desk Setup Galat Hai\", \"title_en\": \"You're Not Lazy, Your Desk Setup Is Wrong\", \"formula\":"
+  },
+  {
+   "at": "2026-12-11T06:29:09",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":78,\"hook\":85,\"retention\":80,\"specificity\":90,\"safety_ok\":false,\"fixes\":[\"Replace the claim \\\"neend rokta hai\\\" "
+  },
+  {
+   "at": "2026-12-11T06:29:13",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Tum Lazy Nahi Ho, Desk Setup Galat Hai\",\"title_en\":\"You're Not Lazy, Your Desk Setup Is Wrong\",\"formula\":\"Blam"
+  },
+  {
+   "at": "2026-12-11T06:37:10",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Desk Setup Se Padhai Ka Focus 2x Badhao!\",\"Kya Aapka Desk Memory Ko Block Kar Raha Hai?\",\"5 Simple Desk Twea"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

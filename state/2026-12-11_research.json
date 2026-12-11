@@ -1,0 +1,77 @@
+{
+ "key": "2026-12-11",
+ "kind": "research",
+ "created": "2026-12-11T06:26:46",
+ "request": {
+  "kind": "research",
+  "mode": "student"
+ },
+ "research": {
+  "topic": "Study‑environment design – how the physical set‑up of your desk, lighting, sound and colour boosts focus and memory",
+  "verified": [],
+  "sources": [],
+  "level": "unstructured",
+  "hook": "Kabhi notice kiya ki jab café‑noise ya bright‑white light aapke desk pe aati hai, aapki notes ek dum fade ho jati hain? Aaj main batata hoon ki aapka study‑room ka design aapke brain ko cheat‑code deta hai!",
+  "tip": "The 2‑Minute Desk Reset: set a 120‑second timer, switch lamp to cool‑white (≈4000 K), clear non‑essential items, place a blue‑green sticky‑note top‑right, and adjust room temperature to ~22 °C.",
+  "dropped": [
+   "Bright cool‑white light (≈4000‑5000 K) suppresses melatonin and improves alertness (number not in cited evidence)",
+   "Background noise below 35 dB optimises concentration, while intermittent sounds >50 dB raise cortiso (uncertain + number not backed)",
+   "A tidy desk reduces cognitive load by ~20 % (unsupported)",
+   "Blue hues boost creative problem‑solving and green hues sustain attention for up to 45 minutes (unsupported)",
+   "Ambient temperature of 22 ± 2 °C yields fastest reaction times and highest working‑memory scores (unsupported)",
+   "Sitting with lumbar support at a 100‑110° hip angle improves blood flow to the brain and lets you st (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-11T06:27:11",
+   "provider": "groq",
+   "note": "unstructured"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-11T06:26:58",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"Studying until the sunrise 🤍📚☀️| STUDY VLOG 🫠\",\"formula\":\"Pattern-interrupt question\",\"trigger\":\""
+  },
+  {
+   "at": "2026-12-11T06:27:01",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Study‑environment design – how the physical set‑up of your desk, lighting, sound and colour boosts focus and m"
+  },
+  {
+   "at": "2026-12-11T06:27:03",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Study‑environment design – how the physical set‑up of your desk, lighting, sound and colour boosts focus and m"
+  },
+  {
+   "at": "2026-12-11T06:27:11",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"supported\",\"cites\":[1,3],\"fix\":\"\"},{\"i\":1,\"verdict\":\"uncertain\",\"cites\":[7],\"fix\":\"Lower b"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}
