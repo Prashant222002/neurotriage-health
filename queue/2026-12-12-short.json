@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-12-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-12T12:09:51+05:30",
+  "publish_at": "2026-12-12T12:34+05:30",
+  "publish_at_utc": "2026-12-12T07:04+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-12-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "ADHD and Procrastination: Why Quick Fix Fails",
+    "yt_description": "A short reel explaining why quick‑fix tricks fail for ADHD‑related procrastination and how breaking study into 12‑minute micro‑chunks with tiny rewards can help competitive exam aspirants.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/36508694/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#ADHD #Procrastination #StudyTips #ExamPrep #StudentLife #Shorts",
+    "ig_caption": "A short reel explaining why quick‑fix tricks fail for ADHD‑related procrastination and how breaking study into 12‑minute micro‑chunks with tiny rewards can help competitive exam aspirants.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#ADHD #Procrastination #StudyTips #ExamPrep #StudentLife",
+    "hashtags": [
+      "#ADHD",
+      "#Procrastination",
+      "#StudyTips",
+      "#ExamPrep",
+      "#StudentLife",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "8r2HBEXfL6c",
+        "url": "https://youtube.com/watch?v=8r2HBEXfL6c",
+        "scheduled": true
+      },
+      "at": "2026-12-12T06:39:54+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-12T06:39:54+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-12T06:39:54+00:00"
+    }
+  },
+  "status": "pending"
+}

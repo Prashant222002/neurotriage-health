@@ -1,0 +1,83 @@
+{
+ "key": "2026-12-12",
+ "kind": "research",
+ "created": "2026-12-12T06:24:42",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "Procrastination + ADHD = Why the “quick‑fix” never works and what realistic recovery really looks like for competitive‑exam aspirants",
+  "verified": [
+   "ADHD-related executive‑function deficits impair task initiation"
+  ],
+  "sources": [
+   {
+    "title": "Cognitive and behavioral predictors of procrastination behavior in adolescents at a mental health clinic in Turkey.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36508694/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Harsh truth: If you think you can ‘beat’ procrastination with a single trick, you’re setting yourself up for disappointment – and it’s exactly what fuels the ADHD‑procrastination cycle.",
+  "tip": "Break study into ≤12‑minute micro‑chunks and follow each with a pre‑planned low‑effort reward (e.g., 2‑minute stretch or a sip of tea).",
+  "dropped": [
+   "≈30‑40% of adults with ADHD report chronic procrastination versus ≈10% in the general population (unsupported)",
+   "Dopamine‑driven reward sensitivity makes short‑term stimuli more salient than delayed academic gains (unsupported)",
+   "Irregular sleep worsens ADHD symptoms and increases procrastination (unsupported)",
+   "High‑stakes exam pressure can trigger a stress‑induced “freeze” response leading to avoidance (unsupported)",
+   "Recovery is non‑linear: ~60% experience at least one monthly relapse before stabilizing (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-12T06:25:01",
+   "provider": "groq",
+   "note": "partial"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-12T06:24:51",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "[ {\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"for"
+  },
+  {
+   "at": "2026-12-12T06:24:54",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** Procrastination + ADHD = Why the “quick‑fix” never works and what realistic recovery really looks like for com"
+  },
+  {
+   "at": "2026-12-12T06:24:57",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"Procrastination + ADHD = Why the “quick‑fix” never works and what realistic recovery really looks like for com"
+  },
+  {
+   "at": "2026-12-12T06:25:01",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"unsupported\",\"cites\":[],\"fix\":\"\"},{\"i\":1,\"verdict\":\"supported\",\"cites\":[2],\"fix\":\"\"},{\"i\":"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

@@ -1,0 +1,287 @@
+{
+ "key": "2026-12-12",
+ "kind": "short",
+ "created": "2026-12-12T06:25:01",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "Procrastination + ADHD = Why the “quick‑fix” never works and what realistic recovery really looks like for competitive‑exam aspirants",
+  "verified": [
+   "ADHD-related executive‑function deficits impair task initiation"
+  ],
+  "sources": [
+   {
+    "title": "Cognitive and behavioral predictors of procrastination behavior in adolescents at a mental health clinic in Turkey.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36508694/"
+   }
+  ],
+  "level": "partial",
+  "hook": "Harsh truth: If you think you can ‘beat’ procrastination with a single trick, you’re setting yourself up for disappointment – and it’s exactly what fuels the ADHD‑procrastination cycle.",
+  "tip": "Break study into ≤12‑minute micro‑chunks and follow each with a pre‑planned low‑effort reward (e.g., 2‑minute stretch or a sip of tea).",
+  "dropped": [
+   "≈30‑40% of adults with ADHD report chronic procrastination versus ≈10% in the general population (unsupported)",
+   "Dopamine‑driven reward sensitivity makes short‑term stimuli more salient than delayed academic gains (unsupported)",
+   "Irregular sleep worsens ADHD symptoms and increases procrastination (unsupported)",
+   "High‑stakes exam pressure can trigger a stress‑induced “freeze” response leading to avoidance (unsupported)",
+   "Recovery is non‑linear: ~60% experience at least one monthly relapse before stabilizing (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "56962c22f3c3d1f7",
+  "data": {
+   "title": "ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?",
+   "title_en": "ADHD and Procrastination: Why Quick Fix Fails",
+   "formula": "Harsh truth",
+   "kicker": "STUDY HACK",
+   "hook_text": "HARSH TRUTH: QUICK FIX FAILS",
+   "scenes": [
+    {
+     "text": "Ek trick se procrastination jeet paoge?",
+     "queries": [
+      "student thinking",
+      "exam stress",
+      "clock ticking"
+     ],
+     "text_en": "Can you beat procrastination with one trick?",
+     "text_hi": "एक ट्रिक से प्रोक्रैस्टिनेशन जीत पाओगे?",
+     "emphasis": "PROCRASTINATION"
+    },
+    {
+     "text": "Rohit, ek IIT aspirant, ADHD ki wajah se kaam shuru karna bahut mushkil hota hai.",
+     "queries": [
+      "student looking frustrated",
+      "brain illustration",
+      "study desk"
+     ],
+     "text_en": "Rohit, an IIT aspirant, finds it very hard to start tasks because of ADHD.",
+     "text_hi": "रोहित, एक IIT aspirant, ADHD की वजह से काम शुरू करना बहुत मुश्किल होता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Studies suggest executive function deficits block task initiation. Kya aap bhi isse joojh rahe ho?",
+     "queries": [
+      "brain scan",
+      "neural pathways",
+      "student hesitating"
+     ],
+     "text_en": "Studies suggest executive function deficits block task initiation. Are you also struggling with this?",
+     "text_hi": "स्टडीज सजेस्ट एक्जीक्यूटिव फंक्शन डिफिसिट्स टास्क इनीशिएशन को रोकते हैं। क्या आप भी इससे जूझ रहे हो?",
+     "emphasis": "EXECUTIVE FUNCTION"
+    },
+    {
+     "text": "Jab task start nahi hota, anxiety badhti, fir aur procrastination.",
+     "queries": [
+      "anxious student",
+      "clock hands moving",
+      "messy desk"
+     ],
+     "text_en": "When a task doesn’t start, anxiety rises and procrastination follows.",
+     "text_hi": "जब टास्क स्टार्ट नहीं होता, एंग्जायटी बढ़ती, फिर और प्रोक्रैस्टिनेशन।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ek hi trick se sab solve nahi hota, brain ko time chahiye.",
+     "queries": [
+      "brain animation",
+      "time lapse",
+      "student sigh"
+     ],
+     "text_en": "One trick can’t solve everything; the brain needs time.",
+     "text_hi": "एक ही ट्रिक से सब सॉल्व नहीं होता, ब्रेन को टाइम चाहिए।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pomodoro technique try karo: 25 minute padhai, 5 minute break.",
+     "queries": [
+      "timer on phone",
+      "student focusing",
+      "clock countdown"
+     ],
+     "text_en": "Try the Pomodoro technique: 25 minutes of study followed by a 5‑minute break.",
+     "text_hi": "पोमोडोरो तकनीक ट्राय करो: 25 मिनट पढ़ाई, 5 मिनट ब्रेक।",
+     "emphasis": ""
+    },
+    {
+     "text": "Pehle 12 minute ka study chunk banao, timer set karo.",
+     "queries": [
+      "timer on phone",
+      "student planning",
+      "clock countdown"
+     ],
+     "text_en": "First, create a 12‑minute study chunk and set a timer.",
+     "text_hi": "पहले 12 मिनट का स्टडी चंक बनाओ, टाइमर सेट करो।",
+     "emphasis": "12 MINUTE"
+    },
+    {
+     "text": "Phir 2 minute ka stretch ya chai ka sip lo.",
+     "queries": [
+      "stretching student",
+      "tea cup steam",
+      "relax break"
+     ],
+     "text_en": "Then take a 2‑minute stretch or a sip of tea.",
+     "text_hi": "फिर 2 मिनट का स्ट्रेच या चाय का सिप लो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ye tip us dost ko bhejo jo raat bhar padhai karta hai.",
+     "queries": [
+      "friend texting",
+      "night study lamp",
+      "student on laptop"
+     ],
+     "text_en": "Send this tip to the friend who studies all night.",
+     "text_hi": "ये टिप उस दोस्त को भेजो जो रात भर पढ़ाई करता है।",
+     "emphasis": "DOST"
+    },
+    {
+     "text": "Micro‑chunks aur choti reward se procrastination ko beat karo.",
+     "queries": [
+      "reward badge",
+      "student celebrating",
+      "progress bar"
+     ],
+     "text_en": "Beat procrastination with micro‑chunks and tiny rewards.",
+     "text_hi": "माइक्रो‑चंक्स और छोटी रिवॉर्ड से प्रोक्रैस्टिनेशन को बीट करो।",
+     "emphasis": ""
+    },
+    {
+     "text": "Ab shuru karo, aur dekho farq apne aap.",
+     "queries": [
+      "student starting work",
+      "sunrise window",
+      "motivated expression"
+     ],
+     "text_en": "Start now and see the difference yourself.",
+     "text_hi": "अब शुरू करो, और देखो फर्क अपने आप।",
+     "emphasis": ""
+    }
+   ],
+   "description": "A short reel explaining why quick‑fix tricks fail for ADHD‑related procrastination and how breaking study into 12‑minute micro‑chunks with tiny rewards can help competitive exam aspirants.",
+   "hashtags": [
+    "#ADHD",
+    "#Procrastination",
+    "#StudyTips",
+    "#ExamPrep",
+    "#StudentLife",
+    "#Focus"
+   ],
+   "audit": {
+    "score": 70,
+    "hook": 80,
+    "retention": 70,
+    "specificity": 60,
+    "safety_ok": true,
+    "fixes": [
+     "Add a teaser question at end of scene 3 to create a stronger open loop",
+     "Include a concrete Indian student example like an IIT aspirant struggling with ADHD",
+     "Replace filler line (scene 6) with a specific actionable tip",
+     "Phrase the executive‑function statement as “studies suggest” to avoid medical claim issues"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-12T06:30:58",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-12T06:30:58",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-12T06:31:20",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-12T06:39:51",
+   "provider": "",
+   "note": "ADHD and Procrastination: Why Quick Fix Fails"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-12T06:25:42",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{ \"title\": \"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\", \"title_en\": \"ADHD and Procrastination: Why Quick"
+  },
+  {
+   "at": "2026-12-12T06:25:49",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\",\"title_en\":\"ADHD and Procrastination: Why Quick Fix"
+  },
+  {
+   "at": "2026-12-12T06:25:56",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"title\":\"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\",\"title_en\":\"ADHD and Procrastination: Why Quick Fix"
+  },
+  {
+   "at": "2026-12-12T06:28:10",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\",\"title_en\":\"ADHD and Procrastination: Why Quick Fix"
+  },
+  {
+   "at": "2026-12-12T06:28:44",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_5",
+   "summary": "{ \"title\": \"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\", \"title_en\": \"ADHD and Procrastination: Why Quick"
+  },
+  {
+   "at": "2026-12-12T06:30:51",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\",\"title_en\":\"ADHD and Procrastination: Why Quick Fix"
+  },
+  {
+   "at": "2026-12-12T06:30:52",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":70,\"hook\":80,\"retention\":70,\"specificity\":60,\"safety_ok\":true,\"fixes\":[\"Add a teaser question at end of scene 3"
+  },
+  {
+   "at": "2026-12-12T06:30:58",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"ADHD aur Procrastination: Quick‑Fix Kyun Nahi Kaam Karta?\",\"title_en\":\"ADHD and Procrastination: Why Quick Fix"
+  },
+  {
+   "at": "2026-12-12T06:39:51",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"ADHD aur Procrastination: 3 Quick Fixes Jo Fail Hote Hai\",\"Exam Stress? ADHD Ki Procrastination Ka Real Solu"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}
