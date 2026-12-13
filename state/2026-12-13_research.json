@@ -9,27 +9,31 @@
  "research": {
   "topic": "What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the office",
   "verified": [
-   "A psychiatric evaluation is typically conducted as a conversational interview rather than a formal quiz.",
-   "Patient confidentiality is legally protected except for safety‑related exceptions.",
-   "Treatment plans are developed collaboratively with the patient."
+   "A psychiatric evaluation is a conversational interview, not a written test.",
+   "Clinicians often use open‑ended questions to explore patients' feelings, thoughts, and behaviors over time.",
+   "Patient confidentiality is legally protected except for safety‑related exceptions."
   ],
   "sources": [
    {
-    "title": "Psychiatric service staff perceptions of implementing a shared decision-making tool: a process evaluation study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/29405889/"
+    "title": "An approach to teaching the psychiatric interview.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39849526/"
    },
    {
-    "title": "Ethics in Telepsychiatry.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42547126/"
+    "title": "Confidentiality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12653443/"
+   },
+   {
+    "title": "[Sharing information and respecting confidentiality: Standards for improving the quality of mental health services].",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38578188/"
    }
   ],
   "level": "verified",
-  "hook": "Stop doing this if you want a helpful psychiatric evaluation!",
-  "tip": "Write down three specific points you want the clinician to know and bring the list to your appointment.",
+  "hook": "The real reason you feel terrified before your first psychiatry interview isn’t your grades—it’s the myths you keep hearing.",
+  "tip": "Spend 5 minutes writing a brief timeline of mood, sleep, and stress changes from the past month and bring it to the appointment.",
   "dropped": [
-   "The first visit usually lasts 45–90 minutes. (unsupported)",
-   "Screening tools like PHQ‑9 or GAD‑7 are used only as initial guides, not sole diagnostic bases. (unsupported)",
-   "Follow‑up appointments are standard and do not indicate treatment failure. (unsupported)"
+   "Treatment plans are co‑created collaboratively between clinician and patient. (unsupported)",
+   "Common mistake: coming with a checklist of symptoms and trying to prove a diagnosis. (unsupported)",
+   "Common mistake: withholding information due to fear of judgment or misunderstanding confidentiality. (unsupported)"
   ]
  },
  "script": {
@@ -41,7 +45,7 @@
  },
  "stages": {
   "research": {
-   "at": "2026-12-13T05:05:58",
+   "at": "2026-12-13T07:41:47",
    "provider": "groq",
    "note": "verified"
   }
@@ -78,6 +82,38 @@
    "model": "openai/gpt-oss-120b",
    "key": "GROQ_API_KEY_2",
    "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[2],\"fix\":\"A psychiatric evaluation is typically conducted as a convers"
+  },
+  {
+   "at": "2026-12-13T07:41:38",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying\",\"formula\":\"Nobody tells you...\",\"trigger\":\"Fear of failure and"
+  },
+  {
+   "at": "2026-12-13T07:41:40",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the offi"
+  },
+  {
+   "at": "2026-12-13T07:41:43",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the offi"
+  },
+  {
+   "at": "2026-12-13T07:41:47",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"supported\",\"cites\":[2],\"fix\":\"\"},{\"i\":1,\"verdict\":\"uncertain\",\"cites\":[],\"fix\":\"Clinicians"
   }
  ],
  "pending": [],

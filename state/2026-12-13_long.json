@@ -1,0 +1,808 @@
+{
+ "key": "2026-12-13",
+ "kind": "long",
+ "created": "2026-12-13T07:41:47",
+ "request": {
+  "kind": "long",
+  "mode": "awareness",
+  "language": "auto"
+ },
+ "research": {
+  "topic": "What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the office",
+  "verified": [
+   "A psychiatric evaluation is a conversational interview, not a written test.",
+   "Clinicians often use open‑ended questions to explore patients' feelings, thoughts, and behaviors over time.",
+   "Patient confidentiality is legally protected except for safety‑related exceptions."
+  ],
+  "sources": [
+   {
+    "title": "An approach to teaching the psychiatric interview.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39849526/"
+   },
+   {
+    "title": "Confidentiality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12653443/"
+   },
+   {
+    "title": "[Sharing information and respecting confidentiality: Standards for improving the quality of mental health services].",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38578188/"
+   }
+  ],
+  "level": "verified",
+  "hook": "The real reason you feel terrified before your first psychiatry interview isn’t your grades—it’s the myths you keep hearing.",
+  "tip": "Spend 5 minutes writing a brief timeline of mood, sleep, and stress changes from the past month and bring it to the appointment.",
+  "dropped": [
+   "Treatment plans are co‑created collaboratively between clinician and patient. (unsupported)",
+   "Common mistake: coming with a checklist of symptoms and trying to prove a diagnosis. (unsupported)",
+   "Common mistake: withholding information due to fear of judgment or misunderstanding confidentiality. (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "271056b7e9137593",
+  "data": {
+   "title": "Psychiatric Evaluation: 3 Common Mistakes & How to Avoid Them",
+   "hook_formula": "The real reason...",
+   "chapters": [
+    {
+     "name": "Hook & Promise",
+     "goal": "Grab attention and promise to reveal the top 3 mistakes",
+     "beats": [
+      "Psychiatry interview ka real reason darr lagta hai",
+      "Quick visual of a nervous student entering a clinic",
+      "Promise: Aapko batayenge 3 sabse badi galtiyan aur unka solution"
+     ]
+    },
+    {
+     "name": "Interview Basics",
+     "goal": "Explain that evaluation is a conversational interview and confidentiality",
+     "beats": [
+      "Evaluation ek conversational interview hai, written test nahi",
+      "Clinician open‑ended questions se feelings, thoughts, behavior explore karta hai",
+      "Patient ki confidentiality legally protected hai, sirf safety ke liye exceptions"
+     ]
+    },
+    {
+     "name": "Mistake 1: Over‑preparing script",
+     "goal": "Show why rehearsed scripts backfire",
+     "beats": [
+      "Log sochte hain ki perfect script ready karni chahiye",
+      "Isse conversation robotic ho jati hai, clinician natural flow miss karta hai",
+      "Aapko bas apne experiences ko honestly share karna hai"
+     ]
+    },
+    {
+     "name": "Mistake 2: Hiding info",
+     "goal": "Highlight danger of withholding relevant details",
+     "beats": [
+      "Patients often hide symptoms fearing judgment",
+      "Confidentiality ka matlab hai aapki baatein safe hain",
+      "Har detail clinician ko accurate diagnosis dene mein madad karti hai"
+     ]
+    },
+    {
+     "name": "Mistake 3: Ignoring timeline",
+     "goal": "Explain why not bringing a symptom timeline hurts",
+     "beats": [
+      "Bina organized timeline ke recall fragmented hota hai",
+      "Clinician ko pattern samajhne mein mushkil hoti hai",
+      "5 minute ka brief mood‑sleep‑stress timeline bahut faydemand hai"
+     ]
+    },
+    {
+     "name": "Action Plan",
+     "goal": "Give practical tip, CTA and soft NeuroTriage mention",
+     "beats": [
+      "5 minute mein apni mood‑sleep‑stress timeline likho aur le jao",
+      "Video ko like, share, aur subscribe karo for more med tips",
+      "Agar aapko aur guidance chahiye, NeuroTriage ko check karo"
+     ]
+    }
+   ],
+   "scenes": [
+    {
+     "text": "Psychiatry interview ka real reason darr lagta hai, kyunki log sochte hain ki judge ho jayenge.",
+     "text_en": "The real reason psychiatry interviews feel scary is that people think they'll be judged.",
+     "queries": [
+      "psychiatrist office interior",
+      "nervous person waiting room",
+      "close-up hand shaking"
+     ],
+     "emphasis": "real reason",
+     "chapter": 1
+    },
+    {
+     "text": "Socho, ek nervous student clinic ke gate se andar ja raha hai, heart beat fast, thoughts racing.",
+     "text_en": "Imagine a nervous student walking into a clinic, heart racing, thoughts swirling.",
+     "queries": [
+      "student entering clinic",
+      "nervous young adult",
+      "clinic hallway"
+     ],
+     "emphasis": "nervous student",
+     "chapter": 1
+    },
+    {
+     "text": "Promise ye hai ki hum aapko batayenge 3 sabse badi galtiyan aur unke simple solutions.",
+     "text_en": "We promise to reveal the three biggest mistakes and simple ways to avoid them.",
+     "queries": [
+      "handshake agreement",
+      "list of three items",
+      "solution icons"
+     ],
+     "emphasis": "3 biggest mistakes",
+     "chapter": 1
+    },
+    {
+     "text": "Lekin pehle, ek aisi galti jo sabse zyada hoti hai, uska secret aapko aage milenge.",
+     "text_en": "But first, there's a mistake most people make, and its secret will be revealed later.",
+     "queries": [
+      "mystery question mark",
+      "curious person thinking",
+      "closed door"
+     ],
+     "emphasis": "secret",
+     "chapter": 1
+    },
+    {
+     "text": "Ab ek second, imagine a cat wearing glasses sitting on the psychiatrist's desk while you think about your own worries.",
+     "text_en": "Now, picture a cat in glasses on the psychiatrist's desk while you consider your own concerns.",
+     "queries": [
+      "cat wearing glasses",
+      "funny office cat",
+      "psychiatrist desk cat"
+     ],
+     "emphasis": "cat",
+     "chapter": 1
+    },
+    {
+     "text": "Jab aap interview start karte hain, sabse pehla sawaal hota hai 'aap kaise feel kar rahe hain?'",
+     "text_en": "When the interview begins, the first question is usually 'How are you feeling?'",
+     "queries": [
+      "psychiatrist asking question",
+      "conversation bubble",
+      "patient listening"
+     ],
+     "emphasis": "first question",
+     "chapter": 1
+    },
+    {
+     "text": "Yeh open‑ended sawaal aapko apni kahani batane ka mauka deta hai, na ki sirf yes/no.",
+     "text_en": "This open‑ended question lets you share your story, not just answer yes or no.",
+     "queries": [
+      "open conversation",
+      "storytelling illustration",
+      "dialogue icons"
+     ],
+     "emphasis": "open‑ended",
+     "chapter": 1
+    },
+    {
+     "text": "Aur yaad rakhiye, aapki baatein confidential hain, sirf safety ke liye exceptions hoti hain.",
+     "text_en": "Remember, your conversation is confidential, with exceptions only for safety concerns.",
+     "queries": [
+      "confidential lock",
+      "privacy symbol",
+      "safety exception"
+     ],
+     "emphasis": "confidential",
+     "chapter": 1
+    },
+    {
+     "text": "Toh chaliye, pehli galti pe dhyan dete hain – aapka pehla reaction kaise manage karein?",
+     "text_en": "Now, let's focus on the first mistake – how to manage your initial reaction.",
+     "queries": [
+      "first mistake illustration",
+      "reaction management",
+      "brain stress"
+     ],
+     "emphasis": "first mistake",
+     "chapter": 1
+    },
+    {
+     "text": "Dekho, psychiatric evaluation ek conversational interview hota hai, koi likha hua test nahi hota. Isliye aapko tension lene ki zaroorat nahi.",
+     "text_en": "Remember, a psychiatric evaluation is a conversational interview, not a written test, so you don’t need to stress.",
+     "queries": [
+      "psychiatrist interview room",
+      "doctor talking with patient",
+      "calm counseling session"
+     ],
+     "emphasis": "conversational",
+     "chapter": 2
+    },
+    {
+     "text": "Doctor aapse open‑ended sawaal poochta hai, jaise ‘aapka din kaisa tha?’ taaki aapke feelings aur thoughts samajh sake.",
+     "text_en": "The clinician asks open‑ended questions like ‘How was your day?’ to understand your feelings and thoughts.",
+     "queries": [
+      "doctor asking questions",
+      "open ended interview",
+      "patient thinking"
+     ],
+     "emphasis": "open‑ended",
+     "chapter": 2
+    },
+    {
+     "text": "Wo aapse pichle kuch hafton ki behavior aur habits ke baare mein bhi poochta hai, taaki pattern samajh aaye.",
+     "text_en": "They also inquire about your recent weeks’ behavior and habits to spot patterns.",
+     "queries": [
+      "timeline of behavior",
+      "patient daily routine",
+      "clinical assessment chart"
+     ],
+     "emphasis": "behavior",
+     "chapter": 2
+    },
+    {
+     "text": "Yeh yaad rakho, aapki baatein legally confidential hoti hain, sirf safety ke liye exceptions hoti hain.",
+     "text_en": "Remember, your statements are legally confidential, with exceptions only for safety concerns.",
+     "queries": [
+      "confidentiality lock",
+      "privacy symbol",
+      "doctor patient trust"
+     ],
+     "emphasis": "confidential",
+     "chapter": 2
+    },
+    {
+     "text": "Par agar aap koi aisi baat share karte hain jo aapko khatra mehsoos hota hai, to kya hota hai?",
+     "text_en": "But if you share something that feels risky, what actually happens next?",
+     "queries": [
+      "concerned patient",
+      "doctor listening attentively",
+      "confidential discussion"
+     ],
+     "emphasis": "risk",
+     "chapter": 2
+    },
+    {
+     "text": "Socho, doctor aapse drawing karne ko nahi kahega—yeh koi art therapy session nahi hai!",
+     "text_en": "Imagine, the doctor won’t ask you to draw—this isn’t an art therapy session!",
+     "queries": [
+      "doctor not drawing",
+      "unexpected interview",
+      "clinical setting"
+     ],
+     "emphasis": "not",
+     "chapter": 2
+    },
+    {
+     "text": "Doctor dhyan se sunta hai, aapke tone, pauses, aur body language ko bhi note karta hai.",
+     "text_en": "The clinician listens carefully, noting your tone, pauses, and body language.",
+     "queries": [
+      "listening doctor",
+      "patient body language",
+      "clinical observation"
+     ],
+     "emphasis": "listening",
+     "chapter": 2
+    },
+    {
+     "text": "Agar aap khud ko ya dusron ko nuksan pahunchane ki baat karte hain, to clinician ko report karna pad sakta hai.",
+     "text_en": "If you mention harming yourself or others, the clinician may be required to report it.",
+     "queries": [
+      "risk assessment",
+      "clinical safety protocol",
+      "doctor reporting"
+     ],
+     "emphasis": "report",
+     "chapter": 2
+    },
+    {
+     "text": "Yeh process aapki madad ke liye hai, isse aapko samajh milti hai aur behtar decisions lete hain.",
+     "text_en": "This process is meant to help you understand yourself better and make healthier decisions.",
+     "queries": [
+      "positive therapy outcome",
+      "patient feeling hopeful",
+      "mental health support"
+     ],
+     "emphasis": "help",
+     "chapter": 2
+    },
+    {
+     "text": "Sab log sochte hain ki evaluation ke liye perfect script ready karni chahiye, lekin yeh galat hai.",
+     "text_en": "Everyone thinks they need a perfect script for the evaluation, but that's wrong.",
+     "queries": [
+      "patient preparing notes",
+      "waiting room anxiety",
+      "doctor office entrance"
+     ],
+     "emphasis": [
+      "script",
+      "wrong"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Jab aap sab kuch pehle se likh lete hain, baat chet robotic ho jati hai, clinician ko natural flow samajh nahi aata.",
+     "text_en": "When you write everything beforehand, the conversation becomes robotic and the clinician misses the natural flow.",
+     "queries": [
+      "robotic conversation",
+      "clinical interview",
+      "awkward patient"
+     ],
+     "emphasis": [
+      "robotic",
+      "natural flow"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Par kya aap jaante hain ki ek chhota sa change aapki baat ko kaise behtar bana sakta hai?",
+     "text_en": "But do you know how a small change can improve the way you speak?",
+     "queries": [
+      "small change concept",
+      "curiosity hook",
+      "mindful communication"
+     ],
+     "emphasis": [
+      "small change",
+      "curiosity"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Psychiatric evaluation ek conversational interview hota hai, koi likha hua test nahi, isliye aapko spontaneity ki zaroorat hai.",
+     "text_en": "A psychiatric evaluation is a conversational interview, not a written test, so spontaneity is needed.",
+     "queries": [
+      "psychiatric interview",
+      "conversation therapy",
+      "spontaneous talk"
+     ],
+     "emphasis": [
+      "conversational",
+      "spontaneity"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Clinicians aam taur par open‑ended questions poochte hain, jaise 'aapka din kaisa tha?', taaki aapke thoughts aur feelings samajh saken.",
+     "text_en": "Clinicians usually ask open‑ended questions, like 'How was your day?', to understand your thoughts and feelings.",
+     "queries": [
+      "open ended questions",
+      "doctor asking patient",
+      "listening attentively"
+     ],
+     "emphasis": [
+      "open‑ended",
+      "understand"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Socho, aapka script aapko hi confuse kar raha hai, aur clinician bhi usse lost ho sakta hai.",
+     "text_en": "Imagine, your script is confusing you, and the clinician can also get lost because of it.",
+     "queries": [
+      "confused patient",
+      "unexpected statement",
+      "pattern interrupt"
+     ],
+     "emphasis": [
+      "confusing",
+      "lost"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Isliye, jab aap office mein jaate hain, bas apne experiences ko honestly share karein, behtar connection banega.",
+     "text_en": "Therefore, when you go to the office, simply share your experiences honestly for a better connection.",
+     "queries": [
+      "honest sharing",
+      "patient speaking freely",
+      "building rapport"
+     ],
+     "emphasis": [
+      "honestly",
+      "connection"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Yaad rakhiye, aapki baatein confidentiality ke under hoti hain, sirf safety concerns ke alawa koi risk nahi.",
+     "text_en": "Remember, your words are protected by confidentiality, with no risk except safety‑related concerns.",
+     "queries": [
+      "confidentiality symbol",
+      "privacy lock",
+      "safe conversation"
+     ],
+     "emphasis": [
+      "confidentiality",
+      "safety"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Toh agla video mein hum dusri common mistake discuss karenge, jo aapko aur bhi surprise karegi.",
+     "text_en": "In the next video we will discuss the second common mistake, which will surprise you even more.",
+     "queries": [
+      "next episode teaser",
+      "future mistake",
+      "surprise reveal"
+     ],
+     "emphasis": [
+      "next video",
+      "surprise"
+     ],
+     "chapter": 3
+    },
+    {
+     "text": "Mistake 2: Jab aap apni psychiatric evaluation mein kuch baatein chhupate hain, diagnosis mushkil ho jata hai.",
+     "text_en": "When you hide parts of your story in a psychiatric evaluation, it makes accurate diagnosis harder.",
+     "queries": [
+      "psychiatric interview",
+      "patient hiding information",
+      "doctor listening"
+     ],
+     "emphasis": "hide, diagnosis",
+     "chapter": 4
+    },
+    {
+     "text": "Bahut log apne symptoms chhupate hain, kyunki unhe lagta hai doctor judge karenge, sach mein.",
+     "text_en": "Many people hide their symptoms because they fear the doctor will judge them, really.",
+     "queries": [
+      "patient anxiety hiding symptoms",
+      "doctor patient trust",
+      "clinical interview confidentiality"
+     ],
+     "emphasis": "fear, judgment",
+     "chapter": 4
+    },
+    {
+     "text": "Confidentiality ka matlab hai ki aapki baatein sirf aapke clinician tak hi limited hain, bina kisi risk ke.",
+     "text_en": "Confidentiality means your words stay only with your clinician, without any risk of being shared.",
+     "queries": [
+      "confidentiality sign",
+      "doctor patient privacy",
+      "clinical confidentiality symbol"
+     ],
+     "emphasis": "confidentiality, safe",
+     "chapter": 4
+    },
+    {
+     "text": "Aapko pata hona chahiye, aapki har baat legally protected hai, jab tak safety ki zaroorat na ho.",
+     "text_en": "You should know that everything you say is legally protected, unless there is a safety concern.",
+     "queries": [
+      "legal protection mental health",
+      "doctor safety exception",
+      "patient rights confidentiality"
+     ],
+     "emphasis": "legally protected",
+     "chapter": 4
+    },
+    {
+     "text": "Lekin agar aap sab kuch share karte hain, to aapko kya mil sakta hai?",
+     "text_en": "But if you share everything, what could you gain from it?",
+     "queries": [
+      "patient sharing benefits",
+      "open communication therapy",
+      "mental health trust"
+     ],
+     "emphasis": "share, gain",
+     "chapter": 4
+    },
+    {
+     "text": "Jab aap poori baat batate hain, to clinician aapko behtar samajh kar sahi treatment plan bana sakta hai.",
+     "text_en": "When you tell the whole story, the clinician can understand you better and create an appropriate treatment plan.",
+     "queries": [
+      "full disclosure therapy",
+      "clinician understanding patient",
+      "treatment planning mental health"
+     ],
+     "emphasis": "full story, better understanding",
+     "chapter": 4
+    },
+    {
+     "text": "Soch rahe ho ki aapka secret superhero identity? Chaliye, usko bhi share kar lein!",
+     "text_en": "Thinking you have a secret superhero identity? Let's share that too!",
+     "queries": [
+      "superhero mask",
+      "fun mental health",
+      "lighthearted therapy"
+     ],
+     "emphasis": "secret, share",
+     "chapter": 4
+    },
+    {
+     "text": "Har chhoti si feeling ya thought share karna aapke recovery ki raah ko roshan karta hai, bina kisi sharm ke.",
+     "text_en": "Sharing every small feeling or thought lights up your path to recovery, without any shame.",
+     "queries": [
+      "patient honesty recovery",
+      "mental health journey light",
+      "sharing feelings therapy"
+     ],
+     "emphasis": "share, recovery",
+     "chapter": 4
+    },
+    {
+     "text": "Isliye, agle session mein apni kahani poori tarah se bataiye, taki hum milke behtar raaste dhoondh saken.",
+     "text_en": "Therefore, in your next session, tell your story completely so we can together find better ways.",
+     "queries": [
+      "patient full story session",
+      "mental health collaboration",
+      "therapy teamwork"
+     ],
+     "emphasis": "complete story, together",
+     "chapter": 4
+    },
+    {
+     "text": "Mistake 3: Timeline ko ignore karna, aapki kahani ko tukde‑tukde bana deta hai, samajhna mushkil.",
+     "text_en": "Mistake 3: Ignoring the timeline breaks your story into pieces, making it hard to understand.",
+     "queries": [
+      "patient talking to doctor",
+      "timeline chart",
+      "confused patient"
+     ],
+     "emphasis": "Timeline",
+     "chapter": 5
+    },
+    {
+     "text": "Jab aap events ko sahi order mein batate hain, clinician ko pattern dekhne mein asani hoti hai.",
+     "text_en": "When you share events in the correct order, the clinician can easily see patterns.",
+     "queries": [
+      "calendar pages turning",
+      "doctor listening attentively",
+      "timeline illustration"
+     ],
+     "emphasis": "pattern",
+     "chapter": 5
+    },
+    {
+     "text": "Ek 5‑minute ka mood‑sleep‑stress snapshot lein, har din ka ek line likh kar, bahut faydemand.",
+     "text_en": "Take a 5‑minute mood‑sleep‑stress snapshot, write one line per day, it's very useful.",
+     "queries": [
+      "notebook with timeline",
+      "person writing daily notes",
+      "clock ticking"
+     ],
+     "emphasis": "5‑minute",
+     "chapter": 5
+    },
+    {
+     "text": "Aapko pata hai, is chhoti habit se aapke future appointments kitne smooth ho sakte hain?",
+     "text_en": "Do you know how this small habit can make your future appointments much smoother?",
+     "queries": [
+      "smooth road",
+      "future planning",
+      "doctor appointment"
+     ],
+     "emphasis": "future",
+     "chapter": 5
+    },
+    {
+     "text": "Socho, aapka brain ek movie reel hai, lekin bina timeline ke sab scenes random.",
+     "text_en": "Imagine your brain as a movie reel, but without a timeline the scenes are random.",
+     "queries": [
+      "movie reel",
+      "brain animation",
+      "random clips"
+     ],
+     "emphasis": "movie reel",
+     "chapter": 5
+    },
+    {
+     "text": "Yaad rakhiye, jo bhi aap share karte hain, wo confidentiality ke under safe hai, jab tak safety risk na ho.",
+     "text_en": "Remember, everything you share is kept confidential, unless there is a safety risk.",
+     "queries": [
+      "locked file",
+      "confidential seal",
+      "doctor reassuring patient"
+     ],
+     "emphasis": "confidential",
+     "chapter": 5
+    },
+    {
+     "text": "Visit se pehle, ek page par dates, moods, sleep hours likh lein, therapist ko handover karen.",
+     "text_en": "Before the visit, write dates, moods, and sleep hours on a page and hand it to the therapist.",
+     "queries": [
+      "preparing notes",
+      "patient handing paper",
+      "doctor reviewing notes"
+     ],
+     "emphasis": "dates",
+     "chapter": 5
+    },
+    {
+     "text": "Timeline ko ignore karna, aapki story ko fragmented banata hai, jo diagnosis aur treatment ko delay karta hai.",
+     "text_en": "Ignoring the timeline fragments your story, which can delay diagnosis and treatment.",
+     "queries": [
+      "broken puzzle",
+      "delayed clock",
+      "treatment planning"
+     ],
+     "emphasis": "fragmented",
+     "chapter": 5
+    },
+    {
+     "text": "Agli baar jab aap appointment book karen, ek simple timeline ready rakhein – aapka best ally.",
+     "text_en": "Next time you book an appointment, keep a simple timeline ready – it’s your best ally.",
+     "queries": [
+      "calendar reminder",
+      "patient preparing",
+      "doctor smiling"
+     ],
+     "emphasis": "timeline",
+     "chapter": 5
+    },
+    {
+     "text": "Chaliye, Action Plan shuru karte hain – aapke evaluation ko smooth banane ke 3 simple steps.",
+     "text_en": "Let's begin the Action Plan – three simple steps to make your evaluation run smoothly.",
+     "queries": [
+      "psychiatric evaluation office",
+      "doctor talking to patient",
+      "smooth workflow"
+     ],
+     "emphasis": "Action Plan",
+     "chapter": 6
+    },
+    {
+     "text": "Pehla step: 5 minute mein apni mood‑sleep‑stress timeline likho aur appointment ke din lekar jao.",
+     "text_en": "First step: Write your mood‑sleep‑stress timeline in five minutes and bring it to your appointment.",
+     "queries": [
+      "hand writing timeline",
+      "patient holding notebook",
+      "clock five minutes"
+     ],
+     "emphasis": "timeline",
+     "chapter": 6
+    },
+    {
+     "text": "Doctor ko timeline dikhane se aapki kahani ek saath aati hai, confusion kam hota hai.",
+     "text_en": "Showing the timeline to the doctor aligns your story, reducing confusion.",
+     "queries": [
+      "doctor reviewing notes",
+      "patient showing paper",
+      "clear communication"
+     ],
+     "emphasis": "confusion",
+     "chapter": 6
+    },
+    {
+     "text": "Ab ek chhota surprise – sochiye, aapka favorite song sunte hue aapka stress kam ho raha hai!",
+     "text_en": "Now a quick surprise – imagine your favorite song playing while your stress eases.",
+     "queries": [
+      "person listening to music",
+      "relaxed office",
+      "stress relief music"
+     ],
+     "emphasis": "surprise",
+     "chapter": 6
+    },
+    {
+     "text": "Yaad rakhiye, आपकी सारी बातें confidentiality में रहती हैं, सिवाय safety‑related exceptions के.",
+     "text_en": "Remember, everything you share stays confidential, except for safety‑related exceptions.",
+     "queries": [
+      "confidentiality symbol",
+      "locked file cabinet",
+      "doctor patient trust"
+     ],
+     "emphasis": "confidentiality",
+     "chapter": 6
+    },
+    {
+     "text": "Apni feelings ko honestly share karein, chahe wo ‘meh’ ho ya ‘bahut bura’, doctor ko guide karta hai.",
+     "text_en": "Share your feelings honestly, whether they're just ‘meh’ or ‘really bad’; it guides the doctor.",
+     "queries": [
+      "patient speaking openly",
+      "doctor listening attentively",
+      "emotional expression"
+     ],
+     "emphasis": "honestly",
+     "chapter": 6
+    },
+    {
+     "text": "Video ko like, share, aur subscribe karo for more med tips – aapka support humare liye motivation hai.",
+     "text_en": "Like, share, and subscribe for more medical tips – your support motivates us.",
+     "queries": [
+      "thumbs up icon",
+      "social media share",
+      "subscribe button"
+     ],
+     "emphasis": "like, share, subscribe",
+     "chapter": 6
+    },
+    {
+     "text": "Agar aapko aur guidance chahiye, NeuroTriage ko check karo – trusted platform for mental health help.",
+     "text_en": "If you need more guidance, check NeuroTriage – a trusted platform for mental health help.",
+     "queries": [
+      "NeuroTriage website",
+      "online mental health platform",
+      "person using laptop for therapy"
+     ],
+     "emphasis": "NeuroTriage",
+     "chapter": 6
+    },
+    {
+     "text": "Agla video mein hum ek real case dekhte hain – kaise timeline ne diagnosis ko simplify kiya, miss na karein!",
+     "text_en": "In the next video we’ll see a real case – how a timeline simplified the diagnosis, don’t miss it!",
+     "queries": [
+      "case study illustration",
+      "doctor reviewing timeline",
+      "patient relief"
+     ],
+     "emphasis": "real case",
+     "chapter": 6
+    }
+   ]
+  },
+  "history": [],
+  "locked_at": "2026-12-13T07:42:22",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-13T07:42:22",
+   "provider": "groq",
+   "note": "v1 locked"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-13T07:41:50",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Psychiatric Evaluation: 3 Common Mistakes & How to Avoid Them\",\"hook_formula\":\"The real reason...\",\"chapters\":"
+  },
+  {
+   "at": "2026-12-13T07:41:55",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"scenes\":[{\"text\":\"Psychiatry interview ka real reason darr lagta hai, kyunki log sochte hain ki judge ho jayenge.\",\"te"
+  },
+  {
+   "at": "2026-12-13T07:42:01",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"scenes\":[{\"text\":\"Dekho, psychiatric evaluation ek conversational interview hota hai, koi likha hua test nahi hota. Is"
+  },
+  {
+   "at": "2026-12-13T07:42:06",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"scenes\":[{\"text\":\"Sab log sochte hain ki evaluation ke liye perfect script ready karni chahiye, lekin yeh galat hai.\","
+  },
+  {
+   "at": "2026-12-13T07:42:12",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"scenes\":[{\"text\":\"Mistake 2: Jab aap apni psychiatric evaluation mein kuch baatein chhupate hain, diagnosis mushkil ho"
+  },
+  {
+   "at": "2026-12-13T07:42:16",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"scenes\":[{\"text\":\"Mistake 3: Timeline ko ignore karna, aapki kahani ko tukde‑tukde bana deta hai, samajhna mushkil.\",\""
+  },
+  {
+   "at": "2026-12-13T07:42:22",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"scenes\":[{\"text\":\"Chaliye, Action Plan shuru karte hain – aapke evaluation ko smooth banane ke 3 simple steps.\",\"text_"
+  },
+  {
+   "at": "2026-12-13T07:42:24",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{\"titles\":[\"Psych Eval Mistakes: 3 Fatal Errors Every Student Makes\",\"Avoid These 3 Common Blunders in Psychiatric Inter"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "script"
+}
