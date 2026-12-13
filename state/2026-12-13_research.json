@@ -1,0 +1,87 @@
+{
+ "key": "2026-12-13",
+ "kind": "research",
+ "created": "2026-12-13T05:05:40",
+ "request": {
+  "kind": "research",
+  "mode": "awareness"
+ },
+ "research": {
+  "topic": "What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the office",
+  "verified": [
+   "A psychiatric evaluation is typically conducted as a conversational interview rather than a formal quiz.",
+   "Patient confidentiality is legally protected except for safety‑related exceptions.",
+   "Treatment plans are developed collaboratively with the patient."
+  ],
+  "sources": [
+   {
+    "title": "Psychiatric service staff perceptions of implementing a shared decision-making tool: a process evaluation study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29405889/"
+   },
+   {
+    "title": "Ethics in Telepsychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42547126/"
+   }
+  ],
+  "level": "verified",
+  "hook": "Stop doing this if you want a helpful psychiatric evaluation!",
+  "tip": "Write down three specific points you want the clinician to know and bring the list to your appointment.",
+  "dropped": [
+   "The first visit usually lasts 45–90 minutes. (unsupported)",
+   "Screening tools like PHQ‑9 or GAD‑7 are used only as initial guides, not sole diagnostic bases. (unsupported)",
+   "Follow‑up appointments are standard and do not indicate treatment failure. (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": false,
+  "version": 0,
+  "hash": "",
+  "data": null,
+  "history": []
+ },
+ "stages": {
+  "research": {
+   "at": "2026-12-13T05:05:58",
+   "provider": "groq",
+   "note": "verified"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-13T05:05:49",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"patterns\":[{\"title\":\"How to avoid sleep while studying 📚 #motivation #upsc #explore #tips #tricks #exam #study\",\"formu"
+  },
+  {
+   "at": "2026-12-13T05:05:52",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "**TOPIC** What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the offi"
+  },
+  {
+   "at": "2026-12-13T05:05:54",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"topic\":\"What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the offi"
+  },
+  {
+   "at": "2026-12-13T05:05:58",
+   "stage": "research",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"results\":[{\"i\":0,\"verdict\":\"uncertain\",\"cites\":[2],\"fix\":\"A psychiatric evaluation is typically conducted as a convers"
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "research"
+}

@@ -1,0 +1,291 @@
+{
+ "key": "2026-12-13",
+ "kind": "short",
+ "created": "2026-12-13T05:05:58",
+ "request": {
+  "kind": "short",
+  "mode": "awareness",
+  "language": "hinglish"
+ },
+ "research": {
+  "topic": "What happens in a psychiatric evaluation – the 3 most common mistakes people make when they walk into the office",
+  "verified": [
+   "A psychiatric evaluation is typically conducted as a conversational interview rather than a formal quiz.",
+   "Patient confidentiality is legally protected except for safety‑related exceptions.",
+   "Treatment plans are developed collaboratively with the patient."
+  ],
+  "sources": [
+   {
+    "title": "Psychiatric service staff perceptions of implementing a shared decision-making tool: a process evaluation study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29405889/"
+   },
+   {
+    "title": "Ethics in Telepsychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42547126/"
+   }
+  ],
+  "level": "verified",
+  "hook": "Stop doing this if you want a helpful psychiatric evaluation!",
+  "tip": "Write down three specific points you want the clinician to know and bring the list to your appointment.",
+  "dropped": [
+   "The first visit usually lasts 45–90 minutes. (unsupported)",
+   "Screening tools like PHQ‑9 or GAD‑7 are used only as initial guides, not sole diagnostic bases. (unsupported)",
+   "Follow‑up appointments are standard and do not indicate treatment failure. (unsupported)"
+  ]
+ },
+ "script": {
+  "locked": true,
+  "version": 1,
+  "hash": "91a4684b12274e74",
+  "data": {
+   "title": "Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This",
+   "title_en": "3 Common Mistakes in a Psychiatric Evaluation – Stop Doing This",
+   "formula": "Stop doing this if",
+   "kicker": "MENTAL HEALTH",
+   "hook_text": "STOP THIS IN PSYCHIATRIST'S OFFICE",
+   "scenes": [
+    {
+     "text": "Kya aap psychiatrist ke office mein galti kar rahe ho?",
+     "queries": [
+      "psychiatrist office",
+      "patient entering clinic",
+      "medical waiting room"
+     ],
+     "text_en": "Are you making mistakes in the psychiatrist's office?",
+     "text_hi": "क्या आप साइकियाट्रिस्ट के ऑफिस में गलती कर रहे हो?",
+     "emphasis": ""
+    },
+    {
+     "text": "Aaj batayenge 3 sabse common mistakes aur unka solution.",
+     "queries": [
+      "doctor talking",
+      "consultation overview",
+      "office desk"
+     ],
+     "text_en": "Today we'll share the 3 most common mistakes and their solutions.",
+     "text_hi": "आज बताएंगे 3 सबसे कॉमन मिस्टेक्स और उनका सॉल्यूशन।",
+     "emphasis": ""
+    },
+    {
+     "text": "Mistake 1: Apni kahani ko sirf ek sentence mein samjhana.",
+     "queries": [
+      "patient talking",
+      "person describing symptoms",
+      "close-up talking"
+     ],
+     "text_en": "Mistake 1: Explaining your story in just one sentence.",
+     "text_hi": "मिस्टेक 1: अपनी कहानी को सिर्फ एक सेंटेंस में समझाना।",
+     "emphasis": "MISTAKE1 KAHANI SAMJHANA"
+    },
+    {
+     "text": "Fact: Evaluation ek formal quiz nahi, balki conversation hoti hai.",
+     "queries": [
+      "conversation interview",
+      "doctor listening",
+      "friendly chat"
+     ],
+     "text_en": "Fact: The evaluation is not a formal quiz, but a conversation.",
+     "text_hi": "फैक्ट: इवैल्युएशन एक फॉर्मल क्विज़ नहीं, बल्कि कॉन्वर्सेशन होती है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Mistake 2: Apne symptoms ko chhupana ya kam dikhana.",
+     "queries": [
+      "patient hiding symptoms",
+      "nervous patient",
+      "hand covering mouth"
+     ],
+     "text_en": "Mistake 2: Hiding or downplaying your symptoms.",
+     "text_hi": "मिस्टेक 2: अपने सिंप्टम्स को छुपाना या कम दिखाना।",
+     "emphasis": ""
+    },
+    {
+     "text": "Fact: Aapki baatein confidential hoti hain, sirf safety ke liye exceptions.",
+     "queries": [
+      "confidential file",
+      "locked folder",
+      "privacy symbol"
+     ],
+     "text_en": "Fact: Your statements are confidential, except for safety reasons.",
+     "text_hi": "फैक्ट: आपकी बातें कॉन्फिडेंशियल होती हैं, सिर्फ सेफ़्टी के लिए एक्सेप्शन।",
+     "emphasis": "CONFIDENTIAL SAFETY"
+    },
+    {
+     "text": "Mistake 3: Doctor ko decision lene ke liye sirf sunna.",
+     "queries": [
+      "doctor decision",
+      "patient listening",
+      "handshake agreement"
+     ],
+     "text_en": "Mistake 3: Only listening for the doctor to make decisions.",
+     "text_hi": "मिस्टेक 3: डॉक्टर को डिसीजन लेने के लिए सिर्फ सुनना।",
+     "emphasis": ""
+    },
+    {
+     "text": "Fact: Treatment plan aapke saath milke banaya jata hai.",
+     "queries": [
+      "treatment plan",
+      "collaborative meeting",
+      "paper notes"
+     ],
+     "text_en": "Fact: The treatment plan is created together with you.",
+     "text_hi": "फैक्ट: ट्रीटमेंट प्लान आपके साथ मिलके बनाया जाता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Practical tip: Teen points likho jo aap clinician ko batana chahte ho.",
+     "queries": [
+      "note taking",
+      "list of points",
+      "pen and paper"
+     ],
+     "text_en": "Practical tip: Write three points you want the clinician to know.",
+     "text_hi": "प्रैक्टिकल टिप: तीन पॉइंट्स लिखो जो आप क्लिनिशियन को बताना चाहते हो।",
+     "emphasis": "PRACTICAL TIP TEEN POINTS"
+    },
+    {
+     "text": "Ye line apne dost ko bhejo jo hamesha appointment miss karta hai.",
+     "queries": [
+      "sending message",
+      "phone texting",
+      "friend receiving"
+     ],
+     "text_en": "Send this line to a friend who always misses appointments.",
+     "text_hi": "ये लाइन अपने दोस्त को भेजो जो हमेशा अपॉइंटमेंट मिस करता है।",
+     "emphasis": ""
+    },
+    {
+     "text": "Agar aap ye teen mistakes avoid karenge, evaluation faydemand hogi.",
+     "queries": [
+      "happy patient",
+      "positive outcome",
+      "smiling doctor"
+     ],
+     "text_en": "If you avoid these three mistakes, the evaluation will be beneficial.",
+     "text_hi": "अगर आप ये तीन मिस्टेक्स अवॉइड करेंगे, इवैल्युएशन फायदेमंद होगी।",
+     "emphasis": "AVOID EVALUATION FAYDEMAND"
+    }
+   ],
+   "description": "Learn the three most common mistakes people make during a psychiatric evaluation and how to avoid them for a more helpful session. Follow the practical tip to get the best outcome.",
+   "hashtags": [
+    "#MentalHealth",
+    "#Psychiatry",
+    "#SelfHelp",
+    "#Wellness",
+    "#Mindset",
+    "#HealthTips"
+   ],
+   "audit": {
+    "score": 75,
+    "hook": 85,
+    "retention": 70,
+    "specificity": 40,
+    "safety_ok": true,
+    "fixes": [
+     "Add a relatable Indian student or professional example in a scene",
+     "Move the open loop earlier, e.g., hint at a surprising mistake in scene 2",
+     "Include a more compelling single call‑to‑action at the end",
+     "Ensure each beat changes visually every 2‑3 scenes for better pacing"
+    ]
+   }
+  },
+  "history": [],
+  "locked_at": "2026-12-13T05:11:43",
+  "source": "groq"
+ },
+ "stages": {
+  "script": {
+   "at": "2026-12-13T05:11:43",
+   "provider": "groq",
+   "note": "v1 locked"
+  },
+  "voice": {
+   "at": "2026-12-13T05:12:05",
+   "provider": "ELEVEN",
+   "note": "english"
+  },
+  "short_final": {
+   "at": "2026-12-13T05:19:08",
+   "provider": "",
+   "note": "3 Common Mistakes in a Psychiatric Evaluation – Stop Doing T"
+  }
+ },
+ "handoff": [
+  {
+   "at": "2026-12-13T05:06:12",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This!\", \"title_en\": \"3 Common Mistakes in a Psych"
+  },
+  {
+   "at": "2026-12-13T05:06:39",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_4",
+   "summary": "{\"title\":\"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\",\"title_en\":\"3 Common Mistakes in a Psychiatri"
+  },
+  {
+   "at": "2026-12-13T05:06:46",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{\"title\":\"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\",\"title_en\":\"3 Common Mistakes in a Psychiatri"
+  },
+  {
+   "at": "2026-12-13T05:08:53",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\",\"title_en\":\"3 Common Mistakes in a Psychiatri"
+  },
+  {
+   "at": "2026-12-13T05:09:14",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_2",
+   "summary": "{ \"title\": \"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\", \"title_en\": \"3 Common Mistakes in a Psychi"
+  },
+  {
+   "at": "2026-12-13T05:09:34",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY_3",
+   "summary": "{ \"title\": \"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\", \"title_en\": \"3 Common Mistakes in a Psychi"
+  },
+  {
+   "at": "2026-12-13T05:11:42",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"title\":\"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\",\"title_en\":\"3 Common Mistakes in a Psychiatri"
+  },
+  {
+   "at": "2026-12-13T05:11:43",
+   "stage": "script",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"score\":75,\"hook\":85,\"retention\":70,\"specificity\":40,\"safety_ok\":true,\"fixes\":[\"Add a relatable Indian student or profe"
+  },
+  {
+   "at": "2026-12-13T05:19:08",
+   "stage": "voice",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "key": "GROQ_API_KEY",
+   "summary": "{\"titles\":[\"Psychiatric Evaluation mein 3 Common Mistakes – Stop Doing This\",\"Doctor ke Office mein Ye 3 Galtiyan Aapko "
+  }
+ ],
+ "pending": [],
+ "errors": [],
+ "approved_changes": [],
+ "stage_now": "voice"
+}

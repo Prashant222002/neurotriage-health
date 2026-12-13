@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-13-short",
+  "kind": "short",
+  "built": true,
+  "built_at": "2026-12-13T10:49:08+05:30",
+  "publish_at": "2026-12-13T11:14+05:30",
+  "publish_at_utc": "2026-12-13T05:44+00:00",
+  "privacy": "public",
+  "artifact": "queue-2026-12-13-short",
+  "files": {
+    "video": "final_reel.mp4"
+  },
+  "meta": {
+    "title": "3 Common Mistakes in a Psychiatric Evaluation – Stop Doing This",
+    "yt_description": "Learn the three most common mistakes people make during a psychiatric evaluation and how to avoid them for a more helpful session. Follow the practical tip to get the best outcome.\n\nSources: https://pubmed.ncbi.nlm.nih.gov/29405889/ | https://pubmed.ncbi.nlm.nih.gov/42547126/\n\nNeuroTriage: https://www.neurotriage.in/ | Free screening  |  Productivity tools\n\nThis video is for education only. It is not medical advice or a diagnosis.\n\nIf you are struggling, India's free 24x7 helpline Tele-MANAS: 14416.\n\n#MentalHealth #Psychiatry #SelfHelp #Wellness #Mindset #Shorts",
+    "ig_caption": "Learn the three most common mistakes people make during a psychiatric evaluation and how to avoid them for a more helpful session. Follow the practical tip to get the best outcome.\n\nhttps://www.neurotriage.in/\nThis video is for education only. It is not medical advice or a diagnosis.\n#MentalHealth #Psychiatry #SelfHelp #Wellness #Mindset",
+    "hashtags": [
+      "#MentalHealth",
+      "#Psychiatry",
+      "#SelfHelp",
+      "#Wellness",
+      "#Mindset",
+      "#Shorts"
+    ]
+  },
+  "platforms": {
+    "youtube": {
+      "status": "scheduled",
+      "attempts": 1,
+      "result": {
+        "id": "-3UZoF42wn4",
+        "url": "https://youtube.com/watch?v=-3UZoF42wn4",
+        "scheduled": true
+      },
+      "at": "2026-12-13T05:19:11+00:00"
+    },
+    "instagram": {
+      "status": "pending",
+      "attempts": 0,
+      "result": {},
+      "at": "2026-12-13T05:19:11+00:00"
+    },
+    "facebook": {
+      "status": "skipped",
+      "attempts": 1,
+      "result": {
+        "skipped": "FB_PAGE_ID / FB_PAGE_TOKEN missing"
+      },
+      "at": "2026-12-13T05:19:11+00:00"
+    }
+  },
+  "status": "pending"
+}
